@@ -1980,7 +1980,7 @@ ovol,卵ᴼᴸ,0,ovol,2749
 ovogenez,卵源ᴳ,0,ovogenez,9793
 presuriz,压ᴾˢ,0,presuriz,1310
 preg,压ᴾᴳ,0,preg,1309
-centimetr,厘ᶜᴹ,0,centimetr,5592
+centimetr,厘ᶜᴹ,0,centimetr,reverse-alias:20261129
 semperviv,厚叶ˢ,0,semperviv,8447
 arketip,原ᴬ型,0,arketip,8832
 primitiv,原ᴾᴹ,0,primitiv,266
@@ -2866,6 +2866,7 @@ specifik,特ˢᴷ,0,specifik,3255
 specif,特ˢᶠ,0,specif,3252
 koncesi,特许ᴷ,0,koncesi,6175
 ŝpic,犬ˢ̂,0,ŝpic,1714
+ding,犬ᴰᴺ,0,ding,1457
 fanatik,狂ᶠᴺ,0,fanatik,3958
 furioz,狂ᶠᶻ,0,furioz,3955
 ĉimpanz,猩ᶜ̂,0,c^impanz,7312
@@ -3600,7 +3601,7 @@ monili,菌ᴹᴼ,0,monili,5525
 mukor,菌ᴹᴿ,0,mukor,5505
 macutak,菌ᴹᵀ,0,macutak,5572
 micet,菌ᴹᶜ,0,micet,5494
-mikoriz,菌ᴹᶻ,0,mikoriz,5539
+mikoriz,菌ᴹᶻ,0,mikoriz,reverse-alias:20261129
 mikoplasm,菌ᴹ浆,0,mikoplasm,9631
 peronospor,菌ᴾˢ,0,peronospor,5566
 penicili,菌ᴾᴵ,0,penicili,5573
@@ -4818,7 +4819,7 @@ vart,养ⱽ,0,vart,3495
 aliment,养费,0,aliment,8686
 serval,兽ˢ,0,serval,1487
 animal,兽ᴬ,0,animal,1440
-ding,兽ᴰ,0,ding,1457
+ding,兽ᴰ,0,ding,reverse-alias:20261129
 ekv,兽ᴱ,0,ekv,reverse-alias:20261129
 gaŭr,兽ᴳ,0,gau^r,1458
 hin,兽ᴴ,0,hin,1455
@@ -5107,6 +5108,7 @@ centiar,厘亩,0,centiar,6055
 centigram,厘克,0,centigram,8944
 centilitr,厘升,0,centilitr,8945
 centigrad,厘度,0,centigrad,8943
+centimetr,厘米,0,centimetr,5592
 krasul,厚叶,0,krasul,8446
 pakiderm,厚皮,0,pakiderm,1451
 original,原ᴼ,0,original,265
@@ -7641,6 +7643,7 @@ cetrari,菌ᶜ,0,cetrari,5531
 verticili,菌ⱽ,0,verticili,5563
 hif,菌丝,0,hif,8167
 fungicid,菌杀,0,fungicid,8871
+mikoriz,菌根,0,mikoriz,5539
 mikoz,菌症,0,mikoz,7679
 sabelik,菜ˢ,0,sabelik,3084
 artiŝok,菜ᴬ,0,artis^ok,3085

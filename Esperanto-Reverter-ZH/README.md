@@ -1,3 +1,7 @@
+## 2026-11-29　厘米、菌根和澳洲野犬的逆向转换
+
+新版将“厘米o”“菌根o”“犬ᴰᴺo”分别还原为 centimetro、mikorizo 和 dingo，也支持以往的“厘ᶜᴹ”“菌ᴹᶻ”“兽ᴰ”。固定旧版仍将“菌根o”还原为 fungradiko。“肺ᴾᴵo”对应 pneŭmonio，“肺ᴾᴺ炎ᵀo”对应 pneŭmonito。
+
 ## 2026-11-29　望远镜、层云、投票、浮石等11个词根的逆向转换
 
 新版将“远镜ˢᴷo”“层云o”“投票o”“浮石o”“千ᴷᴵ米o”“毫米o”分别还原为 teleskopo、stratuso、baloto、pumiko、kilometro、milimetro。“驴ᴷ”“鸡ᴮ”“蝶ⱽ”“松ᴾˢ”“蝠ᴾ”分别对应 kiang、bantam、vanes、pinastr、pipistrel。新版也能还原这11个词根的旧写法。固定旧版保留“层云o”“投票o”“浮石o”的原有读法。

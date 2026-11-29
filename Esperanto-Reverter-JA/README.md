@@ -1,3 +1,7 @@
+## 2026-11-29　厘米・菌根・ディンゴの逆変換
+
+新版では「厘米o」「菌根o」「犬ᴰᴺo」をそれぞれ centimetro、mikorizo、dingo に復元します。以前の「厘ᶜᴹ」「菌ᴹᶻ」「兽ᴰ」も使えます。固定旧版は「菌根o」を従来どおり fungradiko と読みます。「肺ᴾᴵo」は pneŭmonio、「肺ᴾᴺ炎ᵀo」は pneŭmonito です。
+
 ## 2026-11-29　望遠鏡・層雲・投票・軽石など11語根の逆変換
 
 新版では「远镜ˢᴷo」「层云o」「投票o」「浮石o」「千ᴷᴵ米o」「毫米o」が teleskopo、stratuso、baloto、pumiko、kilometro、milimetro に戻ります。「驴ᴷ」「鸡ᴮ」「蝶ⱽ」「松ᴾˢ」「蝠ᴾ」はそれぞれ kiang、bantam、vanes、pinastr、pipistrel です。以前の11表記も復元できます。固定旧版では「层云o」「投票o」「浮石o」の従来の読みを保持します。
