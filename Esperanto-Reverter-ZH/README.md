@@ -1,3 +1,7 @@
+## 2026-11-29　蟹属、马属、白菜和电极的逆向转换
+
+新版将“蟹ᴷᶜo”“马ᴱo”“白菜o”“电极o”依次还原为 karcino、ekvo、pecajo、elektrodo。两个版本都将“片aj”还原为 pecaj。固定旧版将“白菜o”和“电极o”分别还原为 blanklegomo 和 elektrekstremo。两版均保留“虾ᴷᶜ”“兽ᴱ”“草ᴾᶜ”“极ᴱᴸ”的原有读法。
+
 ## 2026-11-28　水仙、凤蝶、比目鱼、子宫、梨属和教会的逆向转换
 
 新版将“水仙ᵀo”“蝶ᴹo”“比目鱼ᵀo”“子宫o”“梨ᴾˢo”“教会o”依次还原为 tazeto、makaono、turboto、utero、piruso、eklezio。“子宫炎ᵀo”还原为 uterito，“梨o”为 piro，“库ᴳo”为 garaĝo。两个版本均保留“草ᵀᶻ”“虫ᴹᴷ”“鱼ᵀᴮ”“宫ᵁ”“木ᴾᴵ”“教ᴱ”“宫ᵁ炎ᵀ”的原有读法。固定旧版继续将“教会o”“子宫o”还原为 instrukongreso 和 idpalaco。固定旧版的页面和含补充读法的 CSV 将“宫ᵁ炎ᵀo”还原为 uterito。单独使用固定旧版原始五列或两列 CSV 时，结果仍是 uter炎ᵀo。

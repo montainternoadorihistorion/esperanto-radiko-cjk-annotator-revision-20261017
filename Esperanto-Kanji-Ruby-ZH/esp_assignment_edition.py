@@ -58,6 +58,7 @@ def supports_reviewed_local_decompositions(path):
         for name in ("置換リスト_漢字.json", "置換リスト_ルビ.json")
     }
     bundled.update(root / "assignment_editions" / "legacy" / lang / "kanji.json.gz" for lang in LABELS)
+    bundled.add(root / "assignment_editions" / "legacy" / "JA" / "ruby.json.gz")
     bundled.update((root / "Esperanto-Kanji-Ruby-JA" / "app_data" / "置換リスト_漢字_純粋置換.json",
                     root / "assignment_editions" / "legacy" / "JA" / "pure.json.gz"))
     return Path(path).resolve() in bundled
@@ -201,6 +202,11 @@ def root_dir(data_dir):
 def resolve_path(data_dir, role, edition="current"):
     checked_edition(edition)
     data = Path(data_dir).resolve()
+    if edition == "legacy" and language(data) == "JA" and role in ("ruby", "ruby_csv", "word_anno"):
+        name = {"ruby": "ruby.json.gz", "ruby_csv": "ruby.csv", "word_anno": "word_anno.json.gz"}[role]
+        return root_dir(data) / "assignment_editions" / "legacy" / "JA" / name
+    if role == "word_anno":
+        return data / "word_anno.json"
     if role == "ruby":
         return data / "置換リスト_ルビ.json"
     if role == "ruby_csv":
@@ -276,7 +282,7 @@ def edition_signature(data_dir, edition="current"):
 
 def result_metadata(data_dir, edition, custom_json_sha=None, render_options=None):
     lang = language(data_dir)
-    assignment = edition_signature(data_dir, edition)
+    assignment = edition_signature(data_dir, "current" if custom_json_sha else edition)
     session = [{k: c.get(k) for k in ("word", "decomp", "_disabled")}
                for c in st.session_state.get("user_corrections_session", [])]
     corrections = hashlib.sha256(json.dumps(session, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
@@ -316,7 +322,7 @@ def select_edition(data_dir):
                             key="_assignment_edition_widget", on_change=_remember_selection)
     st.session_state["assignment_edition"] = selected
     captions = {
-        "JA": "旧版は今回の見直し前の割り当てで固定、新版は更新を続けます。注釈は両版で共通の最新データを使います。",
+        "JA": "旧版は今回の見直し前の割り当てで固定、新版は更新を続けます。日本語の karcin 注釈は選んだ版に対応します。",
         "ZH": "旧版固定为本轮修订前的分配，新版继续更新。两版共用最新注释。",
         "KO": "구판은 이번 검토 전의 배정으로 고정되며 신판은 계속 갱신됩니다. 두 판은 최신 주석을 공유합니다。",
     }

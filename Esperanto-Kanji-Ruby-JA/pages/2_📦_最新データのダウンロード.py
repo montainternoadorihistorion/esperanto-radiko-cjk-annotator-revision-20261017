@@ -1,4 +1,5 @@
-"""Download exactly the selected assignment edition; annotations remain shared."""
+"""Download the selected edition, including its reviewed Japanese gloss."""
+import gzip
 from pathlib import Path
 from urllib.parse import quote
 import streamlit as st
@@ -9,7 +10,7 @@ DATA_DIR=APP_DIR/'app_data'
 ROOT=APP_DIR.parent
 LANG=editions.language(DATA_DIR)
 WORDS={
-    'JA': {'title':'データのダウンロード','large':'置換用データ','small':'辞書・補正データ','note':'漢字化データは選択した版、注釈は両版共通の最新データです。旧版の .gz ファイルは展開すると通常の JSON として利用できます。','kanji':'漢字＋語根ルビ','pure':'漢字化・純粋置換','ruby':'注釈ルビ（共通・最新）','csv':'漢字割り当てCSV','manifest':'旧版の固定データ・検証情報','id':'選択中の版'},
+    'JA': {'title':'データのダウンロード','large':'置換用データ','small':'辞書・補正データ','note':'漢字化データは選択した版、日本語の karcin 注釈も選択した版で保存されます。旧版の .gz ファイルは展開すると通常の JSON として利用できます。','kanji':'漢字＋語根ルビ','pure':'漢字化・純粋置換','ruby':'注釈ルビ','csv':'漢字割り当てCSV','manifest':'旧版の固定データ・検証情報','id':'選択中の版'},
     'ZH': {'title':'下载数据','large':'替换数据','small':'词典及校正数据','note':'汉字化数据使用所选版本，注释为两版共用的最新数据。旧版 .gz 文件解压后可作为普通 JSON 使用。','kanji':'汉字＋词根Ruby','pure':'汉字化·纯替换','ruby':'注释Ruby（共用·最新）','csv':'汉字分配CSV','manifest':'旧版固定数据及验证信息','id':'所选版本'},
     'KO': {'title':'데이터 다운로드','large':'치환 데이터','small':'사전·보정 데이터','note':'한자화 데이터는 선택한 판을 사용하며 주석은 두 판이 최신 데이터를 공유합니다. 구판의 .gz 파일은 압축 해제 후 일반 JSON으로 사용할 수 있습니다.','kanji':'한자＋어근 루비','pure':'한자화·순수 치환','ruby':'주석 루비（공통·최신）','csv':'한자 배정 CSV','manifest':'구판 고정 데이터 및 검증 정보','id':'선택한 판'},
 }[LANG]
@@ -19,7 +20,7 @@ GUIDANCE = {
         "raw": "このページのJSONは置換表の原本です。@の個別補正や自動補正など、アプリ側の処理をすべて含むわけではありません。JSONだけを別のプログラムで使うと、結果が異なる場合があります。",
         "steps": "同じ結果を再現するには、**対応するソース版とデータ**を保存し、**言語版・入力本文・新旧の選択・変換モード・文字表記などの設定**をそろえてください。手動補正を追加・読み込みして使った場合は、下の手動補正ページから**現在有効な補正のバックアップ**も保存してください。",
         "legacy": "旧版で固定されているのは漢字割り当てです。確認済みの処理上の不具合修正は旧版にも適用されるため、旧版のJSONだけでは当時のアプリ全体を再現できません。",
-        "custom": "自作JSON本体は新旧の選択対象外で、同梱データ専用の補正も適用されません。自動語根補正には共通の最新注釈を使います。",
+        "custom": "自作JSON本体は新旧の選択対象外で、同梱データ専用の補正も適用されません。自動語根補正には選択した版の注釈を使います。",
         "manual_link": "現在有効な手動補正を確認・バックアップする",
         "source": "この版のアプリソースを見る",
         "zip": "この版のソース一式を保存（ZIP）",
@@ -64,10 +65,10 @@ def _matching_source_links():
     paths = list(APP_DIR.glob("*.py")) + list((APP_DIR / "pages").glob("*.py"))
     paths += [APP_DIR / "requirements.txt", ROOT / "requirements.txt"]
     paths += [editions.resolve_path(DATA_DIR, role, edition)
-              for role in ("kanji", "pure", "ruby", "kanji_csv", "ruby_csv")]
+              for role in ("kanji", "pure", "ruby", "kanji_csv", "ruby_csv", "word_anno")]
     paths += [DATA_DIR / name for name in
               ("char_widths.json", "placeholders_skip.txt", "placeholders_localcapture.txt",
-               "user_corrections.json", "分解設定.json", "word_anno.json", "E_stem.json")]
+               "user_corrections.json", "分解設定.json", "E_stem.json")]
     if edition == "current":
         paths += [ROOT / "references" / name for name in
                   ("kanji.html", "words.html", "kanji_reference_current.zip")]
@@ -141,10 +142,17 @@ csv=editions.resolve_path(DATA_DIR,'kanji_csv',edition)
 st.download_button(WORDS['csv'],csv.read_bytes(),
                    file_name=editions.download_filename('kanji_assignments',meta,'csv'),mime='text/csv')
 for path in (editions.resolve_path(DATA_DIR,'ruby_csv',edition), DATA_DIR/'分解設定.json',
-             DATA_DIR/'word_anno.json',DATA_DIR/'E_stem.json',DATA_DIR/'user_corrections.json'):
+             editions.resolve_path(DATA_DIR,'word_anno',edition),DATA_DIR/'E_stem.json',DATA_DIR/'user_corrections.json'):
     if path.exists():
         label = GUIDANCE['bundled'] + ' · user_corrections.json' if path.name == 'user_corrections.json' else path.name
-        st.download_button(label,path.read_bytes(),file_name=path.name)
+        name = path.name
+        data = path.read_bytes()
+        if path.name == "word_anno.json.gz":
+            name = label = "word_anno.json"
+            data = gzip.decompress(data)
+        elif path.name == "ruby.csv":
+            name = label = editions.RUBY_CSV[LANG]
+        st.download_button(label,data,file_name=name)
 manifest=ROOT/'assignment_editions/legacy/manifest.json'
 manifest_url=editions.pinned_asset_url(DATA_DIR,manifest)
 if manifest_url:

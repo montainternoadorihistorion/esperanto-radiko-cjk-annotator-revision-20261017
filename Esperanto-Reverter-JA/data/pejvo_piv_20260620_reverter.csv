@@ -2646,7 +2646,7 @@ zizel,松鼠ᶻ,0,zizel,5929
 vajr,松鼠皮,0,vajr,8382
 plak,板ᴾᴷ,0,plak,2056
 panel,板ᴾᴺ,0,panel,2057
-elektrod,极ᴱᴸ,0,elektrod,3654
+elektrod,极ᴱᴸ,0,elektrod,reverse-alias:20261129
 paroks,极ᴾᴷ,0,paroks,3653
 polar,极ᴾᴿ,0,polar,3651
 ultramar,极ᵁ海,0,ultramar,10170
@@ -3427,7 +3427,7 @@ papav,草ᴾᴾ,0,papav,2195
 paris,草ᴾᴿ,0,paris,2303
 pejotl,草ᴾᵀ,0,pejotl,2390
 portulak,草ᴾᵁ,0,portulak,2488
-pecaj,草ᴾᶜ,0,pecaj,2329
+pecaj,草ᴾᶜ,0,pecaj,reverse-alias:20261129
 pasiflor,草ᴾᶠ,0,pasiflor,2486
 pozidoni,草ᴾᶻ,0,pozidoni,2490
 papaver,草ᴾⱽ,0,papaver,2436
@@ -3746,7 +3746,7 @@ astak,虾ᴬˢ,0,astak,5822
 dromi,虾ᴰᴿ,0,dromi,5828
 krangon,虾ᴷᴺ,0,krangon,5837
 kril,虾ᴷᴿ,0,kril,5826
-karcin,虾ᴷᶜ,0,karcin,5834
+karcin,虾ᴷᶜ,0,karcin,reverse-alias:20261129
 leandr,虾ᴸᴺ,0,leandr,5831
 pandal,虾ᴾᴰ,0,pandal,5833
 palemon,虾ᴾᴸ,0,palemon,5839
@@ -3785,6 +3785,7 @@ papilion,蝶ᴾᴺ,0,papilion,5275
 pierid,蝶ᴾᴿ,0,pierid,5277
 helic,螺ᴴᶜ,0,helic,4391
 spiroket,螺旋体,0,spiroket,7567
+karcin,蟹ᴷᶜ,0,karcin,5834
 hemat,血ᴴᵀ,0,hemat,2087
 angiom,血管瘤,0,angiom,8506
 skistosom,血虫ˢ,0,skistosom,8069
@@ -4815,7 +4816,7 @@ aliment,养费,0,aliment,8686
 serval,兽ˢ,0,serval,1487
 animal,兽ᴬ,0,animal,1440
 ding,兽ᴰ,0,ding,1457
-ekv,兽ᴱ,0,ekv,1454
+ekv,兽ᴱ,0,ekv,reverse-alias:20261129
 gaŭr,兽ᴳ,0,gau^r,1458
 hin,兽ᴴ,0,hin,1455
 izatis,兽ᴵ,0,izatis,reverse-alias:20261120
@@ -6896,6 +6897,7 @@ teleks,电传,0,teleks,8277
 elektrotip,电型,0,elektrotip,9053
 elektron,电子,0,elektron,10248
 induktanc,电感,0,induktanc,7203
+elektrod,电极,0,elektrod,3654
 kurent,电流,0,kurent,5852
 faradiz,电疗,0,faradiz,8211
 tram,电车,0,tram,5961
@@ -6935,6 +6937,7 @@ beŝamel,白汁,0,bes^amel,8210
 inkandesk,白热,0,inkandesk,6522
 kret,白石,0,kret,4552
 albugine,白膜,0,albugine,8169
+pecaj,白菜,0,pecaj,2329
 termit,白蚁,0,termit,8136
 alb,白袍,0,alb,8350
 platen,白金,0,platen,7508
@@ -8425,6 +8428,7 @@ petrosel,香芹,0,petrosel,7490
 citronel,香茅,0,citronel,8556
 lavend,香草,0,lavend,7629
 koriandr,香菜,0,koriandr,8400
+ekv,马ᴱ,0,ekv,1454
 hemion,马ᴴ,0,hemion,1976
 kulan,马ᴷ,0,kulan,1978
 mul,马ᴹ,0,mul,1975

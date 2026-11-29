@@ -315,11 +315,17 @@ _REVIEWED_NORMAL_PATTERN = re.compile(
     r'(?<!\w)(' + '|'.join(sorted(map(re.escape, _REVIEWED_NORMAL_FORMS),
                                    key=len, reverse=True)) + r')(?!\w)'
 )
+# A standalone plural adjective, while @pecaj@ and pecajo select the plant.
+# Exclude adjacency to a protected marker, a word or an elision apostrophe.
+_PEC_ADJECTIVES = {'pecaj': ('pec', 'aj', 0), 'Pecaj': ('pec', 'aj', 1),
+                   'PECAJ': ('pec', 'aj', 2)}
+_PEC_WORD = re.compile(r"(?<![A-Za-z0-9À-ÖØ-öø-ɏ_@%'’])(pecaj|Pecaj|PECAJ)(?![A-Za-z0-9À-ÖØ-öø-ɏ_@%'’])")
+_NORMAL_WORD_FORMS = {**_REVIEWED_WORD_FORMS, **_PEC_ADJECTIVES}
 _REVIEWED_CART_GLOSS = '수레'
 
 
-def _reviewed_word_renderings(payloads, global_rules, enabled=False):
-    wanted = set(payloads) & _REVIEWED_WORD_FORMS.keys() if enabled else set()
+def _reviewed_word_renderings(payloads, global_rules, enabled=False, forms=_REVIEWED_WORD_FORMS):
+    wanted = set(payloads) & forms.keys() if enabled else set()
     if not wanted:
         return {}
 
@@ -339,8 +345,8 @@ def _reviewed_word_renderings(payloads, global_rules, enabled=False):
 
     needed = {case_root(root, case, index == 0)
               for word in wanted
-              for stem, _, case in (_REVIEWED_WORD_FORMS[word],)
-              for index, root in enumerate(_REVIEWED_WORD_STEMS[stem])}
+              for stem, _, case in (forms[word],)
+              for index, root in enumerate(_REVIEWED_WORD_STEMS.get(stem, (stem,)))}
     atoms = {}
     # First matching rule is the same priority used by normal conversion.
     for old, new, _ in global_rules:
@@ -353,9 +359,9 @@ def _reviewed_word_renderings(payloads, global_rules, enabled=False):
 
     results = dict(overrides)
     for word in wanted:
-        stem, ending, case = _REVIEWED_WORD_FORMS[word]
+        stem, ending, case = forms[word]
         pieces = []
-        for index, root in enumerate(_REVIEWED_WORD_STEMS[stem]):
+        for index, root in enumerate(_REVIEWED_WORD_STEMS.get(stem, (stem,))):
             key = case_root(root, case, index == 0)
             piece = atoms[key]
             if root in {'ĉaro', 'ĉareto'}:
@@ -564,7 +570,11 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
     if matches and reviewed_local_decompositions and assignment_edition == "current" and "uter" in text.lower():
         matches, overrides = _medical_uterit_spans(text, matches, local_rules, global_rules)
     payloads = [text[m.start(1):m.end(1)] for m in matches]
-    finalized = _finalized_global_renderings_for_exact_matches(payloads, global_rules)
+    if reviewed_local_decompositions and assignment_edition == 'current':
+        exact_forms = _LOCALIZED_GLOBAL_EXACT_REVIEWED | _CURRENT_PECAJ_INFLECTIONS
+    else:
+        exact_forms = _LOCALIZED_GLOBAL_EXACT_REVIEWED
+    finalized = _finalized_global_renderings_for_exact_matches(payloads, global_rules, exact_forms)
 
     reviewed = _reviewed_local_renderings(payloads, local_rules, reviewed_local_decompositions)
     reviewed.update(_reviewed_exact_ego_renderings(payloads, local_rules, global_rules, reviewed_local_decompositions))
@@ -578,6 +588,9 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
         text, matches, _marker_tokens(local_tokens, '@', source, used), render_local, overrides,
     )
     normal_matches = list(_REVIEWED_NORMAL_PATTERN.finditer(text)) if reviewed_local_decompositions else []
+    if reviewed_local_decompositions and assignment_edition == 'current' and 'pecaj' in text.lower():
+        normal_matches.extend(_PEC_WORD.finditer(text))
+        normal_matches.sort(key=lambda match: match.start())
     # Do not pre-empt a longer explicit correction (including a legacy phrase
     # entry) by capturing a reviewed word inside its input span.
     if normal_matches:
@@ -589,7 +602,8 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
             if not normal_matches:
                 break
     normal_renderings = _reviewed_word_renderings(
-        [match.group(1) for match in normal_matches], global_rules, reviewed_local_decompositions
+        [match.group(1) for match in normal_matches], global_rules, reviewed_local_decompositions,
+        forms=_NORMAL_WORD_FORMS,
     )
     text, corrected = _capture_marker_spans(
         text, normal_matches, _marker_tokens([], '@', source, used), normal_renderings.__getitem__,
@@ -615,9 +629,18 @@ def find_at_enclosed_strings_for_localized_replacement(text: str) -> List[str]:
     return [text[m.start(1):m.end(1)] for m in _at_enclosed_matches(text)]
 
 
+# The explicit bare root @pecaj@ keeps its botanical sense. A fully
+# inflected word can reuse the correct ordinary entry, including its ending.
+_CURRENT_PECAJ_INFLECTIONS = frozenset(
+    form for suffix in ('o', 'on', 'oj', 'ojn', 'n')
+    for word in ('pecaj' + suffix,)
+    for form in (word, word.capitalize(), word.upper())
+)
+
 def _finalized_global_renderings_for_exact_matches(
     matches: List[str],
     replacements_final_list: List[Tuple[str, str, str]],
+    exact_forms=_LOCALIZED_GLOBAL_EXACT_REVIEWED,
 ) -> Dict[str, str]:
     """Return exact @...@ words using this language's finalized global rule.
 
@@ -626,7 +649,7 @@ def _finalized_global_renderings_for_exact_matches(
     calculation.  Local atom replacement remains the fallback for words that
     have no exact global rule.
     """
-    wanted = set(matches) & _LOCALIZED_GLOBAL_EXACT_REVIEWED
+    wanted = set(matches) & exact_forms
     finalized = {}
     if not wanted or not replacements_final_list:
         return finalized

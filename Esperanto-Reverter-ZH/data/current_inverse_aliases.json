@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "tazet-makaon-turbot-uter-pirus-eklezi-20261128",
-  "current_csv_sha256": "6f8848ea63fb6bf8bc0ff6f6484c55f14efe7058701c8aeb7957146203d3caaf",
+  "dictionary_revision": "karcin-ekv-pecaj-elektrod-20261129",
+  "current_csv_sha256": "4e21e3580ab1c9c297fa20464c14642f10103654f18eb60b775f69003f7f9ccd",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

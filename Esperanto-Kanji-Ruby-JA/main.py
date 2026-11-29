@@ -334,7 +334,8 @@ def convert_submitted_text(
         import esp_overlay_module as _ovx
         _afmode = "kanji" if selected_option in ("🈶 漢字化（漢字＋語根ルビ）", "✂️ 漢字化・純粋置換（タグなしテキスト）") else "ruby"  # sample_btn_marker
         _auto_strip_pure = (selected_option == "✂️ 漢字化・純粋置換（タグなしテキスト）")
-        _auto = _ovx.auto_overlay_entries(processed_text, DATA_DIR, _afmode, assignment_edition)
+        correction_edition = assignment_edition if bundled_path else "current"
+        _auto = _ovx.auto_overlay_entries(processed_text, DATA_DIR, _afmode, correction_edition)
         if _auto and _auto_strip_pure:
             import re as _re_af
             _auto = [[o, _re_af.sub(r"</?ruby>", "", _re_af.sub(r"<rt[^>]*>.*?</rt>", "", n, flags=_re_af.DOTALL | _re_af.IGNORECASE), flags=_re_af.IGNORECASE), ph] for o, n, ph in _auto]
