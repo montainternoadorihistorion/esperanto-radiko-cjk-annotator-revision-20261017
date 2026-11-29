@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "centimetr-mikoriz-ding-20261129",
-  "current_csv_sha256": "3755ba622a65210ee80231ef06b5053c649a5b47942ec316de06db7043510aec",
+  "dictionary_revision": "rose-bat-pine-eight-20261129",
+  "current_csv_sha256": "eb77274b487d7088882e0cbdee09e815ef17dc7cf9f2bcec18c299dbc32e919e",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

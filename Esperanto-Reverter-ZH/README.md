@@ -1,3 +1,7 @@
+## 2026-11-29　玫瑰、狐蝠、集邮等八个词根的逆向转换
+
+新版将“蝠ᴾo”和“蝠ᴾᵀo”分别还原为 pipistrelo 和 pteropo，将“鲨ˢo”和“鲨ˢᵀo”分别还原为 skvalo 和 skvateno。“集邮o”“集邮ᶠᴵo”“集邮家o”分别对应 filatelo、filatelio 和 filatelisto。八个词根的旧写法也都可以还原。
+
 ## 2026-11-29　厘米、菌根和澳洲野犬的逆向转换
 
 新版将“厘米o”“菌根o”“犬ᴰᴺo”分别还原为 centimetro、mikorizo 和 dingo，也支持以往的“厘ᶜᴹ”“菌ᴹᶻ”“兽ᴰ”。固定旧版仍将“菌根o”还原为 fungradiko。“肺ᴾᴵo”对应 pneŭmonio，“肺ᴾᴺ炎ᵀo”对应 pneŭmonito。
