@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "tazet-makaon-turbot-uter-pirus-eklezi-20261128",
+  "revision": "karcin-ekv-pecaj-elektrod-20261129",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "f73d46f9b8d885e0171f3d7838f3e5260ade7fb5aae0f78e8be6c50f544f5e1c",
+  "monaco_all_sha256": "919936fb5942a449ffdcd1f5ea34eff43c0b4ff4390f1251559efde203198ea0",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "9c202ea3af4d635c85a495a967c98e5119772e3b5e5fdb08fff2f61d6d2a237a",
+  "canonical_sidecar_sha256": "8fbbaecb06de1507636b3cce464170e5b9c6e0acdf5a58c3f86996d3605bf751",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -992,10 +992,26 @@
     "uterit": {
       "old": "宫ᵁ炎ᵀ",
       "current": "子宫炎ᵀ"
+    },
+    "karcin": {
+      "old": "虾ᴷᶜ",
+      "current": "蟹ᴷᶜ"
+    },
+    "ekv": {
+      "old": "兽ᴱ",
+      "current": "马ᴱ"
+    },
+    "pecaj": {
+      "old": "草ᴾᶜ",
+      "current": "白菜"
+    },
+    "elektrod": {
+      "old": "极ᴱᴸ",
+      "current": "电极"
     }
   },
-  "current_csv_sha256": "6f8848ea63fb6bf8bc0ff6f6484c55f14efe7058701c8aeb7957146203d3caaf",
-  "current_snippet_csv_sha256": "eaeb567435d32b462dafb1274a62704f2e1554ffcde1c45acb5b042349ce629c",
+  "current_csv_sha256": "4e21e3580ab1c9c297fa20464c14642f10103654f18eb60b775f69003f7f9ccd",
+  "current_snippet_csv_sha256": "e5f3c7d77c9467fbbfea6f69b55b9b8d81b5555d4831e125589f84fbae56d818",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1158,13 +1174,17 @@
     "宫ᵁ": "uter",
     "木ᴾᴵ": "pirus",
     "教ᴱ": "eklezi",
-    "宫ᵁ炎ᵀ": "uterit"
+    "宫ᵁ炎ᵀ": "uterit",
+    "虾ᴷᶜ": "karcin",
+    "兽ᴱ": "ekv",
+    "草ᴾᶜ": "pecaj",
+    "极ᴱᴸ": "elektrod"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10808,
+  "current_csv_count": 10812,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -1398,5 +1418,7 @@
   "gosipi_kupres_desmod_stakis_legend_20261128_manifest": "data/gosipi_kupres_desmod_stakis_legend_20261128.json",
   "gosipi_kupres_desmod_stakis_legend_20261128_manifest_sha256": "596af27a3f062c7331aea6425d528ee6f07e13d24a74ab398793aa8f80a28d68",
   "tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest": "data/tazet_makaon_turbot_uter_pirus_eklezi_20261128.json",
-  "tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest_sha256": "9d458397e4fc01c76f716b01691fa6b61a8725780ed1c6b2846256fb9a4d052c"
+  "tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest_sha256": "9d458397e4fc01c76f716b01691fa6b61a8725780ed1c6b2846256fb9a4d052c",
+  "karcin_ekv_pecaj_elektrod_20261129_manifest": "data/karcin_ekv_pecaj_elektrod_20261129.json",
+  "karcin_ekv_pecaj_elektrod_20261129_manifest_sha256": "a8176b1dd6f3593d8043f5d2a4b86381682341179e1ad889af8d237066d26336"
 }

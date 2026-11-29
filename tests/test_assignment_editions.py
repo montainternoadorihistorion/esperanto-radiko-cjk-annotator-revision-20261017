@@ -18,7 +18,7 @@ class EditionTests(unittest.TestCase):
    data=A/f'Esperanto-Kanji-Ruby-{lang}'/'app_data'
    for mode in ('kanji','pure','kanji_csv','ruby','ruby_csv'):
     for version in e.EDITIONS:self.assertTrue(e.resolve_path(data,mode,version).is_file())
-   self.assertEqual(e.resolve_path(data,'ruby','legacy'),e.resolve_path(data,'ruby','current'))
+   self.assertEqual(e.resolve_path(data,'ruby','legacy') == e.resolve_path(data,'ruby','current'),lang != 'JA')
    self.assertEqual(e.resolve_path(data,'pure','legacy'),A/'assignment_editions/legacy/JA/pure.json.gz')
   with self.assertRaises(ValueError):e.resolve_path(self.data,'kanji','pre-dot')
  def test_file_stamp_and_bounded_shared_cache(self):

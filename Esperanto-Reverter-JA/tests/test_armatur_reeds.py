@@ -57,7 +57,7 @@ def test_no_intermediate_profile_or_ambiguous_old_spelling_aliases():
 def test_current_manifest_downloads_and_group_descriptions():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['armatur_reeds_manifest'];manifest=json.loads(path.read_bytes())
-    assert source['revision']=='tazet-makaon-turbot-uter-pirus-eklezi-20261128'
+    assert source['revision']=='karcin-ekv-pecaj-elektrod-20261129'
     assert manifest['revision']=='2026-10-25-armatur-reeds'
     assert manifest['changes']=={r:list(v) for r,v in CHANGES.items()}
     assert manifest['safe_reverse_aliases']=={}
@@ -93,6 +93,11 @@ def test_current_manifest_downloads_and_group_descriptions():
     assert hashlib.sha256(later_bytes).hexdigest() == source['tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest_sha256']
     later = json.loads(later_bytes)
     assert set(manifest['documentation_only_changes']) & later['changes'].keys() == {'tazet'}
+    newest_path = app.ROOT / source['karcin_ekv_pecaj_elektrod_20261129_manifest']
+    newest_bytes = newest_path.read_bytes()
+    assert hashlib.sha256(newest_bytes).hexdigest() == source['karcin_ekv_pecaj_elektrod_20261129_manifest_sha256']
+    newest = json.loads(newest_bytes)
+    assert set(manifest['documentation_only_changes']) & newest['changes'].keys() == {'pecaj'}
     for root in manifest['documentation_only_changes']:
         expected = latest['expected_target_items'].get(root, manifest['expected_target_items'][root])
         if root in plants['expected_target_items']:
@@ -123,7 +128,8 @@ def test_current_manifest_downloads_and_group_descriptions():
             expected_doc = expected_doc.replace(count_line, f'\nグループ数: {after}\n')
         body = expected['body']
         before_kanji = expected['kanji']
-        for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')})):
+        for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')}),
+                                   (newest, {'pecaj': ('白菜', 'なし')})):
             if root in identifiers:
                 assert body == update['changes'][root]['old']
                 body = update['changes'][root]['current']
@@ -133,6 +139,8 @@ def test_current_manifest_downloads_and_group_descriptions():
                 assert fields['グループ数'] == str(update['group_counts'][before_kanji][0])
                 fields.update({'最終形': body, '漢字': after_kanji, '識別子': identifier,
                                'グループ数': str(update['group_counts'][after_kanji][1])})
+                if identifier == 'なし':
+                    fields['基本形'] = 'yes'
                 expected_doc = '\n'.join(f'{name}: {value}' for name, value in fields.items())
                 before_kanji = after_kanji
             elif before_kanji in update['group_counts']:
@@ -143,7 +151,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         row = next(row for row in monaco['items'] if row['sourceRoot']==root and row['body']==body)
         assert row['documentation'] == expected_doc
     for body,root in CONTROLS.items():assert items[root]['body']==body
-    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==10808
+    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==10812
     for root,(_,new) in CHANGES.items():assert [r['kanji'] for r in rows if r['source_root']==root]==[new]
     full,two=app.edition_download_data(CURRENT)
     assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']

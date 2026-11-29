@@ -1,3 +1,7 @@
+## 2026-11-29　カニ属・ウマ属・白菜・電極の逆変換
+
+新版では「蟹ᴷᶜo」「马ᴱo」「白菜o」「电极o」がそれぞれ karcino、ekvo、pecajo、elektrodo に戻ります。「片aj」は両版で pecaj です。固定旧版では「白菜o」を blanklegomo、「电极o」を elektrekstremo と読みます。以前の「虾ᴷᶜ」「兽ᴱ」「草ᴾᶜ」「极ᴱᴸ」も両版で復元できます。
+
 ## 2026-11-28　スイセン・キアゲハ・イシビラメ・子宮・ナシ属・教会の逆変換
 
 新版で「水仙ᵀo」「蝶ᴹo」「比目鱼ᵀo」「子宫o」「梨ᴾˢo」「教会o」は tazeto、makaono、turboto、utero、piruso、eklezio に戻ります。「子宫炎ᵀo」は uterito、「梨o」は piro、「库ᴳo」は garaĝo です。旧表記「草ᵀᶻ」「虫ᴹᴷ」「鱼ᵀᴮ」「宫ᵁ」「木ᴾᴵ」「教ᴱ」「宫ᵁ炎ᵀ」は両版で復元できます。固定旧版の「教会o」「子宫o」は従来どおり instrukongreso、idpalaco と読みます。固定旧版の画面と補助読みを含むCSVは「宫ᵁ炎ᵀo」を uterito に戻します。固定旧版の元の5列・2列CSVを単独で使うと、従来どおり uter炎ᵀo になります。

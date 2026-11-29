@@ -1,0 +1,161 @@
+"""Regression tests for the ordinary adjective pecaj and the explicitly selected plant."""
+import ast
+import csv
+import gzip
+import json
+import importlib.util
+from pathlib import Path
+import re
+import sys
+from types import SimpleNamespace
+import unittest
+from unittest.mock import Mock, patch
+
+
+ROOT = Path(__file__).resolve().parents[1]
+ROOTS = {
+    "karcin": ("虾ᴷᶜ", "蟹ᴷᶜ"), "ekv": ("兽ᴱ", "马ᴱ"),
+    "pecaj": ("草ᴾᶜ", "白菜"), "elektrod": ("极ᴱᴸ", "电极"),
+    "apetit": ("欲ᴬ", "欲ᴬ"),
+}
+NOUN_ENDINGS = ("o", "on", "oj", "ojn")
+FORMS = set(ROOTS) | {r + "o" for r in ROOTS} | {"pec", "pecajn", "on", "alt", "alte", "alteo", "spec", "specaj"}
+FORMS.update("pecaj" + end for end in NOUN_ENDINGS)
+RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
+
+
+def module(app, name):
+    spec = importlib.util.spec_from_file_location(name + app.name[-2:], app / (name + ".py"))
+    result = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(result)
+    return result
+
+
+def rows_for(rules):
+    return [row for row in rules if row[0].strip().lower() in FORMS]
+
+
+class ForwardKarcinPecajTests(unittest.TestCase):
+    def test_real_dictionaries_through_both_input_routes(self):
+        for lang in ("JA", "ZH", "KO"):
+            app = ROOT / f"Esperanto-Kanji-Ruby-{lang}"
+            data = app / "app_data"
+            ed = module(app, "esp_assignment_edition")
+            engine = module(app, "esp_text_replacement_module")
+            skip = engine.import_placeholders(str(data / "placeholders_skip.txt"))
+            capture = engine.import_placeholders(str(data / "placeholders_localcapture.txt"))
+            for edition in ("current", "legacy"):
+                current = edition == "current"
+                with ed.resolve_path(data, "kanji_csv", edition).open(encoding="utf-8-sig") as fp:
+                    known = {r[0]: r[1] for r in csv.reader(fp) if len(r) >= 2}
+                for key, both in ROOTS.items():
+                    self.assertEqual(known[key], both[current], (lang, edition, key))
+                # Pure text uses the same Japanese asset for all three interfaces.
+                for mode in (("kanji", "ruby", "pure") if lang == "JA" else ("kanji", "ruby")):
+                    normal, local, two = (rows_for(part) for part in ed.load_lists(data, mode, edition))
+                    fmt = "HTML" if mode != "pure" else "純粋置換"
+                    def render(text, bundled=True, rules=normal):
+                        return engine.orchestrate_comprehensive_esperanto_text_replacement(
+                            text, skip, local, capture, rules, two, fmt,
+                            reviewed_local_decompositions=bundled, assignment_edition=edition)
+                    with self.subTest(lang=lang, edition=edition, mode=mode):
+                        adjective = render("pec") + "aj"
+                        plant = render("@pecaj@")
+                        self.assertEqual(render("pecaj"), adjective if current else plant)
+                        self.assertEqual(render("PECAJ"), render("PEC") + "AJ" if current else render("@PECAJ@"))
+                        self.assertEqual(render("pecajn"), adjective + "n")
+                        self.assertEqual(render("@pec@aj"), render("@pec@") + "aj")
+                        self.assertEqual(render("%pecaj%"), "pecaj")
+                        self.assertEqual(render("pecaj pecaj"), " ".join([render("pecaj")] * 2))
+                        self.assertEqual(render("alte"), render("alt") + "e")
+                        if mode == "ruby":
+                            self.assertEqual(RUBY.findall(render("alteo"))[0][0], "alte")
+                            self.assertEqual(RUBY.findall(render("@alte@"))[0][0], "alte")
+                        else:
+                            self.assertEqual(render("alteo"), render("@alte@") + "o")
+                        self.assertEqual(render("specaj"), render("spec") + "aj")
+                        for end in NOUN_ENDINGS:
+                            self.assertEqual(render("pecaj" + end), plant + end)
+                            self.assertEqual(render("@pecaj@" + end), plant + end)
+                            if current:
+                                self.assertEqual(render("@pecaj" + end + "@"), plant + end)
+                        if current:
+                            self.assertEqual(render("@pecajn@"), adjective + "n")
+                            self.assertEqual(render("pecaj", bundled=False), plant)
+                            manual = [[" pecaj ", " manual ", " $9000000$ "]] + normal
+                            self.assertEqual(render("pecaj", rules=manual), "manual")
+                        for root, both in ROOTS.items():
+                            exact = render("@" + root + "@")
+                            if mode == "kanji":
+                                self.assertEqual(RUBY.findall(exact), [(both[current], root)])
+                            if mode == "pure":
+                                self.assertEqual(exact, both[current])
+                            if mode == "ruby" and lang == "JA" and root == "karcin":
+                                meaning = "ミドリガニの仲間" if current else "イソガニ属"
+                                self.assertEqual(RUBY.findall(exact), [(root, meaning)])
+                                self.assertEqual(render("karcino"), exact + "o")
+            ed._load_lists_cached.clear()
+
+    def test_legacy_japanese_gloss_downloads_match_all_other_current_bytes(self):
+        # Reconstruct the selected legacy dictionaries from current bytes. These
+        # checks also allow subsequent shared glosses to evolve in both editions.
+        data = ROOT / "Esperanto-Kanji-Ruby-JA/app_data"
+        legacy = ROOT / "assignment_editions/legacy/JA"
+        old = "イソガニ属"
+        new = "ミドリガニの仲間"
+
+        def replace_checked(payload, current_piece, old_piece, count):
+            current_piece = current_piece.encode("utf-8")
+            self.assertEqual(payload.count(current_piece), count)
+            return payload.replace(current_piece, old_piece.encode("utf-8"))
+
+        csv_bytes = (data / "エスペラント語根-日本語訳ルビ対応リスト.csv").read_bytes()
+        self.assertEqual(replace_checked(csv_bytes, "karcin," + new, "karcin," + old, 1),
+                         (legacy / "ruby.csv").read_bytes())
+
+        words = (data / "word_anno.json").read_bytes()
+        def pair(meaning):
+            return json.dumps(["karcin", meaning], ensure_ascii=False)
+        self.assertEqual(replace_checked(words, pair(new), pair(old), 1),
+                         gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
+
+        payload = (data / "置換リスト_ルビ.json").read_bytes()
+        def atom(root, size, meaning):
+            html = f'<ruby>{root}<rt class="{size}">{meaning}</rt></ruby>'
+            return json.dumps(html, ensure_ascii=False)[1:-1]
+        # Five ordinary forms and one marked root for each spelling.
+        for root, new_size, old_size in (("karcin", "XS_S", "S_S"),
+                                          ("Karcin", "XS_S", "M_M"),
+                                          ("KARCIN", "S_S", "L_L")):
+            payload = replace_checked(payload, atom(root, new_size, new), atom(root, old_size, old), 6)
+        self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
+
+    def test_karcin_manual_and_custom_annotation_sources(self):
+        app = ROOT / "Esperanto-Kanji-Ruby-JA"
+        data = app / "app_data"
+        overlay = module(app, "esp_overlay_module")
+        for edition, gloss in (("current", "ミドリガニの仲間"), ("legacy", "イソガニ属")):
+            built = overlay.build_correction("karcin/o", str(data), edition)
+            self.assertEqual(built["decomp"], "karcin/o")
+            self.assertEqual(RUBY.findall(built["ruby"][0][1]), [("karcin", gloss)])
+            self.assertEqual(RUBY.findall(overlay.segment_glosses("karcin/o", str(data), edition)[0][1]), [("karcin", gloss)])
+        # Run the actual form submission function with a custom, user-uploaded dictionary.
+        # Exercise the automatic correction pass even when the visible choice is legacy.
+        tree = ast.parse((app / "main.py").read_text("utf-8"))
+        function = next(f for f in tree.body if isinstance(f, ast.FunctionDef) and f.name == "convert_submitted_text")
+        fake_overlay = SimpleNamespace(auto_overlay_entries=Mock(return_value=[]))
+        env = {
+            "DATA_DIR": str(data), "os": __import__("os"), "List": list, "editions": module(app, "esp_assignment_edition"),
+            "import_placeholders": lambda path: [], "orchestrate_comprehensive_esperanto_text_replacement": lambda **kw: "upload",
+            "apply_ruby_html_header_and_footer": lambda text, fmt: text,
+        }
+        exec(compile(ast.Module(body=[function], type_ignores=[]), str(app / "main.py"), "exec"), env)
+        with patch.dict(sys.modules, {"esp_overlay_module": fake_overlay}):
+            env["convert_submitted_text"]("custom", ([], [], []), bundled_path=None, assignment_edition="legacy",
+                selected_option="custom", format_type="plain", letter_type="", use_parallel=False,
+                num_processes=1, explicit_occurrences=())
+        self.assertEqual(fake_overlay.auto_overlay_entries.call_args.args[-1], "current")
+
+
+if __name__ == "__main__":
+    unittest.main()

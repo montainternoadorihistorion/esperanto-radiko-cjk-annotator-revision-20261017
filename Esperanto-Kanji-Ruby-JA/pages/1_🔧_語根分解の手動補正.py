@@ -28,7 +28,6 @@ import esp_overlay_module as ov
 import esp_manual_draft as drafts
 
 DATA = DATA_DIR
-RUBY_JSON = os.path.join(DATA_DIR, '置換リスト_ルビ.json')
 KANJI_JSON = os.path.join(DATA_DIR, '置換リスト_漢字.json')
 RUBY_FMT = "HTML格式_Ruby文字_大小调整"
 KANJI_FMT = "HTML格式_Ruby文字_大小调整_汉字替换"
@@ -36,6 +35,7 @@ KANJI_FMT = "HTML格式_Ruby文字_大小调整_汉字替换"
 st.set_page_config(page_title="語根分解の手動補正", page_icon="🔧", layout="wide")
 st.title("語根分解の手動補正 (GUIで簡単に直す)")
 assignment_edition = editions.select_edition(DATA_DIR)
+RUBY_JSON = str(editions.resolve_path(DATA_DIR, "ruby", assignment_edition))
 KANJI_JSON = str(editions.resolve_path(DATA_DIR, "kanji", assignment_edition))
 st.page_link('pages/2_📦_最新データのダウンロード.py', label='再現に必要なアプリソース・データの保存方法を見る', icon="📦")
 
