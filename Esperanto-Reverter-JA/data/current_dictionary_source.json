@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "rose-bat-pine-eight-20261129",
+  "revision": "instinkt-moth-eleven-20261129",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "7f4978b3852cd1377068348251f5e9450f09e0d65b5d98efa1f00e0eeae182d3",
+  "monaco_all_sha256": "fbc09c6a43360dfc3fe9aeff336e005f5e20cb204aa51feb0528f89ef800e44e",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "f176a4b8474483baf921a44cefec79eee96b36c47a4ec7bc61b2998b709f0f62",
+  "canonical_sidecar_sha256": "f4cee5550e5e663c3b0d519a48339e4ba377674db046af360157d25d680c659a",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1096,10 +1096,54 @@
     "filateli": {
       "old": "邮ᶠᴵ",
       "current": "集邮ᶠᴵ"
+    },
+    "instinkt": {
+      "old": "本",
+      "current": "本能"
+    },
+    "piĵam": {
+      "old": "睡ᴾ",
+      "current": "睡衣"
+    },
+    "molekul": {
+      "old": "分ᴹᴸ",
+      "current": "分子"
+    },
+    "martagon": {
+      "old": "草ᴹᴳ",
+      "current": "百合ᴹ"
+    },
+    "tine": {
+      "old": "虫ᵀ",
+      "current": "蛾ᵀ"
+    },
+    "hospital": {
+      "old": "医ᴴ",
+      "current": "医院"
+    },
+    "dioskore": {
+      "old": "草ᴰᴿ",
+      "current": "薯ᴰ"
+    },
+    "sfing": {
+      "old": "天蛾",
+      "current": "蛾ˢ"
+    },
+    "akeronti": {
+      "old": "虫ᴬᴵ",
+      "current": "蛾ᴬ"
+    },
+    "ah^eronti": {
+      "old": "虫ᴬᴴ̂",
+      "current": "蛾ᴬᴴ̂"
+    },
+    "atropos": {
+      "old": "虫ᴬᴾ",
+      "current": "蛾ᴬᵀ"
     }
   },
-  "current_csv_sha256": "eb77274b487d7088882e0cbdee09e815ef17dc7cf9f2bcec18c299dbc32e919e",
-  "current_snippet_csv_sha256": "2ff6fd89f5d432449622b97c98fb876399a87f9f2d7ea9fd357058d3173c541a",
+  "current_csv_sha256": "65e75bd335b29d519953bffc290d31ef68f5aa2ce4f7f604365b1269c6a3d395",
+  "current_snippet_csv_sha256": "80a1a77e5e9af1b3f16421d2ea10cb5a558255056680899c3df71b61377870c9",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1288,13 +1332,24 @@
     "兽ᴾᵀ": "pterop",
     "兽ⱽᴸ": "valabi",
     "邮ᶠ": "filatel",
-    "邮ᶠᴵ": "filateli"
+    "邮ᶠᴵ": "filateli",
+    "本": "instinkt",
+    "睡ᴾ": "piĵam",
+    "分ᴹᴸ": "molekul",
+    "草ᴹᴳ": "martagon",
+    "虫ᵀ": "tine",
+    "医ᴴ": "hospital",
+    "草ᴰᴿ": "dioskore",
+    "天蛾": "sfing",
+    "虫ᴬᴵ": "akeronti",
+    "虫ᴬᴴ̂": "ah^eronti",
+    "虫ᴬᴾ": "atropos"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10834,
+  "current_csv_count": 10845,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -1536,5 +1591,7 @@
   "centimetr_mikoriz_ding_20261129_manifest": "data/centimetr_mikoriz_ding_20261129.json",
   "centimetr_mikoriz_ding_20261129_manifest_sha256": "9fad176ec4537d03aa803c8aa5456f46124eebf482789df12f287f588772fcc2",
   "rose_bat_pine_eight_20261129_manifest": "data/rose_bat_pine_eight_20261129.json",
-  "rose_bat_pine_eight_20261129_manifest_sha256": "b12f8b5a3b6f23387f409d6ef125895b81bb3634101f7f6a6ebf49f859d5f542"
+  "rose_bat_pine_eight_20261129_manifest_sha256": "b12f8b5a3b6f23387f409d6ef125895b81bb3634101f7f6a6ebf49f859d5f542",
+  "instinkt_moth_eleven_20261129_manifest": "data/instinkt_moth_eleven_20261129.json",
+  "instinkt_moth_eleven_20261129_manifest_sha256": "4b2dd6f8d34d79f63bad9fb5fb1e289eec0d36aecdd0cfb18013af49a41aa1d7"
 }

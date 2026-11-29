@@ -48,6 +48,17 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'instinkt': ('本', '本能'),
+    'piĵam': ('睡ᴾ', '睡衣'),
+    'molekul': ('分ᴹᴸ', '分子'),
+    'martagon': ('草ᴹᴳ', '百合ᴹ'),
+    'tine': ('虫ᵀ', '蛾ᵀ'),
+    'hospital': ('医ᴴ', '医院'),
+    'dioskore': ('草ᴰᴿ', '薯ᴰ'),
+    'sfing': ('天蛾', '蛾ˢ'),
+    'akeronti': ('虫ᴬᴵ', '蛾ᴬ'),
+    'aĥeronti': ('虫ᴬᴴ̂', '蛾ᴬᴴ̂'),
+    'atropos': ('虫ᴬᴾ', '蛾ᴬᵀ'),
     'eglanteri': ('草ᴱᴬ', '玫ᴱ'),
     'ocelot': ('兽ᴼᶜ', '猫ᴼ'),
     'skvaten': ('鱼ˢⱽ', '鲨ˢᵀ'),
