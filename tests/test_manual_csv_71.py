@@ -48,6 +48,17 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'teleskop': ('镜ᵀ', '远镜ˢᴷ'),
+    'kiang': ('兽ᴷ', '驴ᴷ'),
+    'stratus': ('层ˢ', '层云'),
+    'balot': ('票ᴮᴬ', '投票'),
+    'bantam': ('鸟ᴮᴺ', '鸡ᴮ'),
+    'vanes': ('虫ⱽᴺ', '蝶ⱽ'),
+    'pumik': ('磨ᴾᴹ', '浮石'),
+    'kilometr': ('千ᴷ', '千ᴷᴵ米'),
+    'milimetr': ('毫ᴹᴹ', '毫米'),
+    'pinastr': ('木ᴾᴿ', '松ᴾˢ'),
+    'pipistrel': ('兽ᴾᴾ', '蝠ᴾ'),
     'ligatur': ('结扎', '结ᴸᵀ'),
     # 2026-11-01 adopted labels and their identifier-only collision owners.
     'karot': ("胡萝卜", "参ᴷ"),

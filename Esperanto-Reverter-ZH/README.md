@@ -1,3 +1,7 @@
+## 2026-11-29　望远镜、层云、投票、浮石等11个词根的逆向转换
+
+新版将“远镜ˢᴷo”“层云o”“投票o”“浮石o”“千ᴷᴵ米o”“毫米o”分别还原为 teleskopo、stratuso、baloto、pumiko、kilometro、milimetro。“驴ᴷ”“鸡ᴮ”“蝶ⱽ”“松ᴾˢ”“蝠ᴾ”分别对应 kiang、bantam、vanes、pinastr、pipistrel。新版也能还原这11个词根的旧写法。固定旧版保留“层云o”“投票o”“浮石o”的原有读法。
+
 ## 2026-11-29　蟹属、马属、白菜和电极的逆向转换
 
 新版将“蟹ᴷᶜo”“马ᴱo”“白菜o”“电极o”依次还原为 karcino、ekvo、pecajo、elektrodo。两个版本都将“片aj”还原为 pecaj。固定旧版将“白菜o”和“电极o”分别还原为 blanklegomo 和 elektrekstremo。两版均保留“虾ᴷᶜ”“兽ᴱ”“草ᴾᶜ”“极ᴱᴸ”的原有读法。

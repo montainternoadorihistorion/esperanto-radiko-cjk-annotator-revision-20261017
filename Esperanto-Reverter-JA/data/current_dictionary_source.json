@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "karcin-ekv-pecaj-elektrod-20261129",
+  "revision": "teleskop-pumik-eleven-20261129",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "919936fb5942a449ffdcd1f5ea34eff43c0b4ff4390f1251559efde203198ea0",
+  "monaco_all_sha256": "074ab2d7ce1a5acf8a701f74c80ba82958b4c9197e1460cd22c0aeb70be9ae55",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "8fbbaecb06de1507636b3cce464170e5b9c6e0acdf5a58c3f86996d3605bf751",
+  "canonical_sidecar_sha256": "d71d8594dec5ff019c75f9894cf1068020bce52150fb3b0922fc9b2f32366a99",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1008,10 +1008,54 @@
     "elektrod": {
       "old": "极ᴱᴸ",
       "current": "电极"
+    },
+    "teleskop": {
+      "old": "镜ᵀ",
+      "current": "远镜ˢᴷ"
+    },
+    "kiang": {
+      "old": "兽ᴷ",
+      "current": "驴ᴷ"
+    },
+    "stratus": {
+      "old": "层ˢ",
+      "current": "层云"
+    },
+    "balot": {
+      "old": "票ᴮᴬ",
+      "current": "投票"
+    },
+    "bantam": {
+      "old": "鸟ᴮᴺ",
+      "current": "鸡ᴮ"
+    },
+    "vanes": {
+      "old": "虫ⱽᴺ",
+      "current": "蝶ⱽ"
+    },
+    "pumik": {
+      "old": "磨ᴾᴹ",
+      "current": "浮石"
+    },
+    "kilometr": {
+      "old": "千ᴷ",
+      "current": "千ᴷᴵ米"
+    },
+    "milimetr": {
+      "old": "毫ᴹᴹ",
+      "current": "毫米"
+    },
+    "pinastr": {
+      "old": "木ᴾᴿ",
+      "current": "松ᴾˢ"
+    },
+    "pipistrel": {
+      "old": "兽ᴾᴾ",
+      "current": "蝠ᴾ"
     }
   },
-  "current_csv_sha256": "4e21e3580ab1c9c297fa20464c14642f10103654f18eb60b775f69003f7f9ccd",
-  "current_snippet_csv_sha256": "e5f3c7d77c9467fbbfea6f69b55b9b8d81b5555d4831e125589f84fbae56d818",
+  "current_csv_sha256": "beddb829b40f5087654dc42d3722a8f740f8f2ef291eac61b93df54fec88ed2f",
+  "current_snippet_csv_sha256": "53f094a67d267b883cff73cf44cb9f5f48fb4604e550d36f4fa6b34977a239c0",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1178,13 +1222,24 @@
     "虾ᴷᶜ": "karcin",
     "兽ᴱ": "ekv",
     "草ᴾᶜ": "pecaj",
-    "极ᴱᴸ": "elektrod"
+    "极ᴱᴸ": "elektrod",
+    "镜ᵀ": "teleskop",
+    "兽ᴷ": "kiang",
+    "层ˢ": "stratus",
+    "票ᴮᴬ": "balot",
+    "鸟ᴮᴺ": "bantam",
+    "虫ⱽᴺ": "vanes",
+    "磨ᴾᴹ": "pumik",
+    "千ᴷ": "kilometr",
+    "毫ᴹᴹ": "milimetr",
+    "木ᴾᴿ": "pinastr",
+    "兽ᴾᴾ": "pipistrel"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10812,
+  "current_csv_count": 10823,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -1420,5 +1475,7 @@
   "tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest": "data/tazet_makaon_turbot_uter_pirus_eklezi_20261128.json",
   "tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest_sha256": "9d458397e4fc01c76f716b01691fa6b61a8725780ed1c6b2846256fb9a4d052c",
   "karcin_ekv_pecaj_elektrod_20261129_manifest": "data/karcin_ekv_pecaj_elektrod_20261129.json",
-  "karcin_ekv_pecaj_elektrod_20261129_manifest_sha256": "a8176b1dd6f3593d8043f5d2a4b86381682341179e1ad889af8d237066d26336"
+  "karcin_ekv_pecaj_elektrod_20261129_manifest_sha256": "a8176b1dd6f3593d8043f5d2a4b86381682341179e1ad889af8d237066d26336",
+  "teleskop_pumik_eleven_20261129_manifest": "data/teleskop_pumik_eleven_20261129.json",
+  "teleskop_pumik_eleven_20261129_manifest_sha256": "181942f52dc142caed7e8fc3dbb48ccd4a574d473255599ce86ba28be6556948"
 }

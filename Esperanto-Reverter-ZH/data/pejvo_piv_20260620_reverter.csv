@@ -837,6 +837,7 @@ dodekaedr,十二面ᴱ,0,dodekaedr,9026
 sonet,十四行诗,0,sonet,7829
 kilogram,千ᴷᴵ克,0,kilogram,10287
 kilolitr,千ᴷᴵ升,0,kilolitr,9461
+kilometr,千ᴷᴵ米,0,kilometr,136
 hemiplegi,半瘫ᴾᴸ,0,hemiplegi,9291
 sinergi,协同作用,0,sinergi,reverse-alias:20261017
 monist,单ᴹᴼ家,0,monist,9669
@@ -1589,6 +1590,7 @@ telekinez,远动ᴷᶻ,0,telekinez,10088
 telefon,远声ᶠᴼ,0,telefon,10354
 telefotograf,远拍记ᴳ,0,telefotograf,10087
 telemetri,远测ᴹᵀ,0,telemetri,10092
+teleskop,远镜ˢᴷ,0,teleskop,3891
 moderator,适ᴹ具ᴬ,0,moderator,9667
 rekursi,递归ᴿˢ,0,rekursi,7489
 diakron,通ᴰ时ᴷ,0,diakron,8995
@@ -1871,7 +1873,7 @@ orcin,兽ᴼᴿ,0,orcin,reverse-alias:20261121
 orikterop,兽ᴼᵀ,0,orikterop,1507
 ocelot,兽ᴼᶜ,0,ocelot,1485
 pakiderm,兽ᴾᴷ,0,pakiderm,reverse-alias:20261123
-pipistrel,兽ᴾᴾ,0,pipistrel,1508
+pipistrel,兽ᴾᴾ,0,pipistrel,reverse-alias:20261129
 procion,兽ᴾᴿ,0,procion,1489
 pterop,兽ᴾᵀ,0,pterop,1486
 tragelaf,兽ᵀᴳ,0,tragelaf,1504
@@ -2581,7 +2583,7 @@ palakvi,木ᴾᴸ,0,palakvi,549
 pumili,木ᴾᴹ,0,pumili,reverse-alias:20261128
 pandan,木ᴾᴺ,0,pandan,524
 papaŭ,木ᴾᴾ,0,papau^,500
-pinastr,木ᴾᴿ,0,pinastr,551
+pinastr,木ᴾᴿ,0,pinastr,reverse-alias:20261129
 pitang,木ᴾᵀ,0,pitang,525
 pistaci,木ᴾᶜ,0,pistaci,552
 paŭlovni,木ᴾⱽ,0,pau^lovni,582
@@ -2639,6 +2641,7 @@ striat,条ˢᵀ,0,striat,4395
 teniicid,条虫杀,0,teniicid,10096
 kalikl,杯ᴷᴸ,0,kalikl,1706
 kup,杯ᴷᴾ,0,kup,1704
+pinastr,松ᴾˢ,0,pinastr,551
 pini,松ᴾᴵ,0,pini,4046
 pumili,松ᴾᴹ,0,pumili,526
 pinofit,松植ᶠ,0,pinofit,9851
@@ -2719,7 +2722,7 @@ furunk,毒疮ᶠ,0,furunk,8268
 pleŭronekt,比目鱼,0,pleu^ronekt,7552
 trikopter,毛ᵀ翅,0,trikopter,10160
 trikofit,毛癣菌,0,trikofit,8341
-milimetr,毫ᴹᴹ,0,milimetr,4131
+milimetr,毫ᴹᴹ,0,milimetr,reverse-alias:20261129
 demokrat,民ᴰᴱ,0,demokrat,1300
 pleb,民ᴾᴸ,0,pleb,1301
 argon,气ᴬᴳ,0,argon,1419
@@ -3000,7 +3003,7 @@ magnetostring,磁勒ˢ,0,magnetostring,9578
 magnetosfer,磁球ˢ,0,magnetosfer,9576
 magnetometr,磁计ᴹ,0,magnetometr,9574
 magnetit,磁铁矿,0,magnetit,10409
-pumik,磨ᴾᴹ,0,pumik,3301
+pumik,磨ᴾᴹ,0,pumik,reverse-alias:20261129
 fosfo,磷ᶠᴼ,0,fosfo,6026
 fosfor,磷ᶠᴿ,0,fosfor,6025
 fosfat,磷盐ᴬ,0,fosfat,10258
@@ -3015,7 +3018,7 @@ teist,神ᵀ家,0,teist,8970
 deism,神主义,0,deism,8969
 deist,神家ᴰ,0,deist,reverse-alias:20261123
 mitomani,神话狂,0,mitomani,10309
-balot,票ᴮᴬ,0,balot,3317
+balot,票ᴮᴬ,0,balot,reverse-alias:20261129
 ĉek,票ᶜ̂,0,ĉek,3316
 prohib,禁ᴾᴿ,0,prohib,4890
 ion,离子ᴵ,0,ion,6106
@@ -3741,7 +3744,7 @@ falen,虫ᶠᴸ,0,falen,2618
 frigan,虫ᶠᴿ,0,frigan,2628
 fuzulin,虫ᶠᶻ,0,fuzulin,2644
 vukeri,虫ⱽᴷ,0,vukeri,2639
-vanes,虫ⱽᴺ,0,vanes,2624
+vanes,虫ⱽᴺ,0,vanes,reverse-alias:20261129
 astak,虾ᴬˢ,0,astak,5822
 dromi,虾ᴰᴿ,0,dromi,5828
 krangon,虾ᴷᴺ,0,krangon,5837
@@ -4234,7 +4237,7 @@ avocet,鸟ᴬⱽ,0,avocet,1085
 bobolink,鸟ᴮᴮ,0,bobolink,1121
 bukorak,鸟ᴮᴷ,0,bukorak,1153
 bombicil,鸟ᴮᴹ,0,bombicil,1122
-bantam,鸟ᴮᴺ,0,bantam,1086
+bantam,鸟ᴮᴺ,0,bantam,reverse-alias:20261129
 bernikl,鸟ᴮᴿ,0,bernikl,1106
 botaŭr,鸟ᴮᵀ,0,botau^r,1038
 bucer,鸟ᴮᶜ,0,bucer,1067
@@ -4820,7 +4823,7 @@ ekv,兽ᴱ,0,ekv,reverse-alias:20261129
 gaŭr,兽ᴳ,0,gau^r,1458
 hin,兽ᴴ,0,hin,1455
 izatis,兽ᴵ,0,izatis,reverse-alias:20261120
-kiang,兽ᴷ,0,kiang,1468
+kiang,兽ᴷ,0,kiang,reverse-alias:20261129
 lutr,兽ᴸ,0,lutr,1442
 mirmekofag,兽ᴹ,0,mirmekofag,1444
 nazu,兽ᴺ,0,nazu,1460
@@ -5027,7 +5030,7 @@ dodeka,十二,0,dodeka,7120
 miliard,十亿,0,miliard,4575
 kruc,十字,0,kruc,2710
 oktobr,十月,0,oktobr,286
-kilometr,千ᴷ,0,kilometr,136
+kilometr,千ᴷ,0,kilometr,reverse-alias:20261129
 mileni,千年,0,mileni,7776
 skolopendr,千足,0,skolopendr,9463
 sor,升ˢ,0,sor,7133
@@ -5614,8 +5617,9 @@ kulas,尾ᴷ,0,kulas,3911
 pis,尿ᴾ,0,pis,4907
 ure,尿素,0,ure,6445
 uretr,尿道,0,uretr,7494
-stratus,层ˢ,0,stratus,3364
+stratus,层ˢ,0,stratus,reverse-alias:20261129
 tavol,层ᵀ,0,tavol,3363
+stratus,层云,0,stratus,3364
 ametrop,屈光,0,ametrop,8037
 merd,屎ᴹ,0,merd,7389
 genr,属ᴳ,0,genr,2916
@@ -5896,6 +5900,7 @@ inhibici,抑ᴵ,0,inhibici,6488
 jamb,抑扬,0,jamb,6295
 spekul,投ˢ,0,spekul,1220
 spekulaci,投机,0,spekulaci,8499
+balot,投票,0,balot,3317
 invest,投资,0,invest,6198
 anti,抗ᴬ,0,anti,3519
 rezist,抗ᴿ,0,rezist,3520
@@ -6468,6 +6473,7 @@ kapilar,毛细,0,kapilar,6783
 flanel,毛绒,0,flanel,8297
 raŭp,毛虫,0,raŭp,5915
 miligram,毫克,0,miligram,9653
+milimetr,毫米,0,milimetr,4131
 demokrati,民ᴰ,0,demokrati,1299
 civil,民ᶜ,0,civil,1298
 folklor,民俗,0,folklor,6681
@@ -6573,6 +6579,7 @@ geodezi,测地,0,geodezi,7628
 romantik,浪漫,0,romantik,7108
 pelag,浮ᴾ,0,pelag,6670
 plankton,浮游,0,plankton,7613
+pumik,浮石,0,pumik,3301
 holoturi,海参,0,holoturi,8329
 asteri,海星,0,asteri,8088
 aŭreli,海月,0,au^reli,8264
@@ -7771,9 +7778,11 @@ mincikad,蝉ᴹ,0,mincikad,5596
 skorpen,蝎鱼,0,skorpen,7969
 lokust,蝗ᴸ,0,lokust,5433
 desmod,蝠ᴰ,0,desmod,1475
+pipistrel,蝠ᴾ,0,pipistrel,1508
 filostom,蝠ᶠ,0,filostom,8599
 lepidopter,蝶ᴸ,0,lepidopter,5276
 makaon,蝶ᴹ,0,makaon,2636
+vanes,蝶ⱽ,0,vanes,2624
 helik,螺ᴴ,0,helik,4390
 limak,螺ᴸ,0,limak,4389
 spiril,螺菌,0,spiril,7258
@@ -8236,7 +8245,7 @@ binokl,镜ᴮ,0,binokl,3897
 lupe,镜ᴸ,0,lupe,3890
 monokl,镜ᴹ,0,monokl,3896
 reflektor,镜ᴿ,0,reflektor,3895
-teleskop,镜ᵀ,0,teleskop,3891
+teleskop,镜ᵀ,0,teleskop,reverse-alias:20261129
 estr,长ᴱ,0,estr,236
 kapitan,长ᴷ,0,kapitan,237
 trombon,长号,0,trombon,7068
@@ -8441,6 +8450,7 @@ maneĝ,驯马,0,maneg^,8283
 rangifer,驯鹿,0,rangifer,7853
 ekzorc,驱魔,0,ekzorc,7079
 barĝ,驳ᴮ,0,barg^,5179
+kiang,驴ᴷ,0,kiang,1468
 rezident,驻官,0,rezident,7869
 alpak,驼ᴬ,0,alpak,5819
 alk,驼鹿,0,alk,8064
@@ -8522,6 +8532,7 @@ upup,鸟ᵁ,0,upup,1023
 cikoni,鸟ᶜ,0,cikoni,1016
 fitis,鸟ᶠ,0,fitis,1071
 vanel,鸟ⱽ,0,vanel,1036
+bantam,鸡ᴮ,0,bantam,1086
 galin,鸡ᴳ,0,galin,2694
 blek,鸣ᴮ,0,blek,4948
 gak,鸣ᴳ,0,gak,4956
