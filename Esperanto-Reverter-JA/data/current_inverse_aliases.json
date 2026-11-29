@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "karcin-ekv-pecaj-elektrod-20261129",
-  "current_csv_sha256": "4e21e3580ab1c9c297fa20464c14642f10103654f18eb60b775f69003f7f9ccd",
+  "dictionary_revision": "teleskop-pumik-eleven-20261129",
+  "current_csv_sha256": "beddb829b40f5087654dc42d3722a8f740f8f2ef291eac61b93df54fec88ed2f",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

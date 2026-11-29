@@ -836,6 +836,7 @@ dodekaedr,十二面ᴱ
 sonet,十四行诗
 kilogram,千ᴷᴵ克
 kilolitr,千ᴷᴵ升
+kilometr,千ᴷᴵ米
 hemiplegi,半瘫ᴾᴸ
 sinergi,协同作用
 monist,单ᴹᴼ家
@@ -1588,6 +1589,7 @@ telekinez,远动ᴷᶻ
 telefon,远声ᶠᴼ
 telefotograf,远拍记ᴳ
 telemetri,远测ᴹᵀ
+teleskop,远镜ˢᴷ
 moderator,适ᴹ具ᴬ
 rekursi,递归ᴿˢ
 diakron,通ᴰ时ᴷ
@@ -2638,6 +2640,7 @@ striat,条ˢᵀ
 teniicid,条虫杀
 kalikl,杯ᴷᴸ
 kup,杯ᴷᴾ
+pinastr,松ᴾˢ
 pini,松ᴾᴵ
 pumili,松ᴾᴹ
 pinofit,松植ᶠ
@@ -5615,6 +5618,7 @@ ure,尿素
 uretr,尿道
 stratus,层ˢ
 tavol,层ᵀ
+stratus,层云
 ametrop,屈光
 merd,屎ᴹ
 genr,属ᴳ
@@ -5895,6 +5899,7 @@ inhibici,抑ᴵ
 jamb,抑扬
 spekul,投ˢ
 spekulaci,投机
+balot,投票
 invest,投资
 anti,抗ᴬ
 rezist,抗ᴿ
@@ -6467,6 +6472,7 @@ kapilar,毛细
 flanel,毛绒
 raŭp,毛虫
 miligram,毫克
+milimetr,毫米
 demokrati,民ᴰ
 civil,民ᶜ
 folklor,民俗
@@ -6572,6 +6578,7 @@ geodezi,测地
 romantik,浪漫
 pelag,浮ᴾ
 plankton,浮游
+pumik,浮石
 holoturi,海参
 asteri,海星
 aŭreli,海月
@@ -7770,9 +7777,11 @@ mincikad,蝉ᴹ
 skorpen,蝎鱼
 lokust,蝗ᴸ
 desmod,蝠ᴰ
+pipistrel,蝠ᴾ
 filostom,蝠ᶠ
 lepidopter,蝶ᴸ
 makaon,蝶ᴹ
+vanes,蝶ⱽ
 helik,螺ᴴ
 limak,螺ᴸ
 spiril,螺菌
@@ -8440,6 +8449,7 @@ maneĝ,驯马
 rangifer,驯鹿
 ekzorc,驱魔
 barĝ,驳ᴮ
+kiang,驴ᴷ
 rezident,驻官
 alpak,驼ᴬ
 alk,驼鹿
@@ -8521,6 +8531,7 @@ upup,鸟ᵁ
 cikoni,鸟ᶜ
 fitis,鸟ᶠ
 vanel,鸟ⱽ
+bantam,鸡ᴮ
 galin,鸡ᴳ
 blek,鸣ᴮ
 gak,鸣ᴳ

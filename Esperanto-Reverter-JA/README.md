@@ -1,3 +1,7 @@
+## 2026-11-29　望遠鏡・層雲・投票・軽石など11語根の逆変換
+
+新版では「远镜ˢᴷo」「层云o」「投票o」「浮石o」「千ᴷᴵ米o」「毫米o」が teleskopo、stratuso、baloto、pumiko、kilometro、milimetro に戻ります。「驴ᴷ」「鸡ᴮ」「蝶ⱽ」「松ᴾˢ」「蝠ᴾ」はそれぞれ kiang、bantam、vanes、pinastr、pipistrel です。以前の11表記も復元できます。固定旧版では「层云o」「投票o」「浮石o」の従来の読みを保持します。
+
 ## 2026-11-29　カニ属・ウマ属・白菜・電極の逆変換
 
 新版では「蟹ᴷᶜo」「马ᴱo」「白菜o」「电极o」がそれぞれ karcino、ekvo、pecajo、elektrodo に戻ります。「片aj」は両版で pecaj です。固定旧版では「白菜o」を blanklegomo、「电极o」を elektrekstremo と読みます。以前の「虾ᴷᶜ」「兽ᴱ」「草ᴾᶜ」「极ᴱᴸ」も両版で復元できます。
