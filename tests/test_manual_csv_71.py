@@ -48,6 +48,9 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'centimetr': ('厘ᶜᴹ', '厘米'),
+    'mikoriz': ('菌ᴹᶻ', '菌根'),
+    'ding': ('兽ᴰ', '犬ᴰᴺ'),
     'teleskop': ('镜ᵀ', '远镜ˢᴷ'),
     'kiang': ('兽ᴷ', '驴ᴷ'),
     'stratus': ('层ˢ', '层云'),
