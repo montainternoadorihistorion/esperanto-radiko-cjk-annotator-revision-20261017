@@ -1,6 +1,8 @@
 """Regression tests for the ordinary adjective pecaj and the explicitly selected plant."""
 import ast
 import csv
+import gzip
+import json
 import importlib.util
 from pathlib import Path
 import re
@@ -93,6 +95,40 @@ class ForwardKarcinPecajTests(unittest.TestCase):
                                 self.assertEqual(RUBY.findall(exact), [(root, meaning)])
                                 self.assertEqual(render("karcino"), exact + "o")
             ed._load_lists_cached.clear()
+
+    def test_legacy_japanese_gloss_downloads_match_all_other_current_bytes(self):
+        # Reconstruct the selected legacy dictionaries from current bytes. These
+        # checks also allow subsequent shared glosses to evolve in both editions.
+        data = ROOT / "Esperanto-Kanji-Ruby-JA/app_data"
+        legacy = ROOT / "assignment_editions/legacy/JA"
+        old = "イソガニ属"
+        new = "ミドリガニの仲間"
+
+        def replace_checked(payload, current_piece, old_piece, count):
+            current_piece = current_piece.encode("utf-8")
+            self.assertEqual(payload.count(current_piece), count)
+            return payload.replace(current_piece, old_piece.encode("utf-8"))
+
+        csv_bytes = (data / "エスペラント語根-日本語訳ルビ対応リスト.csv").read_bytes()
+        self.assertEqual(replace_checked(csv_bytes, "karcin," + new, "karcin," + old, 1),
+                         (legacy / "ruby.csv").read_bytes())
+
+        words = (data / "word_anno.json").read_bytes()
+        def pair(meaning):
+            return json.dumps(["karcin", meaning], ensure_ascii=False)
+        self.assertEqual(replace_checked(words, pair(new), pair(old), 1),
+                         gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
+
+        payload = (data / "置換リスト_ルビ.json").read_bytes()
+        def atom(root, size, meaning):
+            html = f'<ruby>{root}<rt class="{size}">{meaning}</rt></ruby>'
+            return json.dumps(html, ensure_ascii=False)[1:-1]
+        # Five ordinary forms and one marked root for each spelling.
+        for root, new_size, old_size in (("karcin", "XS_S", "S_S"),
+                                          ("Karcin", "XS_S", "M_M"),
+                                          ("KARCIN", "S_S", "L_L")):
+            payload = replace_checked(payload, atom(root, new_size, new), atom(root, old_size, old), 6)
+        self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
         app = ROOT / "Esperanto-Kanji-Ruby-JA"
