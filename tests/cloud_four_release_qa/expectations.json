@@ -1,0 +1,204 @@
+{
+  "forward_source": "karcino ekvo pecajo elektrodo apetito\n@karcin@o @ekv@o @pecaj@o @elektrod@o @apetit@o\npecaj pecajn pecajon pecajoj pecajojn @pecaj@ @pec@aj %pecaj%\nalte alteo @alte@ @alt@e @alte@o krabo ĉevalo karcinomo\nLa pecaj ŝtonoj. Bonan apetiton!\n@pecajn@ @pecajon@ @pecajoj@ @pecajojn@ @pecaj@on",
+  "forward": {
+    "JA": [
+      {
+        "edition": "current",
+        "mode": "pure",
+        "output_sha256": "7abd613b6824077e3a54d431b5eaea59c047d386e30f2f05ce6f7bcbaedac459",
+        "core_sha256": "7abd613b6824077e3a54d431b5eaea59c047d386e30f2f05ce6f7bcbaedac459",
+        "signature": "2752083f5d7383f3d87ebcc4ad284143c9fad6ce80aca450f1d73f26edc45c1d",
+        "filename": "置換結果_current_2752083f5d73.txt",
+        "expected_text": "蟹ᴷᶜo 马ᴱo 白菜o 电极o 欲ᴬo\n蟹ᴷᶜo 马ᴱo 白菜o 电极o 欲ᴬo\n片aj 片ajn 白菜on 白菜oj 白菜ojn 白菜 片aj pecaj\n高e 立葵o 立葵 高e 立葵o 蟹o 马o 癌ᴷᴿo\nLa 片aj 石oj. 良an 欲ᴬon!\n片ajn 白菜on 白菜oj 白菜ojn 白菜on"
+      },
+      {
+        "edition": "current",
+        "mode": "kanji",
+        "output_sha256": "ac7526cac3e9e119328ebc77d0a50ce1c0c4d1988ef999eb534d12cf8fc12652",
+        "core_sha256": "42ee115fe820449bd43b77f64f98a563a19828bfc8d5a931688030c1ad08452a",
+        "signature": "0a568186cf19d2188ec0d1fe49bec2f3c75f256c0a378d53346823240100c6ca",
+        "filename": "置換結果_current_0a568186cf19.html"
+      },
+      {
+        "edition": "current",
+        "mode": "ruby",
+        "output_sha256": "37d760a16a1747ab28292f6fca590a52f6c2d783d95aa1def722ad7086ce4d95",
+        "core_sha256": "429a139a4d8904a17570f81bfcbf2cd0070e3b632f25037e6a31d238d4fab435",
+        "signature": "e3d917f657ac910484a20a911dcbcd197e01c24c49f925e03a4e14ab1bd18c41",
+        "filename": "置換結果_current_e3d917f657ac.html"
+      },
+      {
+        "edition": "legacy",
+        "mode": "pure",
+        "output_sha256": "e0c50dfaf6969f4d009283f1161186739a272653cef77f84bb61a1443b6ea5da",
+        "core_sha256": "e0c50dfaf6969f4d009283f1161186739a272653cef77f84bb61a1443b6ea5da",
+        "signature": "b8713c890df545a6018674bf9f6c85aeda44a0b50e46d6b6bf867c1f98d953ad",
+        "filename": "置換結果_legacy_b8713c890df5.txt",
+        "expected_text": "虾ᴷᶜo 兽ᴱo 草ᴾᶜo 极ᴱᴸo 欲ᴬo\n虾ᴷᶜo 兽ᴱo 草ᴾᶜo 极ᴱᴸo 欲ᴬo\n草ᴾᶜ 片ajn 草ᴾᶜon 草ᴾᶜoj 草ᴾᶜojn 草ᴾᶜ 片aj pecaj\n高e 立葵o 立葵 高e 立葵o 蟹o 马o 癌ᴷᴿo\nLa 草ᴾᶜ 石oj. 良an 欲ᴬon!\n草ᴾᶜn 草ᴾᶜ分 草ᴾᶜoj 草ᴾᶜojn 草ᴾᶜon"
+      },
+      {
+        "edition": "legacy",
+        "mode": "kanji",
+        "output_sha256": "6ac4bc68040dd544d2df2413c145e7c0da9d3f96968e36d3a242b66475629837",
+        "core_sha256": "7dfa8431b701b15f1a9a56bc188c778a5dd23f3fd17f4f33377462b697d52bfc",
+        "signature": "ae821fa7bd4a83e3ff965740282b1beac90324cfcabf58993e7f2983474f4cd6",
+        "filename": "置換結果_legacy_ae821fa7bd4a.html"
+      },
+      {
+        "edition": "legacy",
+        "mode": "ruby",
+        "output_sha256": "f2a790c4ee1f21a97a723858937cb25e9330b7255dfd77da44d15a2daeb0456f",
+        "core_sha256": "b3c5c73d3868f08c42b9ec36da35a422440ef3b7e6c4513a6ff04dbd6a343d4b",
+        "signature": "bd5cc431208adbedc1c874f340d4dd8c45c5918588ca087de9d5e73c8eb7a74d",
+        "filename": "置換結果_legacy_bd5cc431208a.html"
+      }
+    ],
+    "ZH": [
+      {
+        "edition": "current",
+        "mode": "pure",
+        "output_sha256": "7abd613b6824077e3a54d431b5eaea59c047d386e30f2f05ce6f7bcbaedac459",
+        "core_sha256": "7abd613b6824077e3a54d431b5eaea59c047d386e30f2f05ce6f7bcbaedac459",
+        "signature": "a188150cfcafbb49be9c357f936520f9f30b1de938f04801ffd478e4e7842ded",
+        "filename": "转换结果_current_a188150cfcaf.txt",
+        "expected_text": "蟹ᴷᶜo 马ᴱo 白菜o 电极o 欲ᴬo\n蟹ᴷᶜo 马ᴱo 白菜o 电极o 欲ᴬo\n片aj 片ajn 白菜on 白菜oj 白菜ojn 白菜 片aj pecaj\n高e 立葵o 立葵 高e 立葵o 蟹o 马o 癌ᴷᴿo\nLa 片aj 石oj. 良an 欲ᴬon!\n片ajn 白菜on 白菜oj 白菜ojn 白菜on"
+      },
+      {
+        "edition": "current",
+        "mode": "kanji",
+        "output_sha256": "7489140ecd92eb0f786471f6a3c61b2064b3e94d0df252bddd780e33c8b02d1a",
+        "core_sha256": "9a512351e31e087465320376ab3111b94c69c9322539cba4a583d5adf68fd275",
+        "signature": "d3585bdc2f3240bca2cf58601443adc312cf07cbb4edbd8b6d577c3ef89fd05a",
+        "filename": "转换结果_current_d3585bdc2f32.html"
+      },
+      {
+        "edition": "current",
+        "mode": "ruby",
+        "output_sha256": "418d8692f4ac80b2cd56a970468058e90b600a2da74cea488cb68c09b219d179",
+        "core_sha256": "2a6df6a56dd1441bc7101d0e52166b147c295108141bd56b53b5dc7f960b4884",
+        "signature": "87bf71f9b6ab963951c3d620c371895352bde694f58b16489df50b65568d9ebd",
+        "filename": "转换结果_current_87bf71f9b6ab.html"
+      },
+      {
+        "edition": "legacy",
+        "mode": "pure",
+        "output_sha256": "e0c50dfaf6969f4d009283f1161186739a272653cef77f84bb61a1443b6ea5da",
+        "core_sha256": "e0c50dfaf6969f4d009283f1161186739a272653cef77f84bb61a1443b6ea5da",
+        "signature": "a7e27d6a948f392f47e766f6e6f204e4fc5173f4515566a662ccaf97e14f41fa",
+        "filename": "转换结果_legacy_a7e27d6a948f.txt",
+        "expected_text": "虾ᴷᶜo 兽ᴱo 草ᴾᶜo 极ᴱᴸo 欲ᴬo\n虾ᴷᶜo 兽ᴱo 草ᴾᶜo 极ᴱᴸo 欲ᴬo\n草ᴾᶜ 片ajn 草ᴾᶜon 草ᴾᶜoj 草ᴾᶜojn 草ᴾᶜ 片aj pecaj\n高e 立葵o 立葵 高e 立葵o 蟹o 马o 癌ᴷᴿo\nLa 草ᴾᶜ 石oj. 良an 欲ᴬon!\n草ᴾᶜn 草ᴾᶜ分 草ᴾᶜoj 草ᴾᶜojn 草ᴾᶜon"
+      },
+      {
+        "edition": "legacy",
+        "mode": "kanji",
+        "output_sha256": "da4441754668d129265349cf8b371fa5a33bc4703fae992cb6e67fc729b79766",
+        "core_sha256": "bd934e044b62c1d44de79324135385d4665723127b59c62e7f3c9a6e94f3f795",
+        "signature": "53289b10114f728073690bbe406b3cbe38b729f4d5b5b78e1ad5ec1bcf9f1541",
+        "filename": "转换结果_legacy_53289b10114f.html"
+      },
+      {
+        "edition": "legacy",
+        "mode": "ruby",
+        "output_sha256": "18273bec7fc38277437a80b5291dc66a148d5491f8f4eb0d902fb51119aadb7b",
+        "core_sha256": "b6d237477da7585c0f1654cf7602644fcbed16cf84d7e8306abd784dae861fd7",
+        "signature": "1bc9283ced8064d6a8012ff905478c257fabd28ed18cb62500a47c93dea9e448",
+        "filename": "转换结果_legacy_1bc9283ced80.html"
+      }
+    ],
+    "KO": [
+      {
+        "edition": "current",
+        "mode": "pure",
+        "output_sha256": "7abd613b6824077e3a54d431b5eaea59c047d386e30f2f05ce6f7bcbaedac459",
+        "core_sha256": "7abd613b6824077e3a54d431b5eaea59c047d386e30f2f05ce6f7bcbaedac459",
+        "signature": "c4c9c1526126cd1e362e20de197ebdcd527ebadb95e542813a1bc3460e6ce54a",
+        "filename": "치환결과_current_c4c9c1526126.txt",
+        "expected_text": "蟹ᴷᶜo 马ᴱo 白菜o 电极o 欲ᴬo\n蟹ᴷᶜo 马ᴱo 白菜o 电极o 欲ᴬo\n片aj 片ajn 白菜on 白菜oj 白菜ojn 白菜 片aj pecaj\n高e 立葵o 立葵 高e 立葵o 蟹o 马o 癌ᴷᴿo\nLa 片aj 石oj. 良an 欲ᴬon!\n片ajn 白菜on 白菜oj 白菜ojn 白菜on"
+      },
+      {
+        "edition": "current",
+        "mode": "kanji",
+        "output_sha256": "9f3765536b15511ecc96982be84d1497e102514e6ccc15dfbb50e5180e826dd5",
+        "core_sha256": "252312fd46689dc1930b470ff52b01093e24e72c0a9839422239bd9392a6e710",
+        "signature": "f1144d7ec9dd1b93f91bc759f06d965f9311448f31c578a672e30c6673511dd9",
+        "filename": "치환결과_current_f1144d7ec9dd.html"
+      },
+      {
+        "edition": "current",
+        "mode": "ruby",
+        "output_sha256": "17929d6591af5ca981ff16cec73ad2784c43685754a43ff240db54272ca8e58a",
+        "core_sha256": "283debd64c2fda206ec37a8f2dba17beb27f5230b9b7d01efe5cec1c38adf7b4",
+        "signature": "416b8d750268b242d4a8937520cef8ad3ea9d66cfb7fc2a5fcb8779f65f9b113",
+        "filename": "치환결과_current_416b8d750268.html"
+      },
+      {
+        "edition": "legacy",
+        "mode": "pure",
+        "output_sha256": "e0c50dfaf6969f4d009283f1161186739a272653cef77f84bb61a1443b6ea5da",
+        "core_sha256": "e0c50dfaf6969f4d009283f1161186739a272653cef77f84bb61a1443b6ea5da",
+        "signature": "d31fd58f746b794a34177238ae761bc05491bcce1857206777946f3f8ee6d4fc",
+        "filename": "치환결과_legacy_d31fd58f746b.txt",
+        "expected_text": "虾ᴷᶜo 兽ᴱo 草ᴾᶜo 极ᴱᴸo 欲ᴬo\n虾ᴷᶜo 兽ᴱo 草ᴾᶜo 极ᴱᴸo 欲ᴬo\n草ᴾᶜ 片ajn 草ᴾᶜon 草ᴾᶜoj 草ᴾᶜojn 草ᴾᶜ 片aj pecaj\n高e 立葵o 立葵 高e 立葵o 蟹o 马o 癌ᴷᴿo\nLa 草ᴾᶜ 石oj. 良an 欲ᴬon!\n草ᴾᶜn 草ᴾᶜ分 草ᴾᶜoj 草ᴾᶜojn 草ᴾᶜon"
+      },
+      {
+        "edition": "legacy",
+        "mode": "kanji",
+        "output_sha256": "60c18e4e8532f653a50ff60b391c04569bc0d3ac0d8e2cb7f3c38134fd879fd8",
+        "core_sha256": "637902a09bef4dbbbefc94c513f777abe52d82edab2b526ce9be5a5e9f545ca5",
+        "signature": "69fec11c7aa51631e69962bdfa1acc58f14b9903f30858aed2415414fdc0655d",
+        "filename": "치환결과_legacy_69fec11c7aa5.html"
+      },
+      {
+        "edition": "legacy",
+        "mode": "ruby",
+        "output_sha256": "c668f06fd0c74bd8614a93438bfd2346ef8a9d6d160c3c83401eb738268b674c",
+        "core_sha256": "c9e78e434dd58a5562cb6e4e61aa02cebb1504014f4ccb8479ccf11a41621210",
+        "signature": "4a7ca48f0006461e1e251f859062258c2268b8180cb016e0024b7023dbdb02fc",
+        "filename": "치환결과_legacy_4a7ca48f0006.html"
+      }
+    ]
+  },
+  "inverse_source": "蟹ᴷᶜo 马ᴱo 白菜o 电极o\n虾ᴷᶜo 兽ᴱo 草ᴾᶜo 极ᴱᴸo\n片aj 片ajn 白菜oj 白菜ojn 欲ᴬo 蟹o 马o 癌ᴷᴿo 高e",
+  "inverse": {
+    "JA": [
+      {
+        "edition": "current",
+        "mode": "reverse",
+        "expected_text": "karcino ekvo pecajo elektrodo\nkarcino ekvo pecajo elektrodo\npecaj pecajn pecajoj pecajojn apetito krabo ĉevalo karcinomo alte",
+        "output_sha256": "48b7e2fe38fd0ac8130dfd9655675b88cf131a5bf857e3627ea532481dadc33c",
+        "core_sha256": "48b7e2fe38fd0ac8130dfd9655675b88cf131a5bf857e3627ea532481dadc33c",
+        "filename": "esperanto_new_karcin-ekv-pecaj-elektrod-20261129_4e21e3580ab1_inverse_current-compound-inverse-20261018-v3_9a840c20a9b5.txt",
+        "provenance": "新版（更新中） / karcin-ekv-pecaj-elektrod-20261129 / 4e21e3580ab1 / inverse: current-compound-inverse-20261018-v3 / 9a840c20a9b5"
+      },
+      {
+        "edition": "legacy",
+        "mode": "reverse",
+        "expected_text": "蟹ᴷᶜo 马ᴱo blanklegomo elektrekstremo\nkarcino ekvo pecajo elektrodo\npecaj pecajn blanklegomoj blanklegomojn apetito krabo ĉevalo karcinomo alte",
+        "output_sha256": "712e3bc0849f8e3501daf0e6bdb68866e8a6b56131d1822d18769b6985faa602",
+        "core_sha256": "712e3bc0849f8e3501daf0e6bdb68866e8a6b56131d1822d18769b6985faa602",
+        "filename": "esperanto_old_4c16c8937c60_eed2a8bfc21a_inverse_legacy-compound-inverse-20261120-v4_a0b0522d50e8.txt",
+        "provenance": "旧版（固定） / 4c16c8937c60 / eed2a8bfc21a / inverse: legacy-compound-inverse-20261120-v4 / a0b0522d50e8"
+      }
+    ],
+    "ZH": [
+      {
+        "edition": "current",
+        "mode": "reverse",
+        "expected_text": "karcino ekvo pecajo elektrodo\nkarcino ekvo pecajo elektrodo\npecaj pecajn pecajoj pecajojn apetito krabo ĉevalo karcinomo alte",
+        "output_sha256": "48b7e2fe38fd0ac8130dfd9655675b88cf131a5bf857e3627ea532481dadc33c",
+        "core_sha256": "48b7e2fe38fd0ac8130dfd9655675b88cf131a5bf857e3627ea532481dadc33c",
+        "filename": "esperanto_new_karcin-ekv-pecaj-elektrod-20261129_4e21e3580ab1_inverse_current-compound-inverse-20261018-v3_9a840c20a9b5.txt",
+        "provenance": "新版（更新中） / karcin-ekv-pecaj-elektrod-20261129 / 4e21e3580ab1 / inverse: current-compound-inverse-20261018-v3 / 9a840c20a9b5"
+      },
+      {
+        "edition": "legacy",
+        "mode": "reverse",
+        "expected_text": "蟹ᴷᶜo 马ᴱo blanklegomo elektrekstremo\nkarcino ekvo pecajo elektrodo\npecaj pecajn blanklegomoj blanklegomojn apetito krabo ĉevalo karcinomo alte",
+        "output_sha256": "712e3bc0849f8e3501daf0e6bdb68866e8a6b56131d1822d18769b6985faa602",
+        "core_sha256": "712e3bc0849f8e3501daf0e6bdb68866e8a6b56131d1822d18769b6985faa602",
+        "filename": "esperanto_old_4c16c8937c60_eed2a8bfc21a_inverse_legacy-compound-inverse-20261120-v4_a0b0522d50e8.txt",
+        "provenance": "旧版（固定） / 4c16c8937c60 / eed2a8bfc21a / inverse: legacy-compound-inverse-20261120-v4 / a0b0522d50e8"
+      }
+    ]
+  }
+}
