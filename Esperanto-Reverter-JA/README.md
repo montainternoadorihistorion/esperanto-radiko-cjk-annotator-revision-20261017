@@ -1,3 +1,7 @@
+## 2026-11-29　バラ・オオコウモリ・切手収集など8語根の逆変換
+
+新版で「蝠ᴾo」は従来どおり pipistrelo、「蝠ᴾᵀo」は pteropo です。「鲨ˢo」は skvalo、「鲨ˢᵀo」は skvateno です。「集邮o」「集邮ᶠᴵo」はそれぞれ filatelo、filatelio に戻り、「集邮家o」は filatelisto に戻ります。8語根すべての旧表記を復元できます。
+
 ## 2026-11-29　厘米・菌根・ディンゴの逆変換
 
 新版では「厘米o」「菌根o」「犬ᴰᴺo」をそれぞれ centimetro、mikorizo、dingo に復元します。以前の「厘ᶜᴹ」「菌ᴹᶻ」「兽ᴰ」も使えます。固定旧版は「菌根o」を従来どおり fungradiko と読みます。「肺ᴾᴵo」は pneŭmonio、「肺ᴾᴺ炎ᵀo」は pneŭmonito です。

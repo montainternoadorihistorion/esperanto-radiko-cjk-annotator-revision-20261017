@@ -1622,6 +1622,7 @@ vaginism,阴道主义,0,vaginism,10185
 vaginit,阴道炎ᵀ,0,vaginit,10186
 vaginalgi,阴道痛ᴬ,0,vaginalgi,10183
 ostrakoderm,陶片皮ᴰ,0,ostrakoderm,9782
+filateli,集邮ᶠᴵ,0,filateli,1907
 alabastr,雪花石膏,0,alabastr,8316
 sismograf,震ˢ记ᴳ,0,sismograf,9983
 cianid,青化ᴵᴰ,0,cianid,8951
@@ -1871,11 +1872,11 @@ orikteropod,兽ᴼᴰ,0,orikteropod,1510
 okapi,兽ᴼᴷ,0,okapi,1470
 orcin,兽ᴼᴿ,0,orcin,reverse-alias:20261121
 orikterop,兽ᴼᵀ,0,orikterop,1507
-ocelot,兽ᴼᶜ,0,ocelot,1485
+ocelot,兽ᴼᶜ,0,ocelot,reverse-alias:20261129
 pakiderm,兽ᴾᴷ,0,pakiderm,reverse-alias:20261123
 pipistrel,兽ᴾᴾ,0,pipistrel,reverse-alias:20261129
 procion,兽ᴾᴿ,0,procion,1489
-pterop,兽ᴾᵀ,0,pterop,1486
+pterop,兽ᴾᵀ,0,pterop,reverse-alias:20261129
 tragelaf,兽ᵀᴳ,0,tragelaf,1504
 tamandu,兽ᵀᴹ,0,tamandu,1498
 unci,兽ᵁᶜ,0,unci,reverse-alias:20261123
@@ -1883,7 +1884,7 @@ civet,兽ᶜᴵ,0,civet,1447
 falanger,兽ᶠᴸ,0,falanger,1499
 zibet,兽ᶻᴮ,0,zibet,1473
 zoologi,兽ᶻᴸ,0,zoologi,1441
-valabi,兽ⱽᴸ,0,valabi,1488
+valabi,兽ⱽᴸ,0,valabi,reverse-alias:20261129
 venad,兽ⱽᴺ,0,venad,1472
 endo,内ᴱᴰ,0,endo,111
 imanent,内ᴵᴹ,0,imanent,113
@@ -2544,7 +2545,7 @@ liriodendr,木ᴸᴰ,0,liriodendr,613
 lagerstrom,木ᴸᴳ,0,lagerstrom,632
 likvidambar,木ᴸᴷ,0,likvidambar,617
 longan,木ᴸᴺ,0,longan,518
-larici,木ᴸᴿ,0,larici,517
+larici,木ᴸᴿ,0,larici,reverse-alias:20261129
 lorant,木ᴸᵀ,0,lorant,519
 lecitid,木ᴸᶜ,0,lecitid,545
 lavsoni,木ᴸⱽ,0,lavsoni,544
@@ -3298,7 +3299,7 @@ dione,草ᴰᴺ,0,dione,2310
 dioskore,草ᴰᴿ,0,dioskore,2464
 dafodil,草ᴰᶠ,0,dafodil,reverse-alias:20261128
 drozer,草ᴰᶻ,0,drozer,2352
-eglanteri,草ᴱᴬ,0,eglanteri,2514
+eglanteri,草ᴱᴬ,0,eglanteri,reverse-alias:20261129
 ebul,草ᴱᴮ,0,ebul,2191
 erantid,草ᴱᴰ,0,erantid,2242
 egilop,草ᴱᴳ,0,egilop,2353
@@ -3782,6 +3783,7 @@ silen,蝇子草,0,silen,8308
 ĵiĵicikad,蝉ᴶ̂,0,ĵiĵicikad,5599
 cukcukcikad,蝉ᶜᶜ,0,cukcukcikad,5598
 cikadomorf,蝉形ᴹ,0,cikadomorf,8952
+pterop,蝠ᴾᵀ,0,pterop,1486
 vespertilion,蝠ⱽᴸ,0,vespertilion,8600
 licen,蝶ᴸᶜ,0,licen,2620
 pieris,蝶ᴾˢ,0,pieris,5278
@@ -3802,6 +3804,7 @@ epicentr,表ᴱ央,0,epicentr,9089
 epigrafik,表记学,0,epigrafik,10253
 kakeksi,衰ᴷᴷ,0,kakeksi,6659
 kanguru,袋鼠ᴷ,0,kanguru,7699
+valabi,袋鼠ⱽ,0,valabi,1488
 tajlor,裁ᵀᴿ,0,tajlor,4413
 kliv,裂ᴷᴸ,0,kliv,2861
 bistr,褐ᴮˢ,0,bistr,2142
@@ -3947,7 +3950,7 @@ proskripci,逐ᴾᴾ,0,proskripci,6769
 rapidometr,速计ᴹ,0,rapidometr,9945
 taoism,道主义,0,taoism,10081
 perversi,邪ᴾᴵ,0,perversi,7566
-filateli,邮ᶠᴵ,0,filateli,1907
+filateli,邮ᶠᴵ,0,filateli,reverse-alias:20261129
 parcial,部ᴾᶜ,0,parcial,1282
 brand,酒ᴮᴺ,0,brand,2848
 ĝin,酒ᴳ̂,0,g^in,2849
@@ -4151,7 +4154,7 @@ spar,鱼ˢᴾ,0,spar,1564
 seran,鱼ˢᴿ,0,seran,1604
 surmulet,鱼ˢᵀ,0,surmulet,1642
 sturg,鱼ˢᵁ,0,sturg,1651
-skvaten,鱼ˢⱽ,0,skvaten,1635
+skvaten,鱼ˢⱽ,0,skvaten,reverse-alias:20261129
 aland,鱼ᴬᴰ,0,aland,1649
 akantias,鱼ᴬᴷ,0,akantias,1637
 aloz,鱼ᴬᴸ,0,aloz,1574
@@ -4214,6 +4217,7 @@ trut,鱼ᵀᵀ,0,trut,1646
 foksen,鱼ᶠᴷ,0,foksen,1621
 zoarc,鱼ᶻᴿ,0,zoarc,1616
 karas,鲤ᴷˢ,0,karas,5843
+skvaten,鲨ˢᵀ,0,skvaten,1635
 kajman,鳄ᴷᴶ,0,kajman,5742
 saksikol,鸟ˢˢ,0,saksikol,1127
 ŝtern,鸟ˢ̂,0,s^tern,1081
@@ -6241,6 +6245,7 @@ eminent,杰ᴱ,0,eminent,4286
 prod,杰ᴾ,0,prod,4287
 strob,松ˢ,0,strob,507
 konifer,松ᴷ,0,konifer,4048
+larici,松ᴸ,0,larici,517
 mug,松ᴹ,0,mug,472
 cembr,松ᶜ,0,cembr,4047
 kolofon,松香,0,kolofon,8542
@@ -6809,6 +6814,7 @@ su,猪ˢ,0,su,2760
 apr,猪ᴬ,0,apr,2756
 babirus,猪ᴮ,0,babirus,2758
 fakoĉer,猪ᶠ,0,fakoc^er,2759
+ocelot,猫ᴼ,0,ocelot,1485
 felis,猫ᶠ,0,felis,1738
 dediĉ,献ᴰ,0,dediĉ,3671
 konsekr,献ᴷ,0,konsekr,3672
@@ -6833,6 +6839,7 @@ gliptik,玉雕,0,gliptik,7654
 atut,王牌,0,atut,7272
 oniks,玛瑙,0,oniks,7177
 petol,玩ᴾ,0,petol,1786
+eglanteri,玫ᴱ,0,eglanteri,2514
 bracelet,环ᴮ,0,bracelet,3537
 tor,环ᵀ,0,tor,3538
 cikl,环ᶜ,0,cikl,3535
@@ -8135,7 +8142,7 @@ tial,那因,0,tial,45
 tiam,那时,0,tiam,42
 tiel,那样,0,tiel,46
 tiom,那量,0,tiom,43
-filatel,邮ᶠ,0,filatel,1906
+filatel,邮ᶠ,0,filatel,reverse-alias:20261129
 splen,郁ˢ,0,splen,4902
 melankoli,郁ᴹ,0,melankoli,4903
 departement,部ᴰ,0,departement,1283
@@ -8323,6 +8330,7 @@ fringel,雀ᶠ,0,fringel,4791
 stamen,雄蕊,0,stamen,5943
 elegant,雅ᴱ,0,elegant,3969
 foir,集ᶠ,0,foir,995
+filatel,集邮,0,filatel,1906
 androgin,雌雄,0,androgin,8228
 skulpt,雕ˢ,0,skulpt,3742
 harpi,雕ᴴ,0,harpi,3746
