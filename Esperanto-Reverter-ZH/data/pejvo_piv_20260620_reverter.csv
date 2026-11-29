@@ -1532,7 +1532,7 @@ kaŭlerp,藻ᴷᵁ̆,0,kau^lerp,5460
 karafit,藻ᴷ植ᶠ,0,karafit,10438
 algologi,藻学ᴸᴳ,0,algologi,8758
 orcin,虎鲸ᴼᶜ,0,orcin,1471
-aĥeronti,虫ᴬᴴ̂,0,ah^eronti,2678
+aĥeronti,虫ᴬᴴ̂,0,ah^eronti,reverse-alias:20261129
 aleŭrod,虫ᴬᵁ̆,0,aleu^rod,2642
 braĥin,虫ᴮᴴ̂,0,brah^in,2677
 eĥinokok,虫ᴱᴴ̂,0,eh^inokok,2679
@@ -1545,6 +1545,7 @@ kaŭstik,蚀ᴷᵁ̆,0,kau^stik,6283
 serpentologi,蛇学ᴸᴳ,0,serpentologi,10000
 proteid,蛋白ᴾᴰ,0,proteid,6224
 araknoidit,蛛膜炎ᵀ,0,araknoidit,8820
+aĥeronti,蛾ᴬᴴ̂,0,ah^eronti,2678
 fulgoromorf,蜡蝉形ᴹ,0,fulgoromorf,9187
 helmintologi,蠕学ᴸᴳ,0,helmintologi,9286
 hemoliz,血ᴴ解ᴸ,0,hemoliz,9293
@@ -1914,7 +1915,7 @@ emerĝ,出ᴱᴹ,0,emerg^,50
 knokaŭt,击倒ᴷ,0,knokau^t,8218
 deci,分ᴰᶜ,0,deci,208
 dividend,分ᴰ须,0,dividend,9025
-molekul,分ᴹᴸ,0,molekul,205
+molekul,分ᴹᴸ,0,molekul,reverse-alias:20261129
 tomi,切ᵀᴹ,0,tomi,1839
 tangent,切ᵀᴺ,0,tangent,1842
 skarifik,划ˢᴷ,0,skarifik,2897
@@ -2958,6 +2959,7 @@ hektometr,百ᴴ米,0,hektometr,9277
 centezimal,百ᶜᶻ,0,centezimal,140
 hektar,百亩ᴴ,0,hektar,reverse-alias:20261123
 ŝutr,百叶窗,0,s^utr,8082
+martagon,百合ᴹ,0,martagon,2481
 kokluŝ,百日咳,0,koklus^,7937
 timian,百里香,0,timian,7765
 dermat,皮ᴰᵀ,0,dermat,3026
@@ -3296,7 +3298,7 @@ diktamn,草ᴰᴷ,0,diktamn,2413
 delfini,草ᴰᴸ,0,delfini,2241
 drimi,草ᴰᴹ,0,drimi,2312
 dione,草ᴰᴺ,0,dione,2310
-dioskore,草ᴰᴿ,0,dioskore,2464
+dioskore,草ᴰᴿ,0,dioskore,reverse-alias:20261129
 dafodil,草ᴰᶠ,0,dafodil,reverse-alias:20261128
 drozer,草ᴰᶻ,0,drozer,2352
 eglanteri,草ᴱᴬ,0,eglanteri,reverse-alias:20261129
@@ -3389,7 +3391,7 @@ misĥant,草ᴹˢ,0,mish^ant,2433
 marubi,草ᴹᴮ,0,marubi,2382
 moldavik,草ᴹᴰ,0,moldavik,2482
 meniant,草ᴹᴱ,0,meniant,2431
-martagon,草ᴹᴳ,0,martagon,2481
+martagon,草ᴹᴳ,0,martagon,reverse-alias:20261129
 manihot,草ᴹᴴ,0,manihot,2430
 mirabil,草ᴹᴵ,0,mirabil,2432
 miskant,草ᴹᴷ,0,miskant,2247
@@ -3672,11 +3674,11 @@ saturni,虫ˢᵀ,0,saturni,2654
 afis,虫ᴬˢ,0,afis,2593
 afrodit,虫ᴬᴰ,0,afrodit,2641
 anelid,虫ᴬᴱ,0,anelid,2596
-akeronti,虫ᴬᴵ,0,akeronti,2663
+akeronti,虫ᴬᴵ,0,akeronti,reverse-alias:20261129
 arkti,虫ᴬᴷ,0,arkti,2615
 alcioni,虫ᴬᴸ,0,alcioni,2640
 anobi,虫ᴬᴺ,0,anobi,2585
-atropos,虫ᴬᴾ,0,atropos,2646
+atropos,虫ᴬᴾ,0,atropos,reverse-alias:20261129
 argonaŭt,虫ᴬᴿ,0,argonau^t,2592
 antedon,虫ᴬᵀ,0,antedon,2645
 afid,虫ᴬᶠ,0,afid,2582
@@ -3778,6 +3780,7 @@ avikulari,蛛ᴬⱽ,0,avikulari,4213
 tegenari,蛛ᵀᴳ,0,tegenari,4211
 tarantul,蛛ᵀᵀ,0,tarantul,4206
 barbarism,蛮主义,0,barbarism,8883
+atropos,蛾ᴬᵀ,0,atropos,2646
 petazit,蜂斗菜,0,petazit,8458
 silen,蝇子草,0,silen,8308
 ĵiĵicikad,蝉ᴶ̂,0,ĵiĵicikad,5599
@@ -4925,6 +4928,7 @@ groŝ,分ᴳ,0,gros^,206
 minut,分ᴹ,0,minut,203
 frakci,分ᶠ,0,frakci,204
 defil,分列,0,defil,6937
+molekul,分子,0,molekul,205
 frakt,分形,0,frakt,8408
 denominator,分母,0,denominator,8694
 ŝunt,分流,0,s^unt,7121
@@ -5029,8 +5033,9 @@ fosili,化石,0,fosili,6778
 avatar,化身,0,avatar,8616
 distrikt,区ᴰ,0,distrikt,2779
 kvartal,区ᴷ,0,kvartal,2778
-hospital,医ᴴ,0,hospital,2721
+hospital,医ᴴ,0,hospital,reverse-alias:20261129
 medicin,医ᴹ,0,medicin,2720
+hospital,医院,0,hospital,2721
 dodeka,十二,0,dodeka,7120
 miliard,十亿,0,miliard,4575
 kruc,十字,0,kruc,2710
@@ -5451,7 +5456,7 @@ anĝel,天使,0,anĝel,4192
 aspart,天冬,0,aspart,8490
 nadir,天底,0,nadir,8696
 nandin,天竹,0,nandin,8330
-sfing,天蛾,0,sfing,7686
+sfing,天蛾,0,sfing,reverse-alias:20261129
 zenit,天顶,0,zenit,8025
 cign,天鹅,0,cign,4980
 desapont,失望,0,desapont,8134
@@ -6216,6 +6221,7 @@ aŭrikulari,木耳,0,au^rikulari,5565
 kreozot,木馏,0,kreozot,7535
 imperfekt,未完,0,imperfekt,8423
 apokalips,末启,0,apokalips,7936
+instinkt,本能,0,instinkt,3979
 vermiljon,朱ⱽ,0,vermiljon,7011
 rustik,朴ᴿ,0,rustik,4631
 mitral,机枪,0,mitral,7088
@@ -7013,8 +7019,9 @@ provinc,省ᴾ,0,provinc,3553
 aŭtentik,真ᴬ,0,au^tentik,1397
 eŭkariot,真核,0,eu^kariot,7528
 tarz,眼板,0,tarz,7386
-piĵam,睡ᴾ,0,piĵam,1172
+piĵam,睡ᴾ,0,piĵam,reverse-alias:20261129
 nimfe,睡莲,0,nimfe,8462
+piĵam,睡衣,0,piĵam,1172
 glir,睡鼠,0,glir,8584
 satrap,督ˢ,0,satrap,6510
 banus,督ᴮ,0,banus,6511
@@ -7684,6 +7691,7 @@ lian,蔓ᴸ,0,lian,8399
 vink,蔓春,0,vink,7557
 pizang,蕉ᴾ,0,pizang,4946
 ment,薄荷,0,ment,6409
+dioskore,薯ᴰ,0,dioskore,2464
 ignam,薯ᴵ,0,ignam,6871
 balan,藤壶,0,balan,8411
 gumigut,藤黄,0,gumigut,7326
@@ -7716,7 +7724,7 @@ melo,虫ᴹ,0,melo,2610
 nepa,虫ᴺ,0,nepa,2611
 ojstr,虫ᴼ,0,ojstr,2587
 pedik,虫ᴾ,0,pedik,2581
-tine,虫ᵀ,0,tine,2583
+tine,虫ᵀ,0,tine,reverse-alias:20261129
 cece,虫ᶜ,0,cece,2606
 ftir,虫ᶠ,0,ftir,2607
 zigen,虫ᶻ,0,zigen,2625
@@ -7768,8 +7776,11 @@ terafoz,蛛ᵀ,0,terafoz,4209
 falangi,蛛ᶠ,0,falangi,4210
 araknoid,蛛膜,0,araknoid,7171
 ruditap,蛤ᴿ,0,ruditap,8281
+sfing,蛾ˢ,0,sfing,7686
+akeronti,蛾ᴬ,0,akeronti,2663
 bombiks,蛾ᴮ,0,bombiks,7413
 hermini,蛾ᴴ,0,hermini,7412
+tine,蛾ᵀ,0,tine,2583
 sfeg,蜂ˢ,0,sfeg,2612
 burd,蜂ᴮ,0,burd,4170
 krabr,蜂ᴷ,0,krabr,4168
@@ -9613,7 +9624,7 @@ dat,期,0,dat,122
 lign,木,0,lign,363
 futur,未,0,futur,6737
 last,末,0,last,847
-instinkt,本,0,instinkt,3979
+instinkt,本,0,instinkt,reverse-alias:20261129
 taktik,术,0,taktik,4893
 cinabr,朱,0,cinabr,7010
 naiv,朴,0,naiv,4630

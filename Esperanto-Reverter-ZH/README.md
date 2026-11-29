@@ -1,3 +1,7 @@
+## 2026-11-29　本能、睡衣、分子及蛾类等十一个词根的逆向转换
+
+新版把“本能o”“睡衣o”“分子o”“医院o”分别还原为 instinkto、piĵamo、molekulo、hospitalo。“蛾o”对应 moteo，“蛾ˢo”和旧写法“天蛾o”均对应 sfingo。化学词“天蛾脂ᴸᴾo”仍可还原为 sfinglipido。
+
 ## 2026-11-29　玫瑰、狐蝠、集邮等八个词根的逆向转换
 
 新版将“蝠ᴾo”和“蝠ᴾᵀo”分别还原为 pipistrelo 和 pteropo，将“鲨ˢo”和“鲨ˢᵀo”分别还原为 skvalo 和 skvateno。“集邮o”“集邮ᶠᴵo”“集邮家o”分别对应 filatelo、filatelio 和 filatelisto。八个词根的旧写法也都可以还原。
