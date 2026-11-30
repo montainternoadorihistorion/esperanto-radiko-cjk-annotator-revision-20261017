@@ -21,6 +21,7 @@ ROOTS = {
 NOUN_ENDINGS = ("o", "on", "oj", "ojn")
 FORMS = set(ROOTS) | {r + "o" for r in ROOTS} | {"pec", "pecajn", "on", "alt", "alte", "alteo", "spec", "specaj"}
 FORMS.update("pecaj" + end for end in NOUN_ENDINGS)
+FORMS.update(("tine", "tineo", "lepism", "lepismo"))
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 
 
@@ -59,6 +60,13 @@ class ForwardKarcinPecajTests(unittest.TestCase):
                             text, skip, local, capture, rules, two, fmt,
                             reviewed_local_decompositions=bundled, assignment_edition=edition)
                     with self.subTest(lang=lang, edition=edition, mode=mode):
+                        if lang == "JA" and mode == "ruby":
+                            for spelling in ("tine", "Tine", "TINE"):
+                                marked = "[虫]イガ" if current else "[虫]衣魚"
+                                self.assertEqual(RUBY.findall(render("@" + spelling + "@o")), [(spelling, marked)])
+                            self.assertEqual(RUBY.findall(render("tineo")), [("tine", "イガ")])
+                            for text in ("lepismo", "@lepism@o"):
+                                self.assertEqual(RUBY.findall(render(text)), [("lepism", "シミ")])
                         adjective = render("pec") + "aj"
                         plant = render("@pecaj@")
                         self.assertEqual(render("pecaj"), adjective if current else plant)
@@ -110,8 +118,9 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             return payload.replace(current_piece, old_piece.encode("utf-8"))
 
         csv_bytes = (data / "エスペラント語根-日本語訳ルビ対応リスト.csv").read_bytes()
-        self.assertEqual(replace_checked(csv_bytes, "karcin," + new, "karcin," + old, 1),
-                         (legacy / "ruby.csv").read_bytes())
+        csv_bytes = replace_checked(csv_bytes, "karcin," + new, "karcin," + old, 1)
+        csv_bytes = replace_checked(csv_bytes, "tine,[虫]イガ", "tine,[虫]衣魚", 1)
+        self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
         def pair(meaning):
@@ -128,6 +137,8 @@ class ForwardKarcinPecajTests(unittest.TestCase):
                                           ("Karcin", "XS_S", "M_M"),
                                           ("KARCIN", "S_S", "L_L")):
             payload = replace_checked(payload, atom(root, new_size, new), atom(root, old_size, old), 6)
+        for root, size in (("tine", "S_S"), ("Tine", "S_S"), ("TINE", "M_M")):
+            payload = replace_checked(payload, atom(root, size, "[虫]イガ"), atom(root, size, "[虫]衣魚"), 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
