@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "instinkt-moth-eleven-20261129",
-  "current_csv_sha256": "65e75bd335b29d519953bffc290d31ef68f5aa2ce4f7f604365b1269c6a3d395",
+  "dictionary_revision": "mushrooms-49-20261201",
+  "current_csv_sha256": "8e32ed937a972c7eb78a54dcfe96de9c086f3760b2e56a9a4f816f95008508cf",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

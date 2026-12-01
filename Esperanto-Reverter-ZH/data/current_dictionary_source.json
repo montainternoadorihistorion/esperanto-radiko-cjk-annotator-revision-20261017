@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "instinkt-moth-eleven-20261129",
+  "revision": "mushrooms-49-20261201",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "fbc09c6a43360dfc3fe9aeff336e005f5e20cb204aa51feb0528f89ef800e44e",
+  "monaco_all_sha256": "007bd1d370fdc42b13ca8ecc23ca303486fe1aa458b6bbc08226114438498e3a",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "f4cee5550e5e663c3b0d519a48339e4ba377674db046af360157d25d680c659a",
+  "canonical_sidecar_sha256": "3d3b6da22ce082d8d3b6ba2f326b403e39c30c7b62428eebc09d6914b9ec0e80",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1140,10 +1140,206 @@
     "atropos": {
       "old": "虫ᴬᴾ",
       "current": "蛾ᴬᵀ"
+    },
+    "agarik": {
+      "old": "菌ᴬᴳ",
+      "current": "茸"
+    },
+    "macutak": {
+      "old": "菌ᴹᵀ",
+      "current": "松茸"
+    },
+    "amanit": {
+      "old": "鹅膏",
+      "current": "茸ᴬᴹ"
+    },
+    "bolet": {
+      "old": "菇",
+      "current": "茸ᴮ"
+    },
+    "kantarel": {
+      "old": "鸡油菌",
+      "current": "茸ᴷᴺ"
+    },
+    "ŝitak": {
+      "old": "菌ˢ̂",
+      "current": "茸ˢ̂"
+    },
+    "tremel": {
+      "old": "菌ᵀᴹ",
+      "current": "茸ᵀᴹ"
+    },
+    "meruli": {
+      "old": "菌ᴹᴸ",
+      "current": "茸ᴹᴸ"
+    },
+    "kortici": {
+      "old": "菌ᴷᴿ",
+      "current": "茸ᴷᴿ"
+    },
+    "armilari": {
+      "old": "菌ᴬᴿ",
+      "current": "茸ᴬᴿ"
+    },
+    "astre": {
+      "old": "菌ᴬ",
+      "current": "茸ᴬ"
+    },
+    "boviste": {
+      "old": "菌ᴮⱽ",
+      "current": "茸ᴮⱽ"
+    },
+    "entolom": {
+      "old": "菌ᴱᴺ",
+      "current": "茸ᴱᴺ"
+    },
+    "fistulin": {
+      "old": "菌ᶠᵀ",
+      "current": "茸ᶠᵀ"
+    },
+    "foliot": {
+      "old": "菌ᶠᴸ",
+      "current": "茸ᶠᴸ"
+    },
+    "geastr": {
+      "old": "菌ᴳ",
+      "current": "茸ᴳ"
+    },
+    "giromitr": {
+      "old": "菌ᴳᴿ",
+      "current": "茸ᴳᴿ"
+    },
+    "helvel": {
+      "old": "菌ᴴᴸ",
+      "current": "茸ᴴᴸ"
+    },
+    "hidn": {
+      "old": "菌ᴴ",
+      "current": "茸ᴴ"
+    },
+    "hifolom": {
+      "old": "菌ᴴᶠ",
+      "current": "茸ᴴᶠ"
+    },
+    "higrocib": {
+      "old": "菌ᴴᴳ",
+      "current": "茸ᴴᴳ"
+    },
+    "higrofor": {
+      "old": "菌ᴴᴿ",
+      "current": "茸ᴴᴿ"
+    },
+    "inocib": {
+      "old": "菌ᴵ",
+      "current": "茸ᴵ"
+    },
+    "klatr": {
+      "old": "菌ᴷ",
+      "current": "茸ᴷ"
+    },
+    "klavari": {
+      "old": "菌ᴷⱽ",
+      "current": "茸ᴷⱽ"
+    },
+    "klitocib": {
+      "old": "菌ᴷᴸ",
+      "current": "茸ᴷᴸ"
+    },
+    "kolibi": {
+      "old": "菌ᴷᴮ",
+      "current": "茸ᴷᴮ"
+    },
+    "kopren": {
+      "old": "菌ᴷᴾ",
+      "current": "茸ᴷᴾ"
+    },
+    "kortinari": {
+      "old": "菌ᴷᴼ",
+      "current": "茸ᴷᴼ"
+    },
+    "kraterel": {
+      "old": "菌ᴷᵀ",
+      "current": "茸ᴷᵀ"
+    },
+    "lakari": {
+      "old": "菌ᴸ",
+      "current": "茸ᴸ"
+    },
+    "laktari": {
+      "old": "菌ᴸᴿ",
+      "current": "茸ᴸᴿ"
+    },
+    "lepiot": {
+      "old": "菌ᴸᴾ",
+      "current": "茸ᴸᴾ"
+    },
+    "lepist": {
+      "old": "菌ᴸˢ",
+      "current": "茸ᴸˢ"
+    },
+    "likoperd": {
+      "old": "菌ᴸᴷ",
+      "current": "茸ᴸᴷ"
+    },
+    "marasmi": {
+      "old": "菌ᴹˢ",
+      "current": "茸ᴹˢ"
+    },
+    "morkel": {
+      "old": "菌ᴹᴷ",
+      "current": "茸ᴹᴷ"
+    },
+    "paksil": {
+      "old": "菌ᴾᴷ",
+      "current": "茸ᴾᴷ"
+    },
+    "peziz": {
+      "old": "菌ᴾ",
+      "current": "茸ᴾ"
+    },
+    "pleu^rot": {
+      "old": "菌ᴾᵁ̆",
+      "current": "茸ᴾᵁ̆"
+    },
+    "plute": {
+      "old": "菌ᴾᴸ",
+      "current": "茸ᴾᴸ"
+    },
+    "polipor": {
+      "old": "菌ᴾᴾ",
+      "current": "茸ᴾᴾ"
+    },
+    "rusul": {
+      "old": "菌ᴿ",
+      "current": "茸ᴿ"
+    },
+    "strofari": {
+      "old": "菌ˢᵀ",
+      "current": "茸ˢᵀ"
+    },
+    "trikolom": {
+      "old": "菌ᵀᴷ",
+      "current": "茸ᵀᴷ"
+    },
+    "truf": {
+      "old": "菌ᵀ",
+      "current": "茸ᵀ"
+    },
+    "volvariel": {
+      "old": "菌ⱽᴸ",
+      "current": "茸ⱽᴸ"
+    },
+    "c^ampinjon": {
+      "old": "菌ᶜ̂",
+      "current": "茸ᶜ̂"
+    },
+    "micen": {
+      "old": "菌ᴹᴺ",
+      "current": "茸ᴹᴺ"
     }
   },
-  "current_csv_sha256": "65e75bd335b29d519953bffc290d31ef68f5aa2ce4f7f604365b1269c6a3d395",
-  "current_snippet_csv_sha256": "80a1a77e5e9af1b3f16421d2ea10cb5a558255056680899c3df71b61377870c9",
+  "current_csv_sha256": "8e32ed937a972c7eb78a54dcfe96de9c086f3760b2e56a9a4f816f95008508cf",
+  "current_snippet_csv_sha256": "762b990371b30196a7fc6b5ff97bda281cb2fdacf7c0229a5d68d374ced8e750",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1343,13 +1539,62 @@
     "天蛾": "sfing",
     "虫ᴬᴵ": "akeronti",
     "虫ᴬᴴ̂": "ah^eronti",
-    "虫ᴬᴾ": "atropos"
+    "虫ᴬᴾ": "atropos",
+    "菌ᴬᴳ": "agarik",
+    "菌ᴹᵀ": "macutak",
+    "鹅膏": "amanit",
+    "菇": "bolet",
+    "鸡油菌": "kantarel",
+    "菌ˢ̂": "ŝitak",
+    "菌ᵀᴹ": "tremel",
+    "菌ᴹᴸ": "meruli",
+    "菌ᴷᴿ": "kortici",
+    "菌ᴬᴿ": "armilari",
+    "菌ᴬ": "astre",
+    "菌ᴮⱽ": "boviste",
+    "菌ᴱᴺ": "entolom",
+    "菌ᶠᵀ": "fistulin",
+    "菌ᶠᴸ": "foliot",
+    "菌ᴳ": "geastr",
+    "菌ᴳᴿ": "giromitr",
+    "菌ᴴᴸ": "helvel",
+    "菌ᴴ": "hidn",
+    "菌ᴴᶠ": "hifolom",
+    "菌ᴴᴳ": "higrocib",
+    "菌ᴴᴿ": "higrofor",
+    "菌ᴵ": "inocib",
+    "菌ᴷ": "klatr",
+    "菌ᴷⱽ": "klavari",
+    "菌ᴷᴸ": "klitocib",
+    "菌ᴷᴮ": "kolibi",
+    "菌ᴷᴾ": "kopren",
+    "菌ᴷᴼ": "kortinari",
+    "菌ᴷᵀ": "kraterel",
+    "菌ᴸ": "lakari",
+    "菌ᴸᴿ": "laktari",
+    "菌ᴸᴾ": "lepiot",
+    "菌ᴸˢ": "lepist",
+    "菌ᴸᴷ": "likoperd",
+    "菌ᴹˢ": "marasmi",
+    "菌ᴹᴷ": "morkel",
+    "菌ᴾᴷ": "paksil",
+    "菌ᴾ": "peziz",
+    "菌ᴾᵁ̆": "pleu^rot",
+    "菌ᴾᴸ": "plute",
+    "菌ᴾᴾ": "polipor",
+    "菌ᴿ": "rusul",
+    "菌ˢᵀ": "strofari",
+    "菌ᵀᴷ": "trikolom",
+    "菌ᵀ": "truf",
+    "菌ⱽᴸ": "volvariel",
+    "菌ᶜ̂": "c^ampinjon",
+    "菌ᴹᴺ": "micen"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10845,
+  "current_csv_count": 10894,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -1593,5 +1838,7 @@
   "rose_bat_pine_eight_20261129_manifest": "data/rose_bat_pine_eight_20261129.json",
   "rose_bat_pine_eight_20261129_manifest_sha256": "b12f8b5a3b6f23387f409d6ef125895b81bb3634101f7f6a6ebf49f859d5f542",
   "instinkt_moth_eleven_20261129_manifest": "data/instinkt_moth_eleven_20261129.json",
-  "instinkt_moth_eleven_20261129_manifest_sha256": "4b2dd6f8d34d79f63bad9fb5fb1e289eec0d36aecdd0cfb18013af49a41aa1d7"
+  "instinkt_moth_eleven_20261129_manifest_sha256": "4b2dd6f8d34d79f63bad9fb5fb1e289eec0d36aecdd0cfb18013af49a41aa1d7",
+  "mushrooms_49_20261201_manifest": "data/mushrooms_49_20261201.json",
+  "mushrooms_49_20261201_manifest_sha256": "3cfb7c39fb5361c47a93e7722cb1709929a7ec52262139537f63ac285f8044ef"
 }

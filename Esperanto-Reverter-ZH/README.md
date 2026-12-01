@@ -1,3 +1,7 @@
+## 2026-12-01　49个蘑菇词根的逆向转换
+
+新版将“茸o”还原为 agariko，“松茸o”还原为 macutako，“茸ᴹᴺo”还原为指小菇属的 miceno。原有写法仍可还原。“木耳o”对应 aŭrikulario，“耳菌o”对应 orelfungo。
+
 ## 2026-11-29　本能、睡衣、分子及蛾类等十一个词根的逆向转换
 
 新版把“本能o”“睡衣o”“分子o”“医院o”分别还原为 instinkto、piĵamo、molekulo、hospitalo。“蛾o”对应 moteo，“蛾ˢo”和旧写法“天蛾o”均对应 sfingo。化学词“天蛾脂ᴸᴾo”仍可还原为 sfinglipido。
