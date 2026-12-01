@@ -1,3 +1,7 @@
+## 2026-12-01　六个词根与 anticiklon 的更新
+
+新版可以还原“杉ᴷo”“椒ᴷo”“小事o”“气旋o”“鸭ᴷᴬo”和“海雕o”。“抗ᴬ气旋o”对应 anticiklono。旧写法也可以还原。
+
 ## 2026-12-01　49个蘑菇词根的逆向转换
 
 新版将“茸o”还原为 agariko，“松茸o”还原为 macutako，“茸ᴹᴺo”还原为指小菇属的 miceno。原有写法仍可还原。“木耳o”对应 aŭrikulario，“耳菌o”对应 orelfungo。
