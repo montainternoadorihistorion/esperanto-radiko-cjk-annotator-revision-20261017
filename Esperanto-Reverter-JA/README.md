@@ -1,3 +1,7 @@
+## 2026-12-01　キノコ49語根の逆変換
+
+新版の「茸o」は agariko、「松茸o」は macutako、「茸ᴹᴺo」はクヌギタケ属の miceno に戻ります。旧表記も復元できます。「木耳o」は aŭrikulario、「耳菌o」は orelfungo です。
+
 ## 2026-11-29　本能・睡衣・分子とガの仲間など11語根の逆変換
 
 新版は「本能o」「睡衣o」「分子o」「医院o」を instinkto・piĵamo・molekulo・hospitalo に復元します。「蛾o」は moteo、「蛾ˢo」は sfingo です。旧「天蛾o」も sfingo に戻り、化学語「天蛾脂ᴸᴾo」は sfinglipido の読みを保ちます。
