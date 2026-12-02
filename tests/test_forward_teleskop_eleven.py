@@ -1,4 +1,4 @@
-"""Check the eleven reviewed displays at explicit and ordinary root boundaries."""
+"""Check the reviewed root displays and subsequent changes at explicit and ordinary boundaries."""
 import gzip
 import json
 from pathlib import Path
@@ -15,7 +15,7 @@ DISPLAYS = {
     'kilometr': ('千ᴷ', '千ᴷᴵ米'),
     'milimetr': ('毫ᴹᴹ', '毫米'),
     'kiang': ('兽ᴷ', '驴ᴷ'),
-    'stratus': ('层ˢ', '层云'),
+    'stratus': ('层ˢ', '层ˢ'),
     'balot': ('票ᴮᴬ', '投票'),
     'bantam': ('鸟ᴮᴺ', '鸡ᴮ'),
     'vanes': ('虫ⱽᴺ', '蝶ⱽ'),
@@ -23,6 +23,11 @@ DISPLAYS = {
     'pinastr': ('木ᴾᴿ', '松ᴾˢ'),
     'pipistrel': ('兽ᴾᴾ', '蝠ᴾ'),
     'fabl': ('寓ᶠ', '寓ᶠ'),
+    'katokal': ('虫ᴷᵀ', '蛾ᴷ'),
+    'kamerops': ('木ᴷᴬᴹ', '棕ᴷ'),
+    'ele': ('木ᴱᴸ', '油棕'),
+    'veter': ('气ⱽ', '天气'),
+    'alokazi': ('草ᴬᴸᴼ', '草ᴬᴸᴼ'),
 }
 COMPONENTS = {
     'teleskop': [('远', 'tele'), ('镜ˢᴷ', 'skop')],
@@ -57,6 +62,10 @@ class TeleskopElevenTests(unittest.TestCase):
                     normal.update(COMPONENTS)
                     normal['kilometril'] = [('千ᴷᴵ', 'kilo'), ('计ᴹ', 'metr'), ('具', 'il')]
                     normal['stratuskumulus'] = [(labels['stratus'], 'stratus'), ('积ᴷ', 'kumulus')]
+                    normal['cirusostratus'] = [('卷ᶜ', 'cirus'), (labels['stratus'], 'stratus')]
+                    normal['veterprognoz'] = [(labels['veter'], 'veter'), ('预测', 'prognoz')]
+                    normal['oleopalm'] = [('油', 'ole'), ('棕', 'palm')]
+                    normal['eleo'] = [(labels['ele'], 'ele')]
                     normal['balotil'] = [(labels['balot'], 'balot'), ('具', 'il')]
                     self.assertEqual(read_pairs(payload[GLOBAL], normal), normal)
                     del payload
