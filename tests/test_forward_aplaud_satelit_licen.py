@@ -12,6 +12,7 @@ SPELLINGS = {
     "licen": ("虫ᴸᶜ", "蝶ᴸᶜ"),
     "lepidopter": ("蝶ᴸ", "蝶ᴸ"),
     "kand": ("糖ᴷᴰ", "糖ᴷᴰ"),
+    "veter": ("气ⱽ", "天气"),
 }
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>", re.S)
 
@@ -32,7 +33,7 @@ class ApplauseSatelliteButterflyTests(unittest.TestCase):
                         if prefix == "全域":
                             labels.update({
                                 "aplaŭdistar": [(base["aplaŭd"], "aplaŭd"), ("家", "ist"), ("群", "ar")],
-                                "vetersatelit": [("气ⱽ", "veter"), (base["satelit"], "satelit")],
+                                "vetersatelit": [(base["veter"], "veter"), (base["satelit"], "satelit")],
                             })
                         rows, = (v for k, v in table.items() if k.startswith(prefix))
                         found = {
