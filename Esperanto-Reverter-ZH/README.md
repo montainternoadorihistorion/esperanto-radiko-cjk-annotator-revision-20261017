@@ -1,3 +1,7 @@
+## 2026-12-03
+
+新版将甲ᴷᴹo、香茅ᶜᴹo、列ˢᴾo 分别还原为 kalosomo、cimbopogono、spaliro。虫ᴷᴸ、草ᶜᴮ、系ˢᴾ 等旧写法也可还原。甲ᴷᴸ 仍对应 koleopter、香茅对应 citronel、列对应 vic。
+
 ## 2026-12-02
 
 新版将 气ⱽ、天气 还原为 veter，油棕 还原为 ele，蛾ᴷ 还原为 katokal，棕ᴷ 还原为 kamerops。层ˢ 和 层云 均还原为 stratus，无标识符的 层 仍还原为 etaĝ。
