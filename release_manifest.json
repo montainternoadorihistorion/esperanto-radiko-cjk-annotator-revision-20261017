@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "scope": "Adopt harpal, spatang and tortrik, reserve their previous displays for reverse conversion, and keep menu and temperament as assigned.",
+  "scope": "Adopt six confirmed beetle assignments, the two orangutan synonyms and temperament. Preserve fixed data and all historical inverse aliases.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -84,8 +84,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/世界语词根-汉字对应列表_参照2新割当_7791.csv",
-      "bytes": 163283,
-      "sha256": "d6c8f45217da827964feef2549fee4233b9692a85a56cfc46a5dc9d04d87fc58"
+      "bytes": 163280,
+      "sha256": "d35f2e3d0cad64040f5788d3491d2cfb57ad9cb597be2b7f2e1456cee3a6e808"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/分解設定.json",
@@ -104,13 +104,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字.json",
-      "bytes": 57373654,
-      "sha256": "d251af6f1f42ebf1f84d6562fb2d373d3f365033847602a6d6dd41ff3de0714b"
+      "bytes": 57373564,
+      "sha256": "d1b594ac380b06455b0be1d34d282264e6de10f9100150c1a02c1864da2ed041"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字_純粋置換.json",
-      "bytes": 21519454,
-      "sha256": "96aa5ed22aa7f69ae9c7e80b5141bbb6a0ead0f7e4b2d7d6fcd1ee6ccb355a45"
+      "bytes": 21519388,
+      "sha256": "f9d872efe303571c38af384552334afd4ae24adcc5f7bb3b04fae3b06e8333fd"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
@@ -229,8 +229,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/世界语词根-汉字对应列表_参照2新割当_7791.csv",
-      "bytes": 163283,
-      "sha256": "d6c8f45217da827964feef2549fee4233b9692a85a56cfc46a5dc9d04d87fc58"
+      "bytes": 163280,
+      "sha256": "d35f2e3d0cad64040f5788d3491d2cfb57ad9cb597be2b7f2e1456cee3a6e808"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/分解設定.json",
@@ -249,8 +249,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_漢字.json",
-      "bytes": 57381720,
-      "sha256": "84c71d17d76d7416837ec3e9a629d74cbc648e9ac0d520da685b2d65fb775c16"
+      "bytes": 57381630,
+      "sha256": "3c086f9f8f2db8cac1be00b02bd2cb916eb23f897ad2b7f1ccc476cac18b0c77"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-일본어 번역 루비 대응 목록 (습득 레벨 포함).xlsx",
@@ -374,8 +374,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-汉字对应列表_参照2新割当_7791.csv",
-      "bytes": 163283,
-      "sha256": "d6c8f45217da827964feef2549fee4233b9692a85a56cfc46a5dc9d04d87fc58"
+      "bytes": 163280,
+      "sha256": "d35f2e3d0cad64040f5788d3491d2cfb57ad9cb597be2b7f2e1456cee3a6e808"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/分解設定.json",
@@ -394,8 +394,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/置換リスト_漢字.json",
-      "bytes": 57381720,
-      "sha256": "a1639c7bde95ff924589db6188fbd4241dad0fa2e4a0288bf3a2036526db3928"
+      "bytes": 57381630,
+      "sha256": "d8970d34054668442a027496a1adb4dbe9d85df8e86e5e441b23a1b143c47f33"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_assignment_edition.py",
@@ -478,6 +478,11 @@
       "sha256": "3b45b68920fbc58f0ffae41628144a0c88e91fd622c5c1a228cb4db4872c1641"
     },
     {
+      "path": "Esperanto-Reverter-JA/data/beetles_orangutans_temperament_20261205.json",
+      "bytes": 2011,
+      "sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749"
+    },
+    {
       "path": "Esperanto-Reverter-JA/data/beton_20261114.json",
       "bytes": 1170,
       "sha256": "de08e2f858ae00975ab5356e88f421eb38562da75d84ac0235cf1a203bf18a4f"
@@ -494,13 +499,13 @@
     },
     {
       "path": "Esperanto-Reverter-JA/data/current_dictionary_source.json",
-      "bytes": 54265,
-      "sha256": "aa5f944fa8202de55587bf86579bd88946e408a7ba6c2a42694837944c2b04c5"
+      "bytes": 55445,
+      "sha256": "8591c4777d287d7d929912a3b6085d2c70c75ae687b8f92c86cb3ad8f906d28d"
     },
     {
       "path": "Esperanto-Reverter-JA/data/current_inverse_aliases.json",
-      "bytes": 3881,
-      "sha256": "63dfe9d357784665cdd90c1e694b7ef89e7fc3b90318b1503ccda1e3ed95b205"
+      "bytes": 3889,
+      "sha256": "c8543cde270ee29bda236e8a19bf5e2a2a21eb9bd3ed65f758f44b43d7f7ddf8"
     },
     {
       "path": "Esperanto-Reverter-JA/data/desegn_piktur_20261116.json",
@@ -684,8 +689,8 @@
     },
     {
       "path": "Esperanto-Reverter-JA/data/monaco_source_20261017.json",
-      "bytes": 5360232,
-      "sha256": "b755c5e497682d8629aee8435ab671deba0bc2c32c742fdcb3a5b822d985e012"
+      "bytes": 5360255,
+      "sha256": "e6b34e86b11459de48a36bdf4ba01bb73171b9519ed1c08f5a12e8d1b1706265"
     },
     {
       "path": "Esperanto-Reverter-JA/data/mushrooms_49_20261201.json",
@@ -699,8 +704,8 @@
     },
     {
       "path": "Esperanto-Reverter-JA/data/pejvo_piv_20260620_reverter.csv",
-      "bytes": 329306,
-      "sha256": "2d461e455931982b958431931e0e0d1bd70c2e7ee085dccc773cb306aafa6f34"
+      "bytes": 329762,
+      "sha256": "365fbe0cb3936fd9c2a0a52f567852f9be0467031cab1b787a84f868d5ba2bc4"
     },
     {
       "path": "Esperanto-Reverter-JA/data/polen_otari_pakiderm_20261123.json",
@@ -819,8 +824,8 @@
     },
     {
       "path": "Esperanto-Reverter-JA/エスペラント語根-漢字対応表_スニペット用最小限.csv",
-      "bytes": 180740,
-      "sha256": "f1c6a38020987ae4b425849149ef0ef8816138fa74b40efce6afd70ac58a96f1"
+      "bytes": 180902,
+      "sha256": "dab6b709dbbe56811a07aa6e76effb505478b534abeab930aff692680ad71e6d"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/admir_20261113.json",
@@ -863,6 +868,11 @@
       "sha256": "3b45b68920fbc58f0ffae41628144a0c88e91fd622c5c1a228cb4db4872c1641"
     },
     {
+      "path": "Esperanto-Reverter-ZH/data/beetles_orangutans_temperament_20261205.json",
+      "bytes": 2011,
+      "sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749"
+    },
+    {
       "path": "Esperanto-Reverter-ZH/data/beton_20261114.json",
       "bytes": 1170,
       "sha256": "de08e2f858ae00975ab5356e88f421eb38562da75d84ac0235cf1a203bf18a4f"
@@ -879,13 +889,13 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/data/current_dictionary_source.json",
-      "bytes": 54265,
-      "sha256": "aa5f944fa8202de55587bf86579bd88946e408a7ba6c2a42694837944c2b04c5"
+      "bytes": 55445,
+      "sha256": "8591c4777d287d7d929912a3b6085d2c70c75ae687b8f92c86cb3ad8f906d28d"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/current_inverse_aliases.json",
-      "bytes": 3881,
-      "sha256": "63dfe9d357784665cdd90c1e694b7ef89e7fc3b90318b1503ccda1e3ed95b205"
+      "bytes": 3889,
+      "sha256": "c8543cde270ee29bda236e8a19bf5e2a2a21eb9bd3ed65f758f44b43d7f7ddf8"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/desegn_piktur_20261116.json",
@@ -1069,8 +1079,8 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/data/monaco_source_20261017.json",
-      "bytes": 5360232,
-      "sha256": "b755c5e497682d8629aee8435ab671deba0bc2c32c742fdcb3a5b822d985e012"
+      "bytes": 5360255,
+      "sha256": "e6b34e86b11459de48a36bdf4ba01bb73171b9519ed1c08f5a12e8d1b1706265"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/mushrooms_49_20261201.json",
@@ -1084,8 +1094,8 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/data/pejvo_piv_20260620_reverter.csv",
-      "bytes": 329306,
-      "sha256": "2d461e455931982b958431931e0e0d1bd70c2e7ee085dccc773cb306aafa6f34"
+      "bytes": 329762,
+      "sha256": "365fbe0cb3936fd9c2a0a52f567852f9be0467031cab1b787a84f868d5ba2bc4"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/polen_otari_pakiderm_20261123.json",
@@ -1204,8 +1214,8 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/エスペラント語根-漢字対応表_スニペット用最小限.csv",
-      "bytes": 180740,
-      "sha256": "f1c6a38020987ae4b425849149ef0ef8816138fa74b40efce6afd70ac58a96f1"
+      "bytes": 180902,
+      "sha256": "dab6b709dbbe56811a07aa6e76effb505478b534abeab930aff692680ad71e6d"
     },
     {
       "path": "assignment_editions/README.md",
@@ -1289,28 +1299,28 @@
     },
     {
       "path": "references/kanji.html",
-      "bytes": 1181918,
-      "sha256": "bbe651d7d6edc428867c7fad30219301f9ce326bf972d3d5c86d5b4ad67257e6"
+      "bytes": 1181913,
+      "sha256": "4d4bf9a7dba5d8efd09473c72e87e690eb4d58c775353b549ce88698cae7a91d"
     },
     {
       "path": "references/kanji_reference_current.zip",
-      "bytes": 1675978,
-      "sha256": "784a93550f0986ba99aa326de2a8b9a9b758fe3fbcabec03c65b8b5b7bc007ca"
+      "bytes": 1676010,
+      "sha256": "22444c535baf29c2d04d0aff9a5cf25ef33261961bf12ed61198ca6de3a8da52"
     },
     {
       "path": "references/words.html",
-      "bytes": 4806864,
-      "sha256": "36cd5157df0df52977a56e148ef46a9e62997c8b7ae4389f8ed4fd1c304a1f8c"
+      "bytes": 4806861,
+      "sha256": "3c326bf9b841bb74517335d5739c9381bff4600a2f05c39443f576b966f831b5"
     }
   ],
-  "assignment_revision": "harpal-spatang-tortrik-20261205",
-  "previous_release_commit": "842b6d9771bb88feada4b6800b3413e8b55236d5",
+  "assignment_revision": "beetles-orangutans-temperament-20261205",
+  "previous_release_commit": "10d24d5f9766a70e6f4ce36e7087a946ba027ad2",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
-  "manual_dictionary_revision": "harpal-spatang-tortrik-20261205",
+  "manual_dictionary_revision": "beetles-orangutans-temperament-20261205",
   "learning_revision": "tine-ja-marked-gloss-20261130",
-  "reference_revision": "harpal-spatang-tortrik-20261205",
+  "reference_revision": "beetles-orangutans-temperament-20261205",
   "previous_candidate_commit": "5f3813064de18a5c44afd47db89b15452c432144",
   "pure_word_fix_revision": "svarmaj-pure-fix-20261114",
   "generation_fix_revision": "ven-boundary-data-20261114",
