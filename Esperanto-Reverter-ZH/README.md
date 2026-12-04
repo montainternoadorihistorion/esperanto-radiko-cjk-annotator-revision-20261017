@@ -1,3 +1,7 @@
+## 2026-12-05
+
+新版将甲ᴴo、海胆ˢo、蛾ᵀᴿo分别还原为harpalo、spatango、tortriko。旧写法虫ᴴ、虫ˢᴾ、虫ᵀᵀ仍对应原有词根。无标记的甲、海胆、蛾分别对应kiras、ekin、mote。
+
 ## 2026-12-03
 
 新版将甲ᴷᴹo、香茅ᶜᴹo、列ˢᴾo 分别还原为 kalosomo、cimbopogono、spaliro。虫ᴷᴸ、草ᶜᴮ、系ˢᴾ 等旧写法也可还原。甲ᴷᴸ 仍对应 koleopter、香茅对应 citronel、列对应 vic。
