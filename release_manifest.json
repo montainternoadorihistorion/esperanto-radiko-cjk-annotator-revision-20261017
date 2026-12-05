@@ -1299,18 +1299,18 @@
     },
     {
       "path": "references/kanji.html",
-      "bytes": 1181913,
-      "sha256": "4d4bf9a7dba5d8efd09473c72e87e690eb4d58c775353b549ce88698cae7a91d"
+      "bytes": 1182247,
+      "sha256": "9bbe020b2dad3205fc5300002ecf5cf7db2cd62347982ab5fe722c2f5ec00970"
     },
     {
       "path": "references/kanji_reference_current.zip",
-      "bytes": 1676010,
-      "sha256": "22444c535baf29c2d04d0aff9a5cf25ef33261961bf12ed61198ca6de3a8da52"
+      "bytes": 1676415,
+      "sha256": "b7859e7559c96376d859760885a065b858fbdd5381029ee62f66f7676dc4a1a8"
     },
     {
       "path": "references/words.html",
-      "bytes": 4806861,
-      "sha256": "3c326bf9b841bb74517335d5739c9381bff4600a2f05c39443f576b966f831b5"
+      "bytes": 4807195,
+      "sha256": "84ff46908fe86d58e752e7acdf7e779112a1e4eedeab7b47a188a6ffbbfdb180"
     }
   ],
   "assignment_revision": "beetles-orangutans-temperament-20261205",
