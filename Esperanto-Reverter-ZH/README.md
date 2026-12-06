@@ -1,5 +1,9 @@
 ## 2026-12-06
 
+新版将 生ᴮᴵ在ᴼ、菊ⱽᶻ、甲ᴷᴷ、异丙 分别还原为 biont、verbezen、kokcinel、izopropil，也保留四种旧写法的读法。普通转换的 异ᴵ丙基 和旧写法 等ᴵ丙基 均还原为 izopropil，而 异丙基 还原为 fremdpropil。显式组合 @fremd@@propil@ 也会生成短写 异丙，新版优先读作独立词根 izopropil，固定旧版读作 fremdpropil。
+
+## 2026-12-06
+
 新版将 反ᴬ句、驴ᴴ、驴ᴷᴸ 分别还原为 antifraz、hemion、kulan，也继续识别旧写法 抗ᴬ句、马ᴴ、马ᴷ。驴ᴷ 仍对应 kiang。固定旧版仍将 反ᴬ句 分作 ant 和 fraz。
 
 ## 2026-12-06
