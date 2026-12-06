@@ -13,7 +13,7 @@ ASSIGNMENTS = {
     'orcin': ('兽ᴼᴿ', '虎鲸ᴼᶜ'), 'grosulari': ('木ᴳˢ', '醋栗ᴳᴸ'),
 }
 OWNERS = {'vulp': '狐', 'ork': '虎鲸', 'rib': '醋栗', 'gros': '醋栗ᴳ',
-          'kironekt': '兽ᴷᵀ', 'orikterop': '兽ᴼᵀ', 'krozofor': '草ᴷᶠ'}
+          'kironekt': '兽ᴷᵀ', 'krozofor': '草ᴷᶠ'}
 RUBY = re.compile(r'<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>', re.S)
 BREAK = re.compile(r'<br\s*/?>', re.I)
 
@@ -28,7 +28,11 @@ class SixRootAssignments(unittest.TestCase):
             for index, edition in enumerate(('legacy', 'current')):
                 with self.subTest(language=language, edition=edition):
                     expected = {r: pair[index] for r, pair in ASSIGNMENTS.items()}
-                    controls = {**OWNERS, 'izatis': '兽ᴵ' if edition == 'legacy' else '狐ᴵ'}
+                    controls = {
+                        **OWNERS,
+                        'izatis': '兽ᴵ' if edition == 'legacy' else '狐ᴵ',
+                        'orikterop': '兽ᴼᵀ' if edition == 'legacy' else '土豚',
+                    }
                     csv_path = (app / '世界语词根-汉字对应列表_参照2新割当_7791.csv'
                                 if edition == 'current' else legacy / 'kanji.csv')
                     with csv_path.open(encoding='utf-8-sig', newline='') as source:
