@@ -1,5 +1,9 @@
 ## 2026-12-06
 
+新版将 反ᴬ句、驴ᴴ、驴ᴷᴸ 分别还原为 antifraz、hemion、kulan，也继续识别旧写法 抗ᴬ句、马ᴴ、马ᴷ。驴ᴷ 仍对应 kiang。固定旧版仍将 反ᴬ句 分作 ant 和 fraz。
+
+## 2026-12-06
+
 新版可还原 sorp＝果ˢᴿ、okrom＝轻木、orikterop＝土豚、orikteropod＝土豚ᴼᴰ、pulmonari＝肺草、linĉ＝私刑。旧写法 木ˢ、木ᴼᴷ、兽ᴼᵀ、兽ᴼᴰ、草ᴾᵁᴸᴹ、刑ᴸ 仍可还原。果ˢ 仍对应 silikv，草ᴬᴸᴼᴾ 仍对应 alopekur。
 
 ## 2026-12-06
