@@ -112,6 +112,17 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         old = "イソガニ属"
         new = "ミドリガニの仲間"
 
+        # These three headword edits are in addition to the historic karcin and tine edits.
+        # Sizes and counts follow lowercase, title case, uppercase, respectively.
+        headword_edits = (
+            ("izo", "等", "【接頭】等しい<br>・同じ。化学で<br>は異性体を示す",
+             "XXXS_S", ("XXL_L", "XXL_L", "XXL_L"), (2, 1, 1)),
+            ("meta", "後・超", "【接頭】対象を包括する<br>・その範囲を越える。化<br>学ではメタ位などを示す",
+             "XXXS_S", ("L_L", "L_L", "XXL_L"), (2, 2, 2)),
+            ("leŭcin", "ロイシン", "【化】ロイシン（<br>必須アミノ酸）",
+             "XXS_S", ("M_M", "L_L", "XXL_L"), (6, 6, 6)),
+        )
+
         def replace_checked(payload, current_piece, old_piece, count):
             current_piece = current_piece.encode("utf-8")
             self.assertEqual(payload.count(current_piece), count)
@@ -120,13 +131,17 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         csv_bytes = (data / "エスペラント語根-日本語訳ルビ対応リスト.csv").read_bytes()
         csv_bytes = replace_checked(csv_bytes, "karcin," + new, "karcin," + old, 1)
         csv_bytes = replace_checked(csv_bytes, "tine,[虫]イガ", "tine,[虫]衣魚", 1)
+        for root, previous, rendered, *_ in headword_edits:
+            csv_bytes = replace_checked(csv_bytes, root + "," + rendered.replace("<br>", ""), root + "," + previous, 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
-        def pair(meaning):
-            return json.dumps(["karcin", meaning], ensure_ascii=False)
-        self.assertEqual(replace_checked(words, pair(new), pair(old), 1),
-                         gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
+        def pair(root, meaning):
+            return json.dumps([root, meaning], ensure_ascii=False)
+        words = replace_checked(words, pair("karcin", new), pair("karcin", old), 1)
+        for root, previous, rendered, *_ in headword_edits:
+            words = replace_checked(words, pair(root, rendered.replace("<br>", "")), pair(root, previous), 1)
+        self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
         def atom(root, size, meaning):
@@ -139,6 +154,9 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             payload = replace_checked(payload, atom(root, new_size, new), atom(root, old_size, old), 6)
         for root, size in (("tine", "S_S"), ("Tine", "S_S"), ("TINE", "M_M")):
             payload = replace_checked(payload, atom(root, size, "[虫]イガ"), atom(root, size, "[虫]衣魚"), 1)
+        for root, previous, rendered, new_size, old_sizes, counts in headword_edits:
+            for spelling, old_size, count in zip((root, root.title(), root.upper()), old_sizes, counts):
+                payload = replace_checked(payload, atom(spelling, new_size, rendered), atom(spelling, old_size, previous), count)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
