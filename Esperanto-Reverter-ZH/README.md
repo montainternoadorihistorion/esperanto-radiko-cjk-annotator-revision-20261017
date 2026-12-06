@@ -1,5 +1,9 @@
 ## 2026-12-06
 
+新版用 甲ᴳ 表示甲虫词根 geotrup，并将 izopropil 写作 等丙，与项目的 izo 系列一致。旧写法 虫ᴳ、异丙 和普通转换的 等ᴵ丙基、异ᴵ丙基 仍可还原。固定旧版保留 异丙o → fremdpropilo。
+
+## 2026-12-06
+
 新版将 生ᴮᴵ在ᴼ、菊ⱽᶻ、甲ᴷᴷ、异丙 分别还原为 biont、verbezen、kokcinel、izopropil，也保留四种旧写法的读法。普通转换的 异ᴵ丙基 和旧写法 等ᴵ丙基 均还原为 izopropil，而 异丙基 还原为 fremdpropil。显式组合 @fremd@@propil@ 也会生成短写 异丙，新版优先读作独立词根 izopropil，固定旧版读作 fremdpropil。
 
 ## 2026-12-06
