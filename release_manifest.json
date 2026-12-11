@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "scope": "Use the deployed conversion engine in the manual correction page and exercise the same deployed bindings in regression tests.",
+  "scope": "Use 锹 for ŝpat and 蝇ᶜ and 蝇ᴳ for the two roots for the tsetse fly. Preserve annotations, segmentation, historical aliases and the fixed edition.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -84,8 +84,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/世界语词根-汉字对应列表_参照2新割当_7791.csv",
-      "bytes": 163284,
-      "sha256": "1f831d3c15609aa81a15f7b47d03efc077ee18fbfbc56a1d819a1c6a79d6dbd4"
+      "bytes": 163277,
+      "sha256": "c50e14414e645d722236ae0b8fb80635b220f4b7504639a6ce70b79be5533d86"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/分解設定.json",
@@ -104,13 +104,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字.json",
-      "bytes": 57374084,
-      "sha256": "45422cde85858a0ef71a9836c635a75c23ff5bfdd80ed7639377ce516b21cfb6"
+      "bytes": 57373772,
+      "sha256": "399ac6ceda1370ed22b615de25094aa11299fe6c293b82f4e8d34d8f6d5aa08a"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字_純粋置換.json",
-      "bytes": 21519493,
-      "sha256": "7dfded365e843fe296dac3f875207f8559b5c710ba17a8dee12c70420caa5301"
+      "bytes": 21519151,
+      "sha256": "b7b287ab67163349a3e501f3a3a736fd663bf303fb50f15099f7757f46111d72"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
@@ -244,8 +244,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/世界语词根-汉字对应列表_参照2新割当_7791.csv",
-      "bytes": 163284,
-      "sha256": "1f831d3c15609aa81a15f7b47d03efc077ee18fbfbc56a1d819a1c6a79d6dbd4"
+      "bytes": 163277,
+      "sha256": "c50e14414e645d722236ae0b8fb80635b220f4b7504639a6ce70b79be5533d86"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/分解設定.json",
@@ -264,8 +264,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_漢字.json",
-      "bytes": 57382150,
-      "sha256": "d5310e8e126f7f4e13f9fe63f6a2015b55549389dc8397bd6c0550ac0accbc30"
+      "bytes": 57381838,
+      "sha256": "08305ab05f949ec43dcd6f18ae333b7cf9329d60be6ce67953f3acfe49cd939c"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-일본어 번역 루비 대응 목록 (습득 레벨 포함).xlsx",
@@ -404,8 +404,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-汉字对应列表_参照2新割当_7791.csv",
-      "bytes": 163284,
-      "sha256": "1f831d3c15609aa81a15f7b47d03efc077ee18fbfbc56a1d819a1c6a79d6dbd4"
+      "bytes": 163277,
+      "sha256": "c50e14414e645d722236ae0b8fb80635b220f4b7504639a6ce70b79be5533d86"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/分解設定.json",
@@ -424,8 +424,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/置換リスト_漢字.json",
-      "bytes": 57382150,
-      "sha256": "4e694a3244cfb2351ab2d44f56917af66e9d2dce66e34e0839b3ed67dbaf2a89"
+      "bytes": 57381838,
+      "sha256": "5fd1c38c9582777cf9acf0befff5466c073f473dfb5705877ac0c6ac34f5bf8b"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_assignment_edition.py",
@@ -554,13 +554,13 @@
     },
     {
       "path": "Esperanto-Reverter-JA/data/current_dictionary_source.json",
-      "bytes": 59948,
-      "sha256": "395604c81705b901230b8d456ff10924fbf808407ba260b2dfe4756268bcfb6a"
+      "bytes": 60423,
+      "sha256": "311d287399297ff85d1ff7ec73aa3f70a0a6b17c28e9246b58bd3475491a3e39"
     },
     {
       "path": "Esperanto-Reverter-JA/data/current_inverse_aliases.json",
-      "bytes": 3881,
-      "sha256": "488f7426b4ec351e49e57aad302158bc01b9c1deacbb661b150dc17b6fa310b5"
+      "bytes": 3875,
+      "sha256": "afb26975fe3d0a3699bc1630dbe882ea196e8dce9bcfcde281a02cfed9f6d6ae"
     },
     {
       "path": "Esperanto-Reverter-JA/data/desegn_piktur_20261116.json",
@@ -759,8 +759,8 @@
     },
     {
       "path": "Esperanto-Reverter-JA/data/monaco_source_20261017.json",
-      "bytes": 5360888,
-      "sha256": "a47fbf21fcf2ab18e1977d8424f5a453e0a0d571102eb9b3687c8907d5d43636"
+      "bytes": 5360879,
+      "sha256": "bd8697af80779c6629acb248862d9d8d394f7fa4593443d59faa2e471219c414"
     },
     {
       "path": "Esperanto-Reverter-JA/data/mushrooms_49_20261201.json",
@@ -779,8 +779,8 @@
     },
     {
       "path": "Esperanto-Reverter-JA/data/pejvo_piv_20260620_reverter.csv",
-      "bytes": 331260,
-      "sha256": "ec7dcc4d4db1c21804d77ccee55d584aea2a4848ed04200e58c9a311353eb80b"
+      "bytes": 331389,
+      "sha256": "12856cef2ba1be3faca32b30d813dd3586aeb962ab4107059f1d984e1d1512bd"
     },
     {
       "path": "Esperanto-Reverter-JA/data/polen_otari_pakiderm_20261123.json",
@@ -858,6 +858,11 @@
       "sha256": "d4d9e7b7848d8e069408ee565adbec948d1bf8adbb17703abb505e5b88ec1bbc"
     },
     {
+      "path": "Esperanto-Reverter-JA/data/spat_cece_glosin_20261211.json",
+      "bytes": 1456,
+      "sha256": "ab7dc8f30c55334019102a53ed93cb90174b554d6e38b63ec1bbc350d103e7ae"
+    },
+    {
       "path": "Esperanto-Reverter-JA/data/spekulativ_20261108.json",
       "bytes": 4727,
       "sha256": "aca5b3c4e08620115984d6dff8abb5bc52f73073f4b49bea90250129be2aed75"
@@ -919,8 +924,8 @@
     },
     {
       "path": "Esperanto-Reverter-JA/エスペラント語根-漢字対応表_スニペット用最小限.csv",
-      "bytes": 181450,
-      "sha256": "afa8cadb2ab1d624f7185f7b7463c60abbd0396b231224709909ddca51ea2b67"
+      "bytes": 181489,
+      "sha256": "9b4d73112c942f9f5356d4b091f052ef842a4fc66ca2f0e55819710b0bb462c9"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/admir_20261113.json",
@@ -994,13 +999,13 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/data/current_dictionary_source.json",
-      "bytes": 59948,
-      "sha256": "395604c81705b901230b8d456ff10924fbf808407ba260b2dfe4756268bcfb6a"
+      "bytes": 60423,
+      "sha256": "311d287399297ff85d1ff7ec73aa3f70a0a6b17c28e9246b58bd3475491a3e39"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/current_inverse_aliases.json",
-      "bytes": 3881,
-      "sha256": "488f7426b4ec351e49e57aad302158bc01b9c1deacbb661b150dc17b6fa310b5"
+      "bytes": 3875,
+      "sha256": "afb26975fe3d0a3699bc1630dbe882ea196e8dce9bcfcde281a02cfed9f6d6ae"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/desegn_piktur_20261116.json",
@@ -1199,8 +1204,8 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/data/monaco_source_20261017.json",
-      "bytes": 5360888,
-      "sha256": "a47fbf21fcf2ab18e1977d8424f5a453e0a0d571102eb9b3687c8907d5d43636"
+      "bytes": 5360879,
+      "sha256": "bd8697af80779c6629acb248862d9d8d394f7fa4593443d59faa2e471219c414"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/mushrooms_49_20261201.json",
@@ -1219,8 +1224,8 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/data/pejvo_piv_20260620_reverter.csv",
-      "bytes": 331260,
-      "sha256": "ec7dcc4d4db1c21804d77ccee55d584aea2a4848ed04200e58c9a311353eb80b"
+      "bytes": 331389,
+      "sha256": "12856cef2ba1be3faca32b30d813dd3586aeb962ab4107059f1d984e1d1512bd"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/polen_otari_pakiderm_20261123.json",
@@ -1298,6 +1303,11 @@
       "sha256": "d4d9e7b7848d8e069408ee565adbec948d1bf8adbb17703abb505e5b88ec1bbc"
     },
     {
+      "path": "Esperanto-Reverter-ZH/data/spat_cece_glosin_20261211.json",
+      "bytes": 1456,
+      "sha256": "ab7dc8f30c55334019102a53ed93cb90174b554d6e38b63ec1bbc350d103e7ae"
+    },
+    {
       "path": "Esperanto-Reverter-ZH/data/spekulativ_20261108.json",
       "bytes": 4727,
       "sha256": "aca5b3c4e08620115984d6dff8abb5bc52f73073f4b49bea90250129be2aed75"
@@ -1359,8 +1369,8 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/エスペラント語根-漢字対応表_スニペット用最小限.csv",
-      "bytes": 181450,
-      "sha256": "afa8cadb2ab1d624f7185f7b7463c60abbd0396b231224709909ddca51ea2b67"
+      "bytes": 181489,
+      "sha256": "9b4d73112c942f9f5356d4b091f052ef842a4fc66ca2f0e55819710b0bb462c9"
     },
     {
       "path": "assignment_editions/README.md",
@@ -1444,28 +1454,28 @@
     },
     {
       "path": "references/kanji.html",
-      "bytes": 1182452,
-      "sha256": "e34620b4a284724c2a78933eb4de531023ba3ec73f25d9cd33beb46207c45c14"
+      "bytes": 1182444,
+      "sha256": "00aac1883997d8a885f70c1f11c361df126930c394e3f77aa83cc4ff84fb37fe"
     },
     {
       "path": "references/kanji_reference_current.zip",
-      "bytes": 1676698,
-      "sha256": "76864e754a73b394ecb776abc2c3e802ee458f9180984a7d9055525a7bccdf52"
+      "bytes": 1676709,
+      "sha256": "d2eb9509bcb7242ddaaf84c741b4b3ff2669864e02beb2bb0c4a03f598bf1718"
     },
     {
       "path": "references/words.html",
-      "bytes": 4807226,
-      "sha256": "78be1f02714a94cf09ad9131b470d42b77ffcf57112eaee5afb49302a74938a6"
+      "bytes": 4807211,
+      "sha256": "8fc45dbeb5da0236c43d4495b3d075490da7d144c943fa08e665ccc129db2702"
     }
   ],
-  "assignment_revision": "serval-pudu-ojstr-anod-20261211",
-  "previous_release_commit": "1682966261542df1b6b5e5c12e3aff3c92c5184f",
+  "assignment_revision": "spat-cece-glosin-20261211",
+  "previous_release_commit": "c77303c7b44aff8dacf696bc55ce9d038cfe5791",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
-  "manual_dictionary_revision": "serval-pudu-ojstr-anod-20261211",
+  "manual_dictionary_revision": "spat-cece-glosin-20261211",
   "learning_revision": "tine-ja-marked-gloss-20261130",
-  "reference_revision": "serval-pudu-ojstr-anod-20261211",
+  "reference_revision": "spat-cece-glosin-20261211",
   "previous_candidate_commit": "5f3813064de18a5c44afd47db89b15452c432144",
   "pure_word_fix_revision": "svarmaj-pure-fix-20261114",
   "generation_fix_revision": "ven-boundary-data-20261114",
