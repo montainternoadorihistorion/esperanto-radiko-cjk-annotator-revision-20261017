@@ -74,6 +74,7 @@ jobs:
       - run: python -m pytest tests/test_fuz.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_manual_csv_71.py tests/test_legacy_edition_assets.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_ligatur.py -q -p no:cacheprovider
+      - run: python -m pytest tests/test_muskarden_anodont_20261211.py -q -p no:cacheprovider
 
       - run: python -m pytest tests/test_adopted_assignments_20261101.py tests/test_reviewed_learning_word_fixes.py -q -p no:cacheprovider
 
