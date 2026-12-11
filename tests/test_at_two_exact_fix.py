@@ -201,20 +201,31 @@ class AtTwoExactTests(unittest.TestCase):
             editions._load_lists_cached.clear()
 
     def test_all_application_calls_explicitly_propagate_bundled_opt_in(self):
+        def deployed_calls(tree, names):
+            calls = []
+            for node in ast.walk(tree):
+                if not isinstance(node, ast.Call):
+                    continue
+                func = node.func
+                if isinstance(func, ast.Name) and func.id in names:
+                    self.fail(f"Conversion must use the deployed engine: {func.id}")
+                if isinstance(func, ast.Attribute) and func.attr in names:
+                    self.assertIsInstance(func.value, ast.Name)
+                    self.assertEqual(func.value.id, "_engine")
+                    calls.append(node)
+            return calls
+
         for language in editions.LABELS:
             app = ROOT / f"Esperanto-Kanji-Ruby-{language}"
             main = ast.parse((app / "main.py").read_text(encoding="utf-8"))
-            calls = [node for node in ast.walk(main) if isinstance(node, ast.Call)
-                     and isinstance(node.func, ast.Name) and node.func.id in
-                     ("orchestrate_comprehensive_esperanto_text_replacement", "parallel_process")]
+            calls = deployed_calls(main, {"orchestrate_comprehensive_esperanto_text_replacement", "parallel_process"})
             self.assertEqual(len(calls), 4)
             for call in calls:
                 flag = next(keyword.value for keyword in call.keywords if keyword.arg == FLAG)
                 self.assertIsInstance(flag, ast.Name)
                 self.assertEqual(flag.id, FLAG)
             manual = ast.parse(next((app / "pages").glob("1_*.py")).read_text(encoding="utf-8"))
-            calls = [node for node in ast.walk(manual) if isinstance(node, ast.Call)
-                     and isinstance(node.func, ast.Name) and node.func.id == "orchestrate_comprehensive_esperanto_text_replacement"]
+            calls = deployed_calls(manual, {"orchestrate_comprehensive_esperanto_text_replacement"})
             self.assertEqual(len(calls), 2)
             for call in calls:
                 flag = next(keyword.value for keyword in call.keywords if keyword.arg == FLAG)
