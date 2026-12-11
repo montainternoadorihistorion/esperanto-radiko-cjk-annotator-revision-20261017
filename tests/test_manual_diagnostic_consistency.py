@@ -49,8 +49,7 @@ def check_language(language):
         "editions": editions, "ov": overlay, "re": re, "DATA": str(data),
         "_PS": engine.import_placeholders(str(data / "placeholders_skip.txt")),
         "_PL": engine.import_placeholders(str(data / "placeholders_localcapture.txt")),
-        "orchestrate_comprehensive_esperanto_text_replacement":
-            engine.orchestrate_comprehensive_esperanto_text_replacement,
+        "_engine": engine,
     }
     exec(compile(ast.Module(body=helpers, type_ignores=[]), str(page), "exec"), namespace)
     render = namespace["_render_probe"]

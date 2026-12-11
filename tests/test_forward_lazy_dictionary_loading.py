@@ -16,7 +16,8 @@ def exercise_language(language):
     # Each app has same-named sibling modules and distinct local data.
     app = ROOT / f"Esperanto-Kanji-Ruby-{language}"
     sys.path.insert(0, str(app))
-    import esp_assignment_edition as editions
+    from esp_deployed_metadata import current_editions
+    editions = current_editions()
     import streamlit as st
     from streamlit.testing.v1 import AppTest
 

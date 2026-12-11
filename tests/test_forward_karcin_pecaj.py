@@ -175,8 +175,11 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         fake_overlay = SimpleNamespace(auto_overlay_entries=Mock(return_value=[]))
         env = {
             "DATA_DIR": str(data), "os": __import__("os"), "List": list, "editions": module(app, "esp_assignment_edition"),
-            "import_placeholders": lambda path: [], "orchestrate_comprehensive_esperanto_text_replacement": lambda **kw: "upload",
-            "apply_ruby_html_header_and_footer": lambda text, fmt: text,
+            "_engine": SimpleNamespace(
+                import_placeholders=lambda path: [],
+                orchestrate_comprehensive_esperanto_text_replacement=lambda **kwargs: "upload",
+                apply_ruby_html_header_and_footer=lambda text, fmt: text,
+            ),
         }
         exec(compile(ast.Module(body=[function], type_ignores=[]), str(app / "main.py"), "exec"), env)
         with patch.dict(sys.modules, {"esp_overlay_module": fake_overlay}):
