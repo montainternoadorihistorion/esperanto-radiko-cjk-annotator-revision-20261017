@@ -111,8 +111,8 @@ class DraftImportGuards(unittest.TestCase):
         # Use the real function underneath setUp's guard stub.
         patch.stopall()
         with patch.object(self.drafts.st, "session_state", self.state), \
-             patch.object(self.drafts.editions, "edition_signature", return_value="assignment") as data, \
-             patch.object(self.drafts.editions, "file_hash", return_value="placeholder") as ph, \
+             patch.object(self.drafts.current_editions(), "edition_signature", return_value="assignment") as data, \
+             patch.object(self.drafts.current_editions(), "file_hash", return_value="placeholder") as ph, \
              patch.object(self.drafts.overlay, "load_corrections", return_value=[]) as corrections:
             first = self.drafts.context_signature(ROOT, "current")
             self.assertEqual({Path(c.args[0]).name for c in ph.call_args_list},
@@ -199,7 +199,7 @@ def check_language(language):
         run(at)
 
         # No product file changes: instrument the data signature to simulate updates.
-        with patch.object(drafts.editions, "edition_signature", return_value="changed-data"):
+        with patch.object(drafts.current_editions(), "edition_signature", return_value="changed-data"):
             run(at)
             check("changed_data_rejects_old_diagnosis", "", False)
         run(at)
