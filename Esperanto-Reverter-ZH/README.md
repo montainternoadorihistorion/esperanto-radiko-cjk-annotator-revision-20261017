@@ -1,5 +1,9 @@
 ## 2026-12-12
 
+新版以赤贝表示skafark，旧写法贝ˢ也能还原为skafark。kolesterol和sterol仍分别写作胆醇和固醇。
+
+## 2026-12-12
+
 新版以全ᴴ骨表示holoste，以丝虫ᴼ表示onkocerk。旧写法硬骨和盘尾仍可还原原词根。丝虫和丝虫ⱽ分别保留给filari和vukeri。
 
 ## 2026-12-12
