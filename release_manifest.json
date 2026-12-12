@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "scope": "Use 信受 for kredit and 三叶ᴸ虫 for trilobit. Preserve the approved readings of prunt, mikrokredit and diskredit. Keep fixed-edition lookups and earlier spellings.",
+  "scope": "Use 信受 for kredit and 三叶ᴸ虫 for trilobit. Preserve the approved readings of prunt, mikrokredit and diskredit. Keep fixed-edition lookups and earlier spellings. For explicit roots, use 声ᶠᴼ记ᴳ for fonograf and 磁声ᶠᴼ for magnetofon. Keep the connecting o in ordinary fonografo and magnetofono.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
