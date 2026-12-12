@@ -71,15 +71,15 @@ class AtTwoExactTests(unittest.TestCase):
                     path = editions.resolve_path(data, mode, edition)
                     paths.add(Path(path))
                     self.assertTrue(editions.supports_reviewed_local_decompositions(path))
-        # Three kanji dictionaries per edition, three current gloss tables, the
-        # separate Japanese legacy gloss, and two shared pure-conversion tables.
+        # Three kanji dictionaries per edition, three current gloss tables, three
+        # separate legacy gloss tables, and two shared pure-conversion tables.
         expected = {ROOT / "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字_純粋置換.json",
-                    ROOT / "assignment_editions/legacy/JA/pure.json.gz",
-                    ROOT / "assignment_editions/legacy/JA/ruby.json.gz"}
+                    ROOT / "assignment_editions/legacy/JA/pure.json.gz"}
         for language in ("JA", "ZH", "KO"):
             data = ROOT / f"Esperanto-Kanji-Ruby-{language}" / "app_data"
             expected.update((data / "置換リスト_漢字.json", data / "置換リスト_ルビ.json",
-                             ROOT / "assignment_editions/legacy" / language / "kanji.json.gz"))
+                             ROOT / "assignment_editions/legacy" / language / "kanji.json.gz",
+                             ROOT / "assignment_editions/legacy" / language / "ruby.json.gz"))
         self.assertEqual(paths, expected)
         with tempfile.TemporaryDirectory() as directory:
             for path in paths:
