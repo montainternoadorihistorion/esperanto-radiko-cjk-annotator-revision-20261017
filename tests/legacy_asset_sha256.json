@@ -1,0 +1,16 @@
+{
+  "assignment_editions/legacy/JA/kanji.csv": "40b265f39934fcf40b660bfa6bc5fac85a3a070f5b2545918702a8000b1971f1",
+  "assignment_editions/legacy/JA/kanji.json.gz": "6eb499e70b3b9d4de661665043f2bc0b5dfd7c61969ff5de907592500f3414be",
+  "assignment_editions/legacy/JA/pure.json.gz": "92b807083dde178214c3a0deb277ca75515dae62a8b9ce4fbb08b1d541b3ba1c",
+  "assignment_editions/legacy/KO/kanji.csv": "40b265f39934fcf40b660bfa6bc5fac85a3a070f5b2545918702a8000b1971f1",
+  "assignment_editions/legacy/KO/kanji.json.gz": "04f7120578bef8d14862306a768527e0807e277e094bf4fbf7e8d32b6d697b22",
+  "assignment_editions/legacy/KO/ruby.json.gz": "f0add43803e8e4f7aea86bb96eedad0f8fe401a9ee01ba5208567272772b0557",
+  "assignment_editions/legacy/README.md": "2321adbea7ea7d9e4c775a4bfb0a14946e4c0e471eda18e242a5ca0d7f4fbcb1",
+  "assignment_editions/legacy/ZH/kanji.csv": "40b265f39934fcf40b660bfa6bc5fac85a3a070f5b2545918702a8000b1971f1",
+  "assignment_editions/legacy/ZH/kanji.json.gz": "9f5fc98b84d696bab738c80bba4a25499e5b140be01a9cb91b11bf6422868ed1",
+  "assignment_editions/legacy/ZH/ruby.json.gz": "0647012461b46d481edd46cfd11850e32afbbe69257ec19b3b5cc1072ad3d15c",
+  "assignment_editions/legacy/_identifier_sidecar.tsv": "8ee9e27651413f87f1404eb5c328e7ad8ba4bda3be61a442ac9585911a4a9600",
+  "assignment_editions/legacy/_kanji_map_master.tsv": "8260593759caf4403e61e88ba54b15eb4486dd499467aff8db95cf8058ec50f8",
+  "assignment_editions/legacy/manifest.json": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
+  "assignment_editions/legacy/test_legacy_assets.py": "4a150b964e431189e3c3cacefbdedf1dbafafb8c1724a09ed076199a8b251388"
+}
