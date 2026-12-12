@@ -55,7 +55,7 @@ class TrilSfinksAlcionAssignments(unittest.TestCase):
                             self.assertEqual(fragments(table[spelling]), [(spelling, glyph)])
                     if prefix == "全域":
                         self.assertEqual(fragments(table["trilobit"]),
-                                         [("tri", "三"), ("lob", "叶ᴸ"), ("it", "受")])
+                                         [("tri", "三"), ("lob", "叶ᴸ"), ("it", "虫" if edition == "current" else "受")])
                         self.assertEqual(table["sfinkter"], "sfinkter")
                 del raw, payload, rows, table
                 gc.collect()
