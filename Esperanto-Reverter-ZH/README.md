@@ -1,5 +1,9 @@
 ## 2026-12-12
 
+新版采用 inĝenier＝技师、sakarid＝蔗子。旧写法 技ᴵ、糖ˢᴰ 仍可还原。固定旧版仍将 技师o 还原为 teknikmajstro。
+
+## 2026-12-12
+
 新版采用 mazam＝鹿ᴹ、gvemul＝鹿ᴳ、blastocer＝鹿ᴮᴸ、barbaden＝蔓ᴮ、dikotom＝二ᴰᴷ切ᵀᴼ。旧写法 兽ᴹᶻ、兽ᴳᴹ、兽ᴮˢ、西番莲、叉ᴰ 仍可还原。鹿ᴮ 仍读作 boac。
 
 ## 2026-12-12
