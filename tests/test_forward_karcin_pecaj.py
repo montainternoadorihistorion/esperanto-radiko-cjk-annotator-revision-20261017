@@ -141,6 +141,8 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             prior = "" if root == "sakarid" else root + "," + previous + "\n"
             entry = root + "," + rendered.replace("<br>", "") + "\n"
             csv_bytes = replace_checked(csv_bytes, entry, prior, 1)
+        tang_head = "（船が）縦揺れする、タンゴを踊る"
+        csv_bytes = replace_checked(csv_bytes, "tang," + tang_head, "tang,縦揺れ", 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
@@ -149,6 +151,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         words = replace_checked(words, pair("karcin", new), pair("karcin", old), 1)
         for root, previous, rendered, *_ in headword_edits:
             words = replace_checked(words, pair(root, rendered.replace("<br>", "")), pair(root, previous), 1)
+        words = replace_checked(words, pair("tang", tang_head), pair("tang", "縦揺れ"), 1)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -165,6 +168,12 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         for root, previous, rendered, new_size, old_sizes, counts in headword_edits:
             for spelling, old_size, count in zip((root, root.title(), root.upper()), old_sizes, counts):
                 payload = replace_checked(payload, atom(spelling, new_size, rendered), atom(spelling, old_size, previous), count)
+        for root, old_size in (("tang", "M_M"), ("Tang", "L_L"), ("TANG", "XXL_L")):
+            old_tang = atom(root, old_size, "縦揺れ")
+            payload = replace_checked(payload, atom(root, old_size, "タンゴ"), old_tang, 4)
+            size, gloss = (("XXS_S", "（船が）縦揺れす<br>る、タンゴを踊る") if root == "TANG"
+                           else ("XXXS_S", "（船が）縦揺<br>れする、タ<br>ンゴを踊る"))
+            payload = replace_checked(payload, atom(root, size, gloss), old_tang, 10)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
