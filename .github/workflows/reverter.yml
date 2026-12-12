@@ -74,6 +74,7 @@ jobs:
       - run: python -m pytest tests/test_fuz.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_manual_csv_71.py tests/test_legacy_edition_assets.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_ligatur.py -q -p no:cacheprovider
+      - run: python -m pytest tests/test_reviewed_deer_vine_20261212.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_reviewed_spat_tsetse_20261211.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_reviewed_serval_anod.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_eight_explicit_canonical.py -q -p no:cacheprovider

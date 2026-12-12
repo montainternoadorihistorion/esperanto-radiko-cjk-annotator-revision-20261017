@@ -1,5 +1,9 @@
 ## 2026-12-12
 
+新版采用 mazam＝鹿ᴹ、gvemul＝鹿ᴳ、blastocer＝鹿ᴮᴸ、barbaden＝蔓ᴮ、dikotom＝二ᴰᴷ切ᵀᴼ。旧写法 兽ᴹᶻ、兽ᴳᴹ、兽ᴮˢ、西番莲、叉ᴰ 仍可还原。鹿ᴮ 仍读作 boac。
+
+## 2026-12-12
+
 新版以赤贝表示skafark，旧写法贝ˢ也能还原为skafark。kolesterol和sterol仍分别写作胆醇和固醇。
 
 ## 2026-12-12
