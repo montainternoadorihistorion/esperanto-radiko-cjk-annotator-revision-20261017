@@ -112,7 +112,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         old = "イソガニ属"
         new = "ミドリガニの仲間"
 
-        # These three headword edits are in addition to the historic karcin and tine edits.
+        # These headword edits are in addition to the historic karcin and tine edits.
         # Sizes and counts follow lowercase, title case, uppercase, respectively.
         headword_edits = (
             ("izo", "等", "【接頭】等しい<br>・同じ。化学で<br>は異性体を示す",
@@ -121,6 +121,10 @@ class ForwardKarcinPecajTests(unittest.TestCase):
              "XXXS_S", ("L_L", "L_L", "XXL_L"), (2, 2, 2)),
             ("leŭcin", "ロイシン", "【化】ロイシン（<br>必須アミノ酸）",
              "XXS_S", ("M_M", "L_L", "XXL_L"), (6, 6, 6)),
+            ("sakar", "糖", "サトウキビ属。<br>複合語では糖",
+             "XXS_S", ("XXL_L", "XXL_L", "XXL_L"), (6, 6, 6)),
+            ("sakarid", "糖類", "糖類（単糖・二<br>糖・多糖など）",
+             "XXS_S", ("XXL_L", "XXL_L", "XXL_L"), (1, 1, 1)),
         )
 
         def replace_checked(payload, current_piece, old_piece, count):
@@ -132,7 +136,11 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         csv_bytes = replace_checked(csv_bytes, "karcin," + new, "karcin," + old, 1)
         csv_bytes = replace_checked(csv_bytes, "tine,[虫]イガ", "tine,[虫]衣魚", 1)
         for root, previous, rendered, *_ in headword_edits:
-            csv_bytes = replace_checked(csv_bytes, root + "," + rendered.replace("<br>", ""), root + "," + previous, 1)
+            # sakarid was only a word entry in the fixed edition. Its
+            # separate root gloss is a new line in the current CSV.
+            prior = "" if root == "sakarid" else root + "," + previous + "\n"
+            entry = root + "," + rendered.replace("<br>", "") + "\n"
+            csv_bytes = replace_checked(csv_bytes, entry, prior, 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
