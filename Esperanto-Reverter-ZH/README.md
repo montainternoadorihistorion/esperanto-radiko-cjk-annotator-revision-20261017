@@ -1,5 +1,9 @@
 ## 2026-12-13
 
+新版支持还原 latir＝豆ᴸᵀ、polikromi＝多ᴾ色ᴷᴵ、feminism＝女ᶠᴱ主义、marki＝边区、oniks＝玉ᴼ、lukt＝斗、astronomi＝星ᴬ学ᴺ，也兼容旧写法 香豌豆、彩ᴾ、女ᶠ、疆、玛瑙、搏、天ᴬ。边区o 和 星ᴬ学ᴺo 在新版中还原为 markio 和 astronomio，在固定旧版中仍为 randregiono 和 astrnomio。
+
+## 2026-12-13
+
 新版支持还原 megateri＝巨ᴹᴱ兽ᵀ、karab＝甲ᴷᴮ、elafr＝甲ᴱ、veŝt＝衣ⱽˢ̂、telegraf＝远记ᴳ、anobi＝甲ᴬ、antinomi＝反ᴬ律ᴺ、lamn＝鲨ᴸ，也兼容旧写法 兽ᴹᴳ、虫ᴷᴮ、虫ᴱᶠ、坎、报ᵀ、虫ᴬᴺ、抗ᴬ律ᴺ、鱼ᴸᴹ。无上标的「衣」仍为 vest，「甲」仍为 kiras。固定旧版保留原有读法。
 
 ## 2026-12-13
