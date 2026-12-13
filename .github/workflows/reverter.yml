@@ -74,6 +74,7 @@ jobs:
       - run: python -m pytest tests/test_fuz.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_manual_csv_71.py tests/test_legacy_edition_assets.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_ligatur.py -q -p no:cacheprovider
+      - run: python -m pytest tests/test_reviewed_regul_20261213.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_reviewed_termometr_20261213.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_reviewed_latir_20261213.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_reviewed_megateri_20261213.py -q -p no:cacheprovider

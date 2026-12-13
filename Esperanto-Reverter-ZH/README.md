@@ -1,5 +1,9 @@
 ## 2026-12-13
 
+新版将 热ᵀ规使具o、热ᵀo规使具o 及旧写法 热规使具o 均还原为 termoreguligilo。甲虫、蛾、鸭、鲨鱼和鹦鹉的十个词根也可用新旧两种写法还原。固定旧版的读法不变。
+
+## 2026-12-13
+
 新版将 热ᵀ计ᴹo、西红花o、音ᶠᴼ学ᴵo 分别还原为 termometro、safrano、fonetiko，也兼容 计ᵀo、藏红花o、音ᶠo。普通写法 热ᵀo计ᴹo 仍还原为 termometro，汇ᴷo 仍为 kambio。固定旧版保留 热ᵀ计ᴹo 和 西红花o 原有的读法 termmetro 和 okcidentruĝfloro。
 
 ## 2026-12-13
