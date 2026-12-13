@@ -1,5 +1,9 @@
 ## 2026-12-13
 
+新版将纯文本中的 巨杉o 还原为 sekvojadendro，将 翅指ᴰo 和 翅o指ᴰo 还原为 pterodaktilo，旧写法 木ˢᴶo 和 龙ᴾᴰo 仍可还原。固定旧版将 巨杉o 还原为 egabio，将 翅指ᴰo 还原为 pterdaktilo。要区分 egabio 和 sekvojadendro，请保留含原文注音的 HTML 文件。
+
+## 2026-12-13
+
 新版把 冰河o 和旧写法 冰川o 都还原为 glaĉero。要把旧文中的 冰河o 还原为 glacirivero，请选用固定旧版。仅凭 冰河o 这一写法无法区分两个原词。
 
 ## 2026-12-13
