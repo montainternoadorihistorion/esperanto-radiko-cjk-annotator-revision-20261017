@@ -1,5 +1,9 @@
 ## 2026-12-13
 
+新版将 热ᵀ计ᴹo、西红花o、音ᶠᴼ学ᴵo 分别还原为 termometro、safrano、fonetiko，也兼容 计ᵀo、藏红花o、音ᶠo。普通写法 热ᵀo计ᴹo 仍还原为 termometro，汇ᴷo 仍为 kambio。固定旧版保留 热ᵀ计ᴹo 和 西红花o 原有的读法 termmetro 和 okcidentruĝfloro。
+
+## 2026-12-13
+
 新版支持还原 latir＝豆ᴸᵀ、polikromi＝多ᴾ色ᴷᴵ、feminism＝女ᶠᴱ主义、marki＝边区、oniks＝玉ᴼ、lukt＝斗、astronomi＝星ᴬ学ᴺ，也兼容旧写法 香豌豆、彩ᴾ、女ᶠ、疆、玛瑙、搏、天ᴬ。边区o 和 星ᴬ学ᴺo 在新版中还原为 markio 和 astronomio，在固定旧版中仍为 randregiono 和 astrnomio。
 
 ## 2026-12-13
