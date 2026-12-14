@@ -1,3 +1,7 @@
+## 2026-12-14
+
+新版将 野鸡o 还原为 bonazio，野鸡ᵀo 还原为 tetrao，野鸡ᴾo 还原为 poliplektro。数词前缀 四ᵀᴬ 保持不变。三角o 对应 triangulo，三角ᵀᴿo 对应 trigono，三角ᵀᴿ测ᴹᵀo 对应 trigonometrio。旧稿中的 野鸡o 和 三角o 可选择固定旧版分别还原为 tetrao 和 trigonometrio。
+
 ## 2026-12-13
 
 新版将纯文本中的 巨杉o 还原为 sekvojadendro，将 翅指ᴰo 和 翅o指ᴰo 还原为 pterodaktilo，旧写法 木ˢᴶo 和 龙ᴾᴰo 仍可还原。固定旧版将 巨杉o 还原为 egabio，将 翅指ᴰo 还原为 pterdaktilo。要区分 egabio 和 sekvojadendro，请保留含原文注音的 HTML 文件。
