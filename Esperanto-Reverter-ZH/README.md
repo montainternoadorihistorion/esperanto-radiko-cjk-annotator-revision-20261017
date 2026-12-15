@@ -1,3 +1,7 @@
+## 2026-12-16
+
+长度单位用米，计量和测量仪器用计ᴹ，测量方法用计ᴹᵀ。热ᵀ计ᴹo 还原为 termometro，热ᵀ计ᴹᵀo 还原为 termometrio。新版保留了这46个词根的原写法和词中的测ᴹᴱ。固定旧版仍使用原词典。
+
 ## 2026-12-14
 
 新版将 野鸡o 还原为 bonazio，野鸡ᵀo 还原为 tetrao，野鸡ᴾo 还原为 poliplektro。数词前缀 四ᵀᴬ 保持不变。三角o 对应 triangulo，三角ᵀᴿo 对应 trigono，三角ᵀᴿ测ᴹᵀo 对应 trigonometrio。旧稿中的 野鸡o 和 三角o 可选择固定旧版分别还原为 tetrao 和 trigonometrio。
