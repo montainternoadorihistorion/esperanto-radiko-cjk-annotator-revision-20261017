@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "scope": "Correct the Japanese root gloss for metri to 科学的な測定法. Keep the gloss 代数幾何学 on algebra geometrio. Preserve all assignments, both editions and application behavior.",
+  "scope": "Honor 129 reviewed measurement forms when explicit @ boundaries are supplied. Keep existing metre units, unmarked conversions, alternative readings and the frozen edition.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -154,8 +154,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 72151,
-      "sha256": "17e0528ce41b65e3e237a715c9a185d04e6137bef319fc01ffc9e397169d4bec"
+      "bytes": 74608,
+      "sha256": "4e7a1bddfaa8725e282d13cd6a288ceae623939cc8c1b9a8c6558a8b042d7864"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -314,8 +314,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 65234,
-      "sha256": "d90d627ba9da88f30d0ae689daae7f09c62990730655cb3a60275badb9f4a0ae"
+      "bytes": 67691,
+      "sha256": "25ad40c158908827150a01ee394211308f92e01ff0f57611fe9639fd9dd7a69c"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -464,8 +464,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 64077,
-      "sha256": "99f115aaefd9be0961eccb6c5047b93498d3e4bfc504d4859a973332c78f4814"
+      "bytes": 66534,
+      "sha256": "61176ab14fa369ad5b8a4ecefe1af15a47da023603df01c52e8a12efd6966a78"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
@@ -1649,7 +1649,7 @@
     }
   ],
   "assignment_revision": "meter-20261216",
-  "previous_release_commit": "c4557b6ae3e4c58ff13d224e312fea5496f1ddea",
+  "previous_release_commit": "787bb518d5fcee660239e3a4f29be4e465cd37f8",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
@@ -1659,6 +1659,6 @@
   "previous_candidate_commit": "5f3813064de18a5c44afd47db89b15452c432144",
   "pure_word_fix_revision": "svarmaj-pure-fix-20261114",
   "generation_fix_revision": "ven-boundary-data-20261114",
-  "exact_localized_fix_revision": "eight-existing-explicit-roots-20261211",
+  "exact_localized_fix_revision": "reviewed-measurement-129-20261216",
   "ordinary_inflection_revision": "pecaj-20261129"
 }
