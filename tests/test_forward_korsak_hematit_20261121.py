@@ -13,7 +13,7 @@ ASSIGNMENTS = {
     'orcin': ('兽ᴼᴿ', '虎鲸ᴼᶜ'), 'grosulari': ('木ᴳˢ', '醋栗ᴳᴸ'),
 }
 OWNERS = {'vulp': '狐', 'ork': '虎鲸', 'rib': '醋栗', 'gros': '醋栗ᴳ',
-          'kironekt': '兽ᴷᵀ', 'krozofor': '草ᴷᶠ'}
+          'krozofor': '草ᴷᶠ'}
 RUBY = re.compile(r'<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>', re.S)
 BREAK = re.compile(r'<br\s*/?>', re.I)
 
@@ -30,6 +30,7 @@ class SixRootAssignments(unittest.TestCase):
                     expected = {r: pair[index] for r, pair in ASSIGNMENTS.items()}
                     controls = {
                         **OWNERS,
+                        'kironekt': '兽ᴷᵀ' if edition == 'legacy' else '袋ᴷ',
                         'izatis': '兽ᴵ' if edition == 'legacy' else '狐ᴵ',
                         'orikterop': '兽ᴼᵀ' if edition == 'legacy' else '土豚',
                     }
