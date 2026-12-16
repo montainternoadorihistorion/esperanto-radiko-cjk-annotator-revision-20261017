@@ -1,5 +1,9 @@
 ## 2026-12-16
 
+五个有袋类词根共用「袋」。袋ᴹ 对应 marsupi，袋ᴹᴸ 对应 marsupial。牛痘o 还原为 kaŭpokso，古ᴾ生o 还原为 paleozoiko，旧写法仍可还原。若需将旧文的牛痘o 还原为 bovakno、古ᴾ生o 还原为 paleonasko，请选择固定旧版。
+
+## 2026-12-16
+
 反ᴬ日ᴴᴱo 还原为 anthelio，反ᴬ节ˢᵀo 还原为 antistrofo。仍支持抗ᴬᴺ日ᴴᴱo、抗ᴬ节ˢᵀo 等旧写法。固定旧版仍将反ᴬ节ˢᵀo 还原为 antstrofo。
 
 ## 2026-12-16
