@@ -1,3 +1,7 @@
+## 2026-12-17
+
+反ᴬ气旋o 还原为 anticiklono，反ᴬ情o 还原为 antipatio，头ᶜ甲o 还原为 cefalaspido，头ᶜ甲形ᴹoj 还原为 cefalaspidomorfoj。新增蛾ᴾ、棕ᴿᶠ、菊芋。新版中抗ᴬ气旋o 和抗ᴬ旋ᶜo 均可还原为 anticiklono。固定旧版保持原有读法。
+
 ## 2026-12-16
 
 五个有袋类词根共用「袋」。袋ᴹ 对应 marsupi，袋ᴹᴸ 对应 marsupial。牛痘o 还原为 kaŭpokso，古ᴾ生o 还原为 paleozoiko，旧写法仍可还原。若需将旧文的牛痘o 还原为 bovakno、古ᴾ生o 还原为 paleonasko，请选择固定旧版。
