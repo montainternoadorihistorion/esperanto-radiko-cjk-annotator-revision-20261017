@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "scope": "Apply alcelaf, boselaf, tragelaf, brakin, braĥin, melo and dietik. Keep historical readings and the legacy edition. Use existing distinct noun spellings for metilo and hipokastano.",
+  "scope": "Restore asistoli and eŭfoni with and without the final visible i in the current edition. Preserve assignments, user dictionaries, and the frozen edition.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -154,8 +154,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 84927,
-      "sha256": "934fe90178803197196c46ea00402513e0b48d3a5422a88434d97e1d947196bb"
+      "bytes": 85903,
+      "sha256": "0dd8423fd372a5efedc11b9c870171ed718ce0f60151b8d9d6bac3f008734d9a"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -314,8 +314,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 78074,
-      "sha256": "349e9d11143ee1445c726757d43a94c12982bb2f0e20c6f20f36f42d95ab697b"
+      "bytes": 79050,
+      "sha256": "7f897e9d6ec53dff8fed6e31ef48d6a8bb651252633991978d05b81118440432"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -464,8 +464,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 76917,
-      "sha256": "9d6d16de4f7fa98330f7236834980c68e77260d7063ccac20549890993a4b8bb"
+      "bytes": 77893,
+      "sha256": "940da3ccfad0673c90d45b23265a4a11b99ac15d1b017698d08de81b9883a136"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
@@ -569,8 +569,8 @@
     },
     {
       "path": "Esperanto-Reverter-JA/data/current_inverse_aliases.json",
-      "bytes": 3872,
-      "sha256": "246716198f3159ea78974535f0b2cace12119b9fec0cba55ed6d36b3e5c8569b"
+      "bytes": 4748,
+      "sha256": "ee7870f836dbbe83edfe45b7daf32b22677a04376e7bcd5fc5f3dea435d0c06f"
     },
     {
       "path": "Esperanto-Reverter-JA/data/deer_vine_20261212.json",
@@ -1129,8 +1129,8 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/data/current_inverse_aliases.json",
-      "bytes": 3872,
-      "sha256": "246716198f3159ea78974535f0b2cace12119b9fec0cba55ed6d36b3e5c8569b"
+      "bytes": 4748,
+      "sha256": "ee7870f836dbbe83edfe45b7daf32b22677a04376e7bcd5fc5f3dea435d0c06f"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/deer_vine_20261212.json",
@@ -1709,7 +1709,7 @@
     }
   ],
   "assignment_revision": "gazelle-seven-20261217",
-  "previous_release_commit": "a0242c50f2e0b57c623d21075742ab9197249343",
+  "previous_release_commit": "0a0b06e8519a62c2c8343088ad9cdf45ffa9d30b",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
@@ -1720,5 +1720,6 @@
   "pure_word_fix_revision": "svarmaj-pure-fix-20261114",
   "generation_fix_revision": "ven-boundary-data-20261114",
   "exact_localized_fix_revision": "antheli-ikon-20261216",
-  "ordinary_inflection_revision": "pecaj-20261129"
+  "ordinary_inflection_revision": "pecaj-20261129",
+  "paired_i_revision": "paired-i-20261217"
 }
