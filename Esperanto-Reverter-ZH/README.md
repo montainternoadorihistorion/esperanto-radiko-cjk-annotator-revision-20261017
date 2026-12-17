@@ -1,3 +1,7 @@
+## 2026-12-17 · indikator, naŭtik
+
+新版可将 指ᴵ具ᴬo 和 指ᴵᵀo 还原为 indikatoro，将 航ᴺᴬ学ᴵo 和 航ᴺᵁ̆o 还原为 naŭtiko。航ᴺᴬ 仍对应 naŭt。固定旧版词典保持不变。
+
 ## 2026-12-17 · alcelaf, boselaf, tragelaf, brakin, braĥin, melo, dietik
 
 支持三种羚类词根、三个甲虫词根（含异体拼写）以及 dietik 的新旧写法。甲ᴹᴼo 还原为 meloo，鼠ᴹᴸo 还原为 melo，甲ᴹᴱo 仍为 meto。甲ᴹo 和 木ᴴˢo 分别还原为 metilo 和 hipokastano。甲基o 和 马栗o 保留原来的 kirasbazo 和 hipokaŝtano。固定旧版词典保持不变。
