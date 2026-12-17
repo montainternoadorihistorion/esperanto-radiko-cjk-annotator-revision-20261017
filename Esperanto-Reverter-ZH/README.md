@@ -1,3 +1,7 @@
+## 2026-12-17 · antifon, biologi, geografi, psikologi, zoologi, ekologi, leptinotars, dendrolag
+
+支持交唱 反ᴬ声ᶠᴼ、科罗拉多马铃薯甲虫 甲ᴸᴾ、树袋鼠 袋鼠ᴰ 和五个学科词根的新旧写法。甲ᴸ 仍读作 lagri，甲 仍读作 kiras。心ᴾˢo学ᴸᴳo 和 心ᴾˢ学ᴸᴳo 都可还原为 psikologio。固定旧版保持原有读法。
+
 ## 2026-12-17
 
 反ᴬ气旋o 还原为 anticiklono，反ᴬ情o 还原为 antipatio，头ᶜ甲o 还原为 cefalaspido，头ᶜ甲形ᴹoj 还原为 cefalaspidomorfoj。新增蛾ᴾ、棕ᴿᶠ、菊芋。新版中抗ᴬ气旋o 和抗ᴬ旋ᶜo 均可还原为 anticiklono。固定旧版保持原有读法。
