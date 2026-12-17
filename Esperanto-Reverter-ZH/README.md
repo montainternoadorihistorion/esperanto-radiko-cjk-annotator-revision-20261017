@@ -1,3 +1,7 @@
+## 2026-12-17 · lolig, telekopi, ip, kantarid, proton, elektron, foton, taban, perdrik, frankolin, tetraon
+
+新版保留这11个词根原来的写法。松鸡o 在新版还原为 tetraono，在固定旧版仍为 pinkoko。野鸡ᴾo 仍为 poliplektro。远复ᴷ 已纳入新版标准词典，与补充词典中的同一条目只计一次。
+
 ## 2026-12-17 · indikator, naŭtik
 
 新版可将 指ᴵ具ᴬo 和 指ᴵᵀo 还原为 indikatoro，将 航ᴺᴬ学ᴵo 和 航ᴺᵁ̆o 还原为 naŭtiko。航ᴺᴬ 仍对应 naŭt。固定旧版词典保持不变。
