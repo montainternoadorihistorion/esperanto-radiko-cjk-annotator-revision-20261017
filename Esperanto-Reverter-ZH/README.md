@@ -1,3 +1,7 @@
+## 2026-12-17 · alcelaf, boselaf, tragelaf, brakin, braĥin, melo, dietik
+
+支持三种羚类词根、三个甲虫词根（含异体拼写）以及 dietik 的新旧写法。甲ᴹᴼo 还原为 meloo，鼠ᴹᴸo 还原为 melo，甲ᴹᴱo 仍为 meto。甲ᴹo 和 木ᴴˢo 分别还原为 metilo 和 hipokastano。甲基o 和 马栗o 保留原来的 kirasbazo 和 hipokaŝtano。固定旧版词典保持不变。
+
 ## 2026-12-17 · antifon, biologi, geografi, psikologi, zoologi, ekologi, leptinotars, dendrolag
 
 支持交唱 反ᴬ声ᶠᴼ、科罗拉多马铃薯甲虫 甲ᴸᴾ、树袋鼠 袋鼠ᴰ 和五个学科词根的新旧写法。甲ᴸ 仍读作 lagri，甲 仍读作 kiras。心ᴾˢo学ᴸᴳo 和 心ᴾˢ学ᴸᴳo 都可还原为 psikologio。固定旧版保持原有读法。
