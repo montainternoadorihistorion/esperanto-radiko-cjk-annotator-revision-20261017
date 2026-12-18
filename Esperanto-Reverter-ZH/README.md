@@ -1,3 +1,7 @@
+## 2026-12-18 · karduel, serin, elani, aeroplan, hidroplan, hidroaeroplan
+
+新版也可还原这6个词根的旧写法。气o翼o、水ᴴo翼o、水ᴴo气o翼o 和指定独立词根的气翼o、水ᴴ翼o、水ᴴ气翼o 均分别还原为 aeroplano、hidroplano、hidroaeroplano。水o翼o 仍读作 akvoplaneo。固定旧版保持原有读法。
+
 ## 2026-12-18 · alektor, sekvoj, pirul, neofron, pinikol, monoplan, biplan, deltoid
 
 新版也可还原这8个词根的旧写法。松雀o、单翼o、二ᴮ翼o、三角似ᴼo 在新版分别还原为 pinikolo、monoplano、biplano、deltoido，在固定旧版仍分别还原为 pinalaŭdo、monoplaneo、biplaneo、trigonometrioido。
