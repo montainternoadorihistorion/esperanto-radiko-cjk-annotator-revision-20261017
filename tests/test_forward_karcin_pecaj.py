@@ -152,6 +152,13 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         for root, previous, rendered, *_ in headword_edits:
             words = replace_checked(words, pair(root, rendered.replace("<br>", "")), pair(root, previous), 1)
         words = replace_checked(words, pair("tang", tang_head), pair("tang", "縦揺れ"), 1)
+        # Only the two waterplane entries use the revised sense of plan.
+        # Check their complete segment lists so standalone plan is still protected.
+        for key, middle in (("hidr/o/plan", []),
+                            ("hidr/o/aer/o/plan", [["aer", "空気"], ["o", "o"]])):
+            segments = [["hidr", "水"], ["o", "o"], *middle, ["plan", "翼面"]]
+            entry = json.dumps({key: segments}, ensure_ascii=False)[1:-1]
+            words = replace_checked(words, entry, entry.replace("翼面", "計画"), 1)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -174,6 +181,16 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             size, gloss = (("XXS_S", "（船が）縦揺れす<br>る、タンゴを踊る") if root == "TANG"
                            else ("XXXS_S", "（船が）縦揺<br>れする、タ<br>ンゴを踊る"))
             payload = replace_checked(payload, atom(root, size, gloss), old_tang, 10)
+        # The fixed download keeps the old readings for all three spellings.
+        for root in ("hidroplan", "hidroaeroplan"):
+            for spelling in (root, root.title(), root.upper()):
+                upper = spelling.isupper()
+                vowel = "O" if upper else "o"
+                prefix = atom(spelling[:4], "XXL_L", "水") + vowel
+                if root == "hidroaeroplan":
+                    prefix += atom(spelling[5:8], "XXL_L" if upper else "L_L", "空気") + vowel
+                entry = f'"{spelling}", "' + prefix + atom(spelling[-4:], "XXL_L", "翼面") + '"'
+                payload = replace_checked(payload, entry, entry.replace("翼面", "計画"), 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
