@@ -1,3 +1,7 @@
+## 2026-12-18 · alektor, sekvoj, pirul, neofron, pinikol, monoplan, biplan, deltoid
+
+新版也可还原这8个词根的旧写法。松雀o、单翼o、二ᴮ翼o、三角似ᴼo 在新版分别还原为 pinikolo、monoplano、biplano、deltoido，在固定旧版仍分别还原为 pinalaŭdo、monoplaneo、biplaneo、trigonometrioido。
+
 ## 2026-12-17 · lolig, telekopi, ip, kantarid, proton, elektron, foton, taban, perdrik, frankolin, tetraon
 
 新版保留这11个词根原来的写法。松鸡o 在新版还原为 tetraono，在固定旧版仍为 pinkoko。野鸡ᴾo 仍为 poliplektro。远复ᴷ 已纳入新版标准词典，与补充词典中的同一条目只计一次。
