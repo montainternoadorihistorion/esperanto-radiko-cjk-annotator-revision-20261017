@@ -1,3 +1,7 @@
+## 2026-12-19 · anti, antibiotik, anticiklon, antifon, antifraz, antigen, antikorp, antikorpuskl, antineŭtrin, antinomi, antipartikl, antipati, antipod, antiproton, antiseps, antistrof, antitez, antitoksin
+
+新版用反ᴬᴺ表示 anti，用反ᴬᴺ生ᴮᴼ素表示 antibiotik。抗ᴬ、抗ᴬ生ᴮᴼ布ᵀᴷ 和反粒子的旧写法均可还原。反ᴬ 保留 ant 的特定义项，分词仍用在。固定旧版词典保持不变。
+
 ## 2026-12-19 · digitari, holk, cinozur, lige, alopekur, mirmekofag, haliker, haliĥer, kiti
 
 新版能还原5个禾本科词根和4个动物词根的新旧写法。禾ᴬ 还原为 agrostid，禾ᴬᴸ 还原为 alopekur。海豹ᴴo 对应 halikero，海豹ᴴᴴ̂o 对应 haliĥero。固定旧版保留原有读法。
