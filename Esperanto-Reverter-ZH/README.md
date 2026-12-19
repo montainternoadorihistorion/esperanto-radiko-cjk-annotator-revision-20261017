@@ -1,3 +1,7 @@
+## 2026-12-19 · digitari, holk, cinozur, lige, alopekur, mirmekofag, haliker, haliĥer, kiti
+
+新版能还原5个禾本科词根和4个动物词根的新旧写法。禾ᴬ 还原为 agrostid，禾ᴬᴸ 还原为 alopekur。海豹ᴴo 对应 halikero，海豹ᴴᴴ̂o 对应 haliĥero。固定旧版保留原有读法。
+
 ## 2026-12-18 · karduel, serin, elani, aeroplan, hidroplan, hidroaeroplan
 
 新版也可还原这6个词根的旧写法。气o翼o、水ᴴo翼o、水ᴴo气o翼o 和指定独立词根的气翼o、水ᴴ翼o、水ᴴ气翼o 均分别还原为 aeroplano、hidroplano、hidroaeroplano。水o翼o 仍读作 akvoplaneo。固定旧版保持原有读法。
