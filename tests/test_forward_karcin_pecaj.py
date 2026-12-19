@@ -143,6 +143,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             csv_bytes = replace_checked(csv_bytes, entry, prior, 1)
         tang_head = "（船が）縦揺れする、タンゴを踊る"
         csv_bytes = replace_checked(csv_bytes, "tang," + tang_head, "tang,縦揺れ", 1)
+        csv_bytes = replace_checked(csv_bytes, "cinozur,クシガヤ属\n", "cinozur,オオカニツリ属\n", 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
@@ -159,6 +160,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             segments = [["hidr", "水"], ["o", "o"], *middle, ["plan", "翼面"]]
             entry = json.dumps({key: segments}, ensure_ascii=False)[1:-1]
             words = replace_checked(words, entry, entry.replace("翼面", "計画"), 1)
+        words = replace_checked(words, pair("cinozur", "クシガヤ属"), pair("cinozur", "オオカニツリ属"), 1)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -191,6 +193,13 @@ class ForwardKarcinPecajTests(unittest.TestCase):
                     prefix += atom(spelling[5:8], "XXL_L" if upper else "L_L", "空気") + vowel
                 entry = f'"{spelling}", "' + prefix + atom(spelling[-4:], "XXL_L", "翼面") + '"'
                 payload = replace_checked(payload, entry, entry.replace("翼面", "計画"), 1)
+        # The corrected genus is shorter. Restore both the gloss and its exact
+        # size for the ordinary entry and explicit root in each spelling.
+        for root, size, old_size in (("cinozur", "M_M", "S_S"),
+                                     ("Cinozur", "L_L", "S_S"),
+                                     ("CINOZUR", "XXL_L", "M_M")):
+            payload = replace_checked(payload, atom(root, size, "クシガヤ属"),
+                                      atom(root, old_size, "オオカニツリ属"), 2)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
