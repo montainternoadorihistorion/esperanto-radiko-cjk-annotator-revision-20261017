@@ -154,8 +154,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 94088,
-      "sha256": "144e8640f2b11e855b83c6716899b24dc9469fa9f58dd3fd7a3c3c299369d47b"
+      "bytes": 94362,
+      "sha256": "0f7ba7730760390b2c2404279455b12d3330834956742718d4dbc32a46669e4c"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -324,8 +324,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 87236,
-      "sha256": "b1d3c575bc7a49cffb99d556134527696a4c202e7a24514d0ac6cc45d25b01f1"
+      "bytes": 87510,
+      "sha256": "d8639493bb7eaae2501b2625ec0402fdb19c6e31e6dc73bfd522ac8ba6a3a136"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -474,8 +474,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 86050,
-      "sha256": "e585db41e5a5a6c03c2ac1d7d2d81f5de92f83cefc6773006c336f94dbfadc74"
+      "bytes": 86324,
+      "sha256": "5593c2b16c888a4eb7179b51839b2cb4eb105b189fe0b2fe6001ac3155a5c420"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
