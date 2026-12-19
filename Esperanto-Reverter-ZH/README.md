@@ -1,3 +1,7 @@
+## 2026-12-19 · bonvol, kakofoni, ŝtern, cirkaet, cirku
+
+新增良愿、劣ᴷ声ᶠᴼ、鸥ˢ̂、鹰ᶜᵀ、鹰ᶜ 这五种写法，并保留原有写法。新版中，无ᴬ气生ᴮᴵa 和 无ᴬn气o生ᴮᴵa 均还原为 anaerobia。固定旧版词典保持不变。
+
 ## 2026-12-19 · anaerobi, arkiteŭt, kokotraŭst, gip, brunfelsi, cestr, meteorism, kuret, manometr
 
 常规形式 无ᴬn气o生ᴮᴵa 和 压ᴹᴺo计ᴹo 分别还原为 anaerobia 和 manometro。新版将 鼓肠o 和 刮勺o 分别还原为 meteorismo 和 kureto，并保留九个旧写法的读法。固定旧版继续使用 tamburkolbaso 和 skrapkulero。
