@@ -1,3 +1,7 @@
+## 2026-12-19 · anaerobi, arkiteŭt, kokotraŭst, gip, brunfelsi, cestr, meteorism, kuret, manometr
+
+常规形式 无ᴬn气o生ᴮᴵa 和 压ᴹᴺo计ᴹo 分别还原为 anaerobia 和 manometro。新版将 鼓肠o 和 刮勺o 分别还原为 meteorismo 和 kureto，并保留九个旧写法的读法。固定旧版继续使用 tamburkolbaso 和 skrapkulero。
+
 ## 2026-12-19 · krek, falar, festuk, miskant, ze, air, fle, loli, amofil, bromus, egilop, molini, falarid, misĥant, sesleri, cinodont, daktilis, elitrigi, hordelim, antoksant, andropogon, kalamagrostid, fonon, idiotism, nukleon, mezon, neŭtron
 
 新版将“习语o”还原为 idiotismo，固定旧版还原为 kutimlingvo。绿翅鸭 krek 使用 鸭ᴷᴷ。新版仍支持四个粒子名、二十一个禾本科名称、愚ᴵ主义和鸟ᴷᴿ的旧写法。中子和中子ᴺ仍分别对应 mezon 和 neŭtron。
