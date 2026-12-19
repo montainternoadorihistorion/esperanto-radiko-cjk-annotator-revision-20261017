@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "scope": "Align nine approved roots across editions and repair the learner spelling of anaerobia. Retain previous readings and existing root boundaries. Use meteorismo and kureto for the new readings of 鼓肠o and 刮勺o.",
+  "scope": "Align nine approved roots across editions and repair the learner spelling of anaerobia. Retain previous readings and existing root boundaries. Use meteorismo and kureto for the new readings of 鼓肠o and 刮勺o. Correct the Korean Coccothraustes annotation and preserve frozen downloads.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -119,8 +119,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_assignment_edition.py",
-      "bytes": 20502,
-      "sha256": "e42de871113f1ab57ee3441802e2b2edadafb581d10666fc2106396854d77014"
+      "bytes": 20710,
+      "sha256": "e739edb45116c01ce6fb9ac0ccddb5e8996f991b9bfc1e691a12d1fb87d35952"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_deployed_engine.py",
@@ -188,6 +188,16 @@
       "sha256": "0d270ff5fe1e1499b06f29f0a24b05f425ac4b8fc567e89cd3388a1b2c1ca041"
     },
     {
+      "path": "Esperanto-Kanji-Ruby-KO/app_data/frozen_ko/word_anno.json",
+      "bytes": 2732631,
+      "sha256": "c6c3d3c1db1bc814eccab548aa6bd1173e8c7917cda028a4ce6f2a8de9da398b"
+    },
+    {
+      "path": "Esperanto-Kanji-Ruby-KO/app_data/frozen_ko/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
+      "bytes": 299550,
+      "sha256": "0cfb18a9c583147628637db3dbbdd6165e92c6e4fe79c296deca4ca29b5be57e"
+    },
+    {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/placeholders_2char.txt",
       "bytes": 52711,
       "sha256": "10574f508009a873d5c72ce5920aa5625cd8cf1eaf524c2e3d23c432d2fa0d51"
@@ -224,8 +234,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/word_anno.json",
-      "bytes": 2732631,
-      "sha256": "c6c3d3c1db1bc814eccab548aa6bd1173e8c7917cda028a4ce6f2a8de9da398b"
+      "bytes": 2732625,
+      "sha256": "2b99ef145412fe7e6409270ea7e610f59c36919175f6b33012b8689928fb3cbc"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/Корни эсперанто – список с русским переводом и руби.csv",
@@ -259,8 +269,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_ルビ.json",
-      "bytes": 71903266,
-      "sha256": "50164b35cbe2e5abf506c67b92564914e39f85a45f59dfc9d6c88d28d66e871b"
+      "bytes": 71903230,
+      "sha256": "f1770a847836d3b74e29b8ec699e5ebb197413d4b13f179015eea3b8a7f40049"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_漢字.json",
@@ -274,13 +284,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
-      "bytes": 299550,
-      "sha256": "0cfb18a9c583147628637db3dbbdd6165e92c6e4fe79c296deca4ca29b5be57e"
+      "bytes": 299544,
+      "sha256": "c9f7597fd9f411f1acbfce254f29ab354a2b177ea8458c881e38612064183548"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_assignment_edition.py",
-      "bytes": 20502,
-      "sha256": "e42de871113f1ab57ee3441802e2b2edadafb581d10666fc2106396854d77014"
+      "bytes": 20710,
+      "sha256": "e739edb45116c01ce6fb9ac0ccddb5e8996f991b9bfc1e691a12d1fb87d35952"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_deployed_engine.py",
@@ -304,8 +314,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_overlay_module.py",
-      "bytes": 23379,
-      "sha256": "9ebdaf4cd1bedf0c325d389726f9bebf1bbb5aa7b8e834d25380c9416b04a33c"
+      "bytes": 23527,
+      "sha256": "a09ce35032dc03c8ec3b665a434c6436c7f38b0dc4f642205605815967f2290e"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_replacement_json_make_module.py",
@@ -329,8 +339,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/pages/2_📦_최신 데이터 다운로드.py",
-      "bytes": 12716,
-      "sha256": "6a807c38673e0b2f0723c822052d0115db9106e87dfcc5b3030f262e1c78ec38"
+      "bytes": 12737,
+      "sha256": "e36a02c9b71b96516f0168839af77cd58cd4832485f24fa89b057ad9ed665419"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/E_stem.json",
@@ -429,8 +439,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_assignment_edition.py",
-      "bytes": 20502,
-      "sha256": "e42de871113f1ab57ee3441802e2b2edadafb581d10666fc2106396854d77014"
+      "bytes": 20710,
+      "sha256": "e739edb45116c01ce6fb9ac0ccddb5e8996f991b9bfc1e691a12d1fb87d35952"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_deployed_engine.py",
