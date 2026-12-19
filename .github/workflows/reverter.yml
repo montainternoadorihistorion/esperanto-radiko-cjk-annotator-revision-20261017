@@ -74,6 +74,7 @@ jobs:
       - run: python -m pytest tests/test_fuz.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_manual_csv_71.py tests/test_legacy_edition_assets.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_ligatur.py -q -p no:cacheprovider
+      - run: python -m pytest tests/test_reviewed_ortografi_seven_20261220.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_reviewed_chemistry_ten_20261219.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_isolated_roots_20261219.py -q -p no:cacheprovider
       - run: python -m pytest tests/test_explicit_boundaries_20261219.py -q -p no:cacheprovider
