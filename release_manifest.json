@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "scope": "Respect explicitly marked roots and preserve contextual readings, ordinary decomposition and the frozen edition. Use the prefix gloss for anti in the assignment list and keep the weather term for anticiklono.",
+  "scope": "Use reviewed readings for isolated markers in the current edition. Protect ambiguous words, custom data and the frozen edition.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -154,8 +154,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 94362,
-      "sha256": "0f7ba7730760390b2c2404279455b12d3330834956742718d4dbc32a46669e4c"
+      "bytes": 95333,
+      "sha256": "0f590c82862eaf2d55d9183a861ed9d7e9d5c43c1b9c0a0fc04e5820c7d2d0c4"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -324,8 +324,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 87510,
-      "sha256": "d8639493bb7eaae2501b2625ec0402fdb19c6e31e6dc73bfd522ac8ba6a3a136"
+      "bytes": 88472,
+      "sha256": "44b7c3c1872ce7c60af472746659d7edb5d54c6e9bd2c0ca1d870120bb5644b3"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -474,8 +474,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 86324,
-      "sha256": "5593c2b16c888a4eb7179b51839b2cb4eb105b189fe0b2fe6001ac3155a5c420"
+      "bytes": 87268,
+      "sha256": "691ee686951b3f477fc3ee959e5d514967bf1bb04c89214ecdb13972b99740ed"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
@@ -1808,14 +1808,14 @@
       "sha256": "947e52c6b3b3bd7fbd24388c058aaf0122f4b1b1ab0f5ab0c983190433810b9b"
     }
   ],
-  "assignment_revision": "explicit-boundary-anti",
-  "previous_release_commit": "fb1159d0b0b8aedac832ec74c44ed42944618e94",
+  "assignment_revision": "marked-roots-64",
+  "previous_release_commit": "d23d8b4fa1e5dd95348bb5190045c510b86472fd",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
   "manual_dictionary_revision": "meter-20261216",
   "learning_revision": "tine-ja-marked-gloss-20261130",
-  "reference_revision": "explicit-boundary-anti",
+  "reference_revision": "marked-roots-64",
   "previous_candidate_commit": "5f3813064de18a5c44afd47db89b15452c432144",
   "pure_word_fix_revision": "svarmaj-pure-fix-20261114",
   "generation_fix_revision": "ven-boundary-data-20261114",
