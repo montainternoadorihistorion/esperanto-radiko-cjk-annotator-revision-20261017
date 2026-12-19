@@ -1,3 +1,7 @@
+## 2026-12-19 · krek, falar, festuk, miskant, ze, air, fle, loli, amofil, bromus, egilop, molini, falarid, misĥant, sesleri, cinodont, daktilis, elitrigi, hordelim, antoksant, andropogon, kalamagrostid, fonon, idiotism, nukleon, mezon, neŭtron
+
+新版将“习语o”还原为 idiotismo，固定旧版还原为 kutimlingvo。绿翅鸭 krek 使用 鸭ᴷᴷ。新版仍支持四个粒子名、二十一个禾本科名称、愚ᴵ主义和鸟ᴷᴿ的旧写法。中子和中子ᴺ仍分别对应 mezon 和 neŭtron。
+
 ## 2026-12-19 · anti, antibiotik, anticiklon, antifon, antifraz, antigen, antikorp, antikorpuskl, antineŭtrin, antinomi, antipartikl, antipati, antipod, antiproton, antiseps, antistrof, antitez, antitoksin
 
 新版用反ᴬᴺ表示 anti，用反ᴬᴺ生ᴮᴼ素表示 antibiotik。抗ᴬ、抗ᴬ生ᴮᴼ布ᵀᴷ 和反粒子的旧写法均可还原。反ᴬ 保留 ant 的特定义项，分词仍用在。固定旧版词典保持不变。
