@@ -1,3 +1,9 @@
+## 2026-12-21 · 代名・同声・农耕・木・豆・枭
+
+新版将代名o、同声o、农耕o 分别还原为 pronomo、unisono、agrikulturo。代和名组合而成的 anstataŭnomo 与 pronomo 的写法相同，请结合原文核对。固定旧版分别读作 anstataŭnomo、homofono、agrkulturo。两版都把农o耕o 还原为 agrokulturo。
+
+sparti、kolute、cercid 恢复为木ˢᴬ、木ᴷᴼ、木ᶜᴿ。新版也能识别上次使用的豆ˢᴾ、豆ᴷᴼ、豆ᶜᴿ。枭、枭ᴼ、枭ᴺ、枭ᴺᴷ 分别还原为 strig、otus、noktu、nikte。雪o枭o 还原为 neĝostrigo。耳枭o 和以前的耳猫头鹰o 都还原为 orelstrigo。耳猫o 仍然读作 karakalo。
+
 ## 2026-12-20 · simpati・but
 
 新版中，共ˢ情和原来的亲ˢ都还原为 simpati。只有独立的丁基a、丁基aj、丁基an、丁基ajn 才分别还原为 butila、butilaj、butilan、butilajn。培具、扣和丁基水ᴴ氧的读法保持不变。
