@@ -1,3 +1,9 @@
+## 2026年12月20日　カラス科、ヒノキ属、美食学とサイ
+
+新版は nucifrag＝鸦ᴺ、perisore＝鸦ᴾ、pirokorak＝鸦ᴾᴷ、krakt＝鸦ᴷᴷ、kameciparis＝柏ᴷᴹ、gastronomi＝胃ᴳ学ᴺ です。既存の構成要素を組み合わせる場合、原則として各要素の識別子を残します。三葉虫 trilobit＝三叶ᴸ虫 のように語ごとに当てた「虫」には識別子を足しません。
+
+普通に gastronomio と書くと 胃ᴳo学ᴺo、語根を指定して `@gastronomi@o` と書くと 胃ᴳ学ᴺo になります。rinocero は 犀o、rinoceredoj は 犀科ᴱoj です。旧表記 鼻ᴿo角o は新版で rinocero、固定旧版で rinoangulo に戻ります。
+
 ## キノコの漢字割り当て（2026年12月1日）
 
 新版の無印の「茸」はハラタケ属（agarik）、松茸は macutak、茸ᴹᴺ はクヌギタケ属（micen）を表します。一般の菌類 fung は、単独でも複合語内でも「菌」です。aŭrikulari は「木耳」のまま、serpul は二義があるため対象外です。新版の逆変換は旧表記にも対応します。
