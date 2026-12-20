@@ -258,7 +258,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             ),
         }
         exec(compile(ast.Module(body=[function], type_ignores=[]), str(app / "main.py"), "exec"), env)
-        with patch.dict(sys.modules, {"esp_overlay_module": fake_overlay}):
+        with patch.dict(env, {"_overlay": fake_overlay}):
             env["convert_submitted_text"]("custom", ([], [], []), bundled_path=None, assignment_edition="legacy",
                 selected_option="custom", format_type="plain", letter_type="", use_parallel=False,
                 num_processes=1, explicit_occurrences=())
