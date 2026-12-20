@@ -115,6 +115,8 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         # These headword edits are in addition to the historic karcin and tine edits.
         # Sizes and counts follow lowercase, title case, uppercase, respectively.
         headword_edits = (
+            ("goliat", "ゴリアテ", "ゴリアテ【虫】オオ<br>ツノハナムグリ属（<br>甲虫、Goliathus）",
+             "XXXS_S", ("M_M", "M_M", "XXL_L"), (6, 6, 6)),
             ("izo", "等", "【接頭】等しい<br>・同じ。化学で<br>は異性体を示す",
              "XXXS_S", ("XXL_L", "XXL_L", "XXL_L"), (2, 1, 1)),
             ("meta", "後・超", "【接頭】対象を包括する<br>・その範囲を越える。化<br>学ではメタ位などを示す",
