@@ -62,7 +62,7 @@ class RhinoSix(unittest.TestCase):
                     self.assertEqual(actual.strip(), cases[word], (lang, word, actual))
 
     def test_correct_glosses(self):
-        scope = ROOT / "_analysis_20260625" / "reviewed_rhino_six_20261220.json"
+        scope = ROOT / "tests" / "fixtures" / "reviewed_rhino_six_20261220.json"
         for lang, notes in json.loads(scope.read_bytes())["glosses"].items():
             with self.subTest(language=lang):
                 app = ROOT / ("Esperanto-Kanji-Ruby-" + lang)
