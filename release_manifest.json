@@ -1,11 +1,16 @@
 {
   "date": "2026-12-20",
-  "scope": "Update goliat, partenocis, mirmeleon and litops. Keep both readings of 蚁狮o by edition and add the insect sense of goliat to all three current glosses.",
+  "scope": "Update goliat, partenocis, mirmeleon and litops. Keep both readings of 蚁狮o by edition and add the insect sense of goliat to all three current glosses. Keep current inline glosses brief and preserve the participles of las.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
       "bytes": 2626958,
       "sha256": "7bb63bfa2d6d4531023954aee525e84edc6ffd4d7bcc611b9086b37e932f0ec5"
+    },
+    {
+      "path": "Esperanto-Kanji-Ruby-JA/app_data/brief_ruby_notes.json",
+      "bytes": 3970,
+      "sha256": "1c38afc092ddf0161d6b9340aa949ff05acefdf35834f9e7cb3d40444a35c4f0"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/char_widths.json",
@@ -54,8 +59,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/word_anno.json",
-      "bytes": 2742587,
-      "sha256": "e450a31bd9e6b28883ee7a0d1f71b742ca74b8ff0d3aea1e9dc0286d21dafecc"
+      "bytes": 2742533,
+      "sha256": "bddef557775c85f76687e1e512084f20a63716d7966f500bfc82facdf87a02fa"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/Корни эсперанто – список с русским переводом и руби.csv",
@@ -69,8 +74,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/エスペラント語根-日本語訳ルビ対応リスト.csv",
-      "bytes": 341946,
-      "sha256": "3c2d5bcbf3209f22cbd371501a4bc71580018e07198880fc4ea87541bce0605e"
+      "bytes": 341892,
+      "sha256": "1f2ca14829c068a3dfc8ca1889306c063e9cbb6903e93b9712e40704b2c05c65"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/世界语词根-中文注释对应列表.csv",
@@ -99,8 +104,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_ルビ.json",
-      "bytes": 72565140,
-      "sha256": "ac56ef4aa67cd0c9432985e327586d769ea4ecb9ed5030c7161eb4d4a61db685"
+      "bytes": 72563982,
+      "sha256": "cf13f4e85aedde0ec28794ce29a7aa4628ddddaa2834a158de2618324ee86fe5"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字.json",
@@ -154,8 +159,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 98109,
-      "sha256": "cff8799e551c30a166d3b744b3dafa40d13d10e29f81c3b6f82ad929c5c6926b"
+      "bytes": 100994,
+      "sha256": "9d2ad58f454ec63795ae93dd20f44520861b600f4a44d3f5f71a5afea2ee54a9"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -176,6 +181,11 @@
       "path": "Esperanto-Kanji-Ruby-KO/app_data/E_stem.json",
       "bytes": 2626958,
       "sha256": "7bb63bfa2d6d4531023954aee525e84edc6ffd4d7bcc611b9086b37e932f0ec5"
+    },
+    {
+      "path": "Esperanto-Kanji-Ruby-KO/app_data/brief_ruby_notes.json",
+      "bytes": 3555,
+      "sha256": "e6d4f6b0d8705d1b3c2c4b3c25ef69cf39357aa6ac492b0f3eb70d40999ab3b9"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/char_widths.json",
@@ -234,8 +244,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/word_anno.json",
-      "bytes": 2732691,
-      "sha256": "3d41046be871d3e144df5e071867a06b5dbb3d634dc55f59a0b33e780b42c72f"
+      "bytes": 2732639,
+      "sha256": "8f129a3d809857cf12a15805396ba8f4a5ed5f1f36b1e270f0f6bde61c51011b"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/Корни эсперанто – список с русским переводом и руби.csv",
@@ -269,8 +279,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_ルビ.json",
-      "bytes": 71904586,
-      "sha256": "7e2061f95c8dedd4a97002124c90f7a17144005dbc28f48f2610dbd0699b746b"
+      "bytes": 71903464,
+      "sha256": "cfe81f02f7b2d2750dd7ddecc1a5424a1ba89e5509fa443d2e17e440efa67f91"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_漢字.json",
@@ -284,8 +294,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
-      "bytes": 299610,
-      "sha256": "5d1719bd7ce0f77893fc6aa5f4dfff6d678cb67ff512459ed956b309ac60e61f"
+      "bytes": 299558,
+      "sha256": "abfb91b5f31b37de63b3377ff614e9f555af092c1de6d45e6d0d1395c50b1e6c"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_assignment_edition.py",
@@ -324,8 +334,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 91248,
-      "sha256": "c9551704b4ab4c99c6248409d1e2b59bf98108df1ae394036cf0d20279cb75ea"
+      "bytes": 94133,
+      "sha256": "0465b1249aa343677eb3085e839abd887dd3a30c8ad50a7362691b0cd44678a7"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -346,6 +356,11 @@
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/E_stem.json",
       "bytes": 2626958,
       "sha256": "7bb63bfa2d6d4531023954aee525e84edc6ffd4d7bcc611b9086b37e932f0ec5"
+    },
+    {
+      "path": "Esperanto-Kanji-Ruby-ZH/app_data/brief_ruby_notes.json",
+      "bytes": 2933,
+      "sha256": "155bbe123fadcc04df106b69576228e70cf0161f150617eae0a81aa5b297a8a7"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/char_widths.json",
@@ -404,8 +419,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/word_anno.json",
-      "bytes": 2589262,
-      "sha256": "8ea275b8351b8446a59f746d4b4fcb78b0fcdd74d65b2e182bed0c4216c00378"
+      "bytes": 2589219,
+      "sha256": "eb6467c1a69a39feef93ad117d38c37d219440e65d4f02691b130f9b27af75f6"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/エスペラント語根-日本語訳ルビ対応リスト(習得レベル付き).xlsx",
@@ -414,8 +429,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-中文注释对应列表.csv",
-      "bytes": 275104,
-      "sha256": "ccf3195aa4bd1f1d71cad59b8fcadb37a77d370e1d36c583d127f499eb0a3ae6"
+      "bytes": 275061,
+      "sha256": "d11015e83bf26f5a5897ad0cd84a08abe7f22ca721b5cad45f62ca6305677e36"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-汉字对应列表.csv",
@@ -439,8 +454,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/置換リスト_ルビ.json",
-      "bytes": 70277766,
-      "sha256": "d76c6696eda3b68898ec9febdc128db4d8fad44d2f2efd8bd6cac7a2b12c4ce9"
+      "bytes": 70276824,
+      "sha256": "c596295b9e88b50b9cb6aa7459235aeda0ba46feaf470ded0d7c5e1faa2194fe"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/置換リスト_漢字.json",
@@ -484,8 +499,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 90044,
-      "sha256": "4be5fe927d6270f809c28cf225a2128fb355ef74a95248fc4465e44b9ed8721c"
+      "bytes": 92929,
+      "sha256": "fd640305b8926273fb266d72d1e4b07b52e077ff100a65d3d2a05c70131296e7"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
