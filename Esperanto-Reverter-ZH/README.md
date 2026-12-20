@@ -1,3 +1,7 @@
+## 2026-12-20 · simpati・but
+
+新版中，共ˢ情和原来的亲ˢ都还原为 simpati。只有独立的丁基a、丁基aj、丁基an、丁基ajn 才分别还原为 butila、butilaj、butilan、butilajn。培具、扣和丁基水ᴴ氧的读法保持不变。
+
 ## 2026-12-20 · 翅果・胶・镜・豆
 
 新版更新了翅果、二ᴰᴵ翅果、胶ᵀ、单镜、二ᴮ镜和使用“豆”的九个属。仍可还原旧写法。如需将翅果o、二ᴰᴵ翅果o、单镜o、二ᴮ镜o 分别还原为 pterfrukto、dipterfrukto、monospegulo、bispegulo，请选择固定旧版。
