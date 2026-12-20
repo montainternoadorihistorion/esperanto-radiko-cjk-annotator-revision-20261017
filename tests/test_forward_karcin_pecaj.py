@@ -115,6 +115,8 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         # These headword edits are in addition to the historic karcin and tine edits.
         # Sizes and counts follow lowercase, title case, uppercase, respectively.
         headword_edits = (
+            ("goliat", "ゴリアテ", "ゴリアテ・甲虫",
+             ("XS_S", "XS_S", "S_S"), ("M_M", "M_M", "XXL_L"), (6, 6, 6)),
             ("izo", "等", "【接頭】等しい<br>・同じ。化学で<br>は異性体を示す",
              "XXXS_S", ("XXL_L", "XXL_L", "XXL_L"), (2, 1, 1)),
             ("meta", "後・超", "【接頭】対象を包括する<br>・その範囲を越える。化<br>学ではメタ位などを示す",
@@ -175,8 +177,9 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         for root, size in (("tine", "S_S"), ("Tine", "S_S"), ("TINE", "M_M")):
             payload = replace_checked(payload, atom(root, size, "[虫]イガ"), atom(root, size, "[虫]衣魚"), 1)
         for root, previous, rendered, new_size, old_sizes, counts in headword_edits:
-            for spelling, old_size, count in zip((root, root.title(), root.upper()), old_sizes, counts):
-                payload = replace_checked(payload, atom(spelling, new_size, rendered), atom(spelling, old_size, previous), count)
+            new_sizes = (new_size,) * 3 if isinstance(new_size, str) else new_size
+            for spelling, size, old_size, count in zip((root, root.title(), root.upper()), new_sizes, old_sizes, counts):
+                payload = replace_checked(payload, atom(spelling, size, rendered), atom(spelling, old_size, previous), count)
         for root, old_size in (("tang", "M_M"), ("Tang", "L_L"), ("TANG", "XXL_L")):
             old_tang = atom(root, old_size, "縦揺れ")
             payload = replace_checked(payload, atom(root, old_size, "タンゴ"), old_tang, 4)
