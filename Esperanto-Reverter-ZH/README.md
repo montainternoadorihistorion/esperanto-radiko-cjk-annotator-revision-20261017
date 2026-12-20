@@ -1,3 +1,7 @@
+## 2026-12-20 · 粒石ᴸᵀ・腰果ᴬᴺ・豆ᴮ・豆ᴰᴿ
+
+新版采用 kokolit＝粒石ᴸᵀ、anakardi＝腰果ᴬᴺ、baŭhini＝豆ᴮ、der＝豆ᴰᴿ，也能识别这四个词根的旧写法。a气候化i 和 气候化i 均还原为 aklimatizi，调ᴷi 还原为 klimatizi。
+
 ## 2026-12-20 · 鸦・柏・胃ᴳ学ᴺ・犀
 
 新版采用 nucifrag＝鸦ᴺ、perisore＝鸦ᴾ、pirokorak＝鸦ᴾᴷ、krakt＝鸦ᴷᴷ、kameciparis＝柏ᴷᴹ、gastronomi＝胃ᴳ学ᴺ，也能识别这六个词根的旧写法。犀o 和 犀科ᴱoj 分别还原为 rinocero 和 rinoceredoj。新版可将旧写法 鼻ᴿo角o 和 鼻ᴿo角科ᴱoj 还原为相同的两个词。固定旧版仍分别读作 rinoangulo 和 rinoanguledoj。
