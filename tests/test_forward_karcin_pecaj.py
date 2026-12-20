@@ -115,6 +115,8 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         # These headword edits are in addition to the historic karcin and tine edits.
         # Sizes and counts follow lowercase, title case, uppercase, respectively.
         headword_edits = (
+            ("perisore", "カケス属", "アカオカケス属",
+             ("S_S", "S_S", "L_L"), ("XXL_L", "XXL_L", "XXL_L"), (2, 2, 2)),
             ("goliat", "ゴリアテ", "ゴリアテ・甲虫",
              ("XS_S", "XS_S", "S_S"), ("M_M", "M_M", "XXL_L"), (6, 6, 6)),
             ("izo", "等", "【接頭】等しい<br>・同じ。化学で<br>は異性体を示す",
@@ -146,6 +148,16 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         tang_head = "（船が）縦揺れする、タンゴを踊る"
         csv_bytes = replace_checked(csv_bytes, "tang," + tang_head, "tang,縦揺れ", 1)
         csv_bytes = replace_checked(csv_bytes, "cinozur,クシガヤ属\n", "cinozur,オオカニツリ属\n", 1)
+        # The new root glosses are explicit-only. Their ordinary analyses
+        # remain in the dictionary and must survive the byte comparison.
+        gastric = (
+            ("gastronom", "美食家・食通", "XL_L", 71003),
+            ("gastronomi", "美食学・料理法", "L_L", 71000),
+        )
+        for root, gloss, _, _ in gastric:
+            csv_bytes = replace_checked(csv_bytes, f"{root},{gloss}\n", "", 1)
+        csv_bytes = replace_checked(csv_bytes, "krakt,アカオカケス属（古）\n",
+                                    "krakt,ペリソレウス属\n", 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
@@ -163,6 +175,11 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             entry = json.dumps({key: segments}, ensure_ascii=False)[1:-1]
             words = replace_checked(words, entry, entry.replace("翼面", "計画"), 1)
         words = replace_checked(words, pair("cinozur", "クシガヤ属"), pair("cinozur", "オオカニツリ属"), 1)
+        for root, gloss, _, _ in gastric:
+            entry = json.dumps({root: [[root, gloss]]}, ensure_ascii=False)[1:-1]
+            words = replace_checked(words, ", " + entry, "", 1)
+        words = replace_checked(words, pair("krakt", "アカオカケス属（古）"),
+                                pair("krakt", "ペリソレウス属"), 1)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -203,6 +220,19 @@ class ForwardKarcinPecajTests(unittest.TestCase):
                                      ("CINOZUR", "XXL_L", "M_M")):
             payload = replace_checked(payload, atom(root, size, "クシガヤ属"),
                                       atom(root, old_size, "オオカニツリ属"), 2)
+        # Each explicit entry was added once, with an exact placeholder.
+        for root, gloss, size, marker in gastric:
+            for offset, spelling in enumerate((root, root.upper(), root.title())):
+                width = "XXL_L" if spelling.isupper() else size
+                ruby = f'<ruby>{spelling}<rt class="{width}">{gloss}</rt></ruby>'
+                entry = json.dumps([spelling, ruby, f"@{marker + offset}@"], ensure_ascii=False)
+                payload = replace_checked(payload, entry + ", ", "", 1)
+        for root, size, gloss, old_size, old_gloss in (
+            ("krakt", "XXS_S", "アカオカケ<br>ス属（古）", "XXS_S", "ペリソレ<br>ウス属"),
+            ("Krakt", "XXS_S", "アカオカケ<br>ス属（古）", "XS_S", "ペリソレウス属"),
+            ("KRAKT", "XS_S", "アカオカケス属（古）", "S_S", "ペリソレウス属"),
+        ):
+            payload = replace_checked(payload, atom(root, size, gloss), atom(root, old_size, old_gloss), 6)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):

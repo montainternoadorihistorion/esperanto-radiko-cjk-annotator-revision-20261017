@@ -138,6 +138,11 @@
       "sha256": "028e1f2d1ed94620ff6b98c7c42f08c967e9d50501b7858f8e6a5824618b9ef2"
     },
     {
+      "path": "Esperanto-Kanji-Ruby-JA/esp_deployed_overlay.py",
+      "bytes": 683,
+      "sha256": "065a4905f961c118a1daad0cd6f67f6a12603f2b91351f3f5c5149d73acbc45d"
+    },
+    {
       "path": "Esperanto-Kanji-Ruby-JA/esp_manual_draft.py",
       "bytes": 8105,
       "sha256": "3a629bbe72b16d481b33ee2a87adb22269bd2b47e69edde90f5ee73632a65773"
@@ -164,8 +169,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
-      "bytes": 31070,
-      "sha256": "d13667546039d6fe7c6012177e5b5bc993c9585d104be145c4ff1ff6a235f73a"
+      "bytes": 31101,
+      "sha256": "9440804f1440ef7a9f9cf9856cfb67ceeff230ad7eeee4b43705ceff1e9d0fb8"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/pages/1_🔧_語根分解の手動補正.py",
@@ -313,6 +318,11 @@
       "sha256": "028e1f2d1ed94620ff6b98c7c42f08c967e9d50501b7858f8e6a5824618b9ef2"
     },
     {
+      "path": "Esperanto-Kanji-Ruby-KO/esp_deployed_overlay.py",
+      "bytes": 683,
+      "sha256": "065a4905f961c118a1daad0cd6f67f6a12603f2b91351f3f5c5149d73acbc45d"
+    },
+    {
       "path": "Esperanto-Kanji-Ruby-KO/esp_manual_draft.py",
       "bytes": 8105,
       "sha256": "3a629bbe72b16d481b33ee2a87adb22269bd2b47e69edde90f5ee73632a65773"
@@ -339,8 +349,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
-      "bytes": 32252,
-      "sha256": "e24e819c42a08a331630b8da5eefcfb2d2a14e0bee6a61f294f1618ae6db7f2c"
+      "bytes": 32283,
+      "sha256": "0790350f54429f22c182aed9ff2f979c84127381491193bcd169e920ca893895"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/pages/1_🔧_어근 분해 수동 보정.py",
@@ -478,6 +488,11 @@
       "sha256": "028e1f2d1ed94620ff6b98c7c42f08c967e9d50501b7858f8e6a5824618b9ef2"
     },
     {
+      "path": "Esperanto-Kanji-Ruby-ZH/esp_deployed_overlay.py",
+      "bytes": 683,
+      "sha256": "065a4905f961c118a1daad0cd6f67f6a12603f2b91351f3f5c5149d73acbc45d"
+    },
+    {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_manual_draft.py",
       "bytes": 8105,
       "sha256": "3a629bbe72b16d481b33ee2a87adb22269bd2b47e69edde90f5ee73632a65773"
@@ -504,8 +519,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
-      "bytes": 29488,
-      "sha256": "f371c3165f05a361e2e206b50673e6abb0175228a76fbf514898ae7e0c9b79c8"
+      "bytes": 29519,
+      "sha256": "2fc7e1d1c6104df4c4b4dd044a3149f3178a47cffb2184171199d8694360a94a"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/pages/1_🔧_词根分解的手动校正.py",
