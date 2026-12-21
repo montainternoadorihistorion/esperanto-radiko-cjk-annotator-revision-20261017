@@ -170,6 +170,11 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         for root, previous, _, csv_gloss, _ in botanical:
             csv_bytes = replace_checked(csv_bytes, f"{root},{csv_gloss}\n",
                                         f"{root},{previous}\n", 1)
+        # Only these three scientific glosses differ in the formiat release.
+        # Check the precise edits before rebuilding the frozen files.
+        formi_changes = json.loads((ROOT / "tests/fixtures/formi_ja_gloss_delta.json").read_bytes())
+        for root, meaning in formi_changes["headwords"].items():
+            csv_bytes = replace_checked(csv_bytes, f"{root},{meaning}\n", "", 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
@@ -194,6 +199,13 @@ class ForwardKarcinPecajTests(unittest.TestCase):
                                 pair("krakt", "ペリソレウス属"), 1)
         for root, previous, text_gloss, _, count in botanical:
             words = replace_checked(words, pair(root, text_gloss), pair(root, previous), count)
+        def fragment(key, parts):
+            return json.dumps({key: parts}, ensure_ascii=False)[1:-1]
+
+        for root, meaning in formi_changes["headwords"].items():
+            words = replace_checked(words, ", " + fragment(root, [[root, meaning]]), "", 1)
+        for key, before, after in formi_changes["segments"]:
+            words = replace_checked(words, fragment(key, after), fragment(key, before), 1)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -263,6 +275,13 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         ):
             payload = replace_checked(payload, atom(root, size, gloss),
                                       atom(root, old_size, old_gloss), count)
+        def serialized(row):
+            return json.dumps(row, ensure_ascii=False)
+
+        for row in formi_changes["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for before, after in formi_changes["ordinary"]:
+            payload = replace_checked(payload, serialized(after), serialized(before), 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):

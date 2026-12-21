@@ -1,3 +1,9 @@
+## 2026-12-21 · 蚁盐ᴬ・蚁基ᴵ・南猿・新ᴺᴱ话ᴸ主义
+
+新版把蚁i盐ᴬo、蚁盐ᴬo 都还原为 formiato，把蚁i基ᴵo、蚁基ᴵo 都还原为 formiilo。普通写法保留化学词素 formi 的 i，也可以指定整个词根。蚁o 仍读作 formiko。电o力ᴰᴵ主义o、 电力ᴰᴵ主义o 都读作 elektrodinamismo。
+
+南猿o 在新版中读作 aŭstralopiteko，在固定旧版中读作 sudsimio。新版也能还原这9个词根上次使用的写法。新ᴺᴸo 和新ᴺᴱ话ᴸ主义o 都读作 neologismo。
+
 ## 2026-12-21 · 代名・同声・农耕・木・豆・枭
 
 新版将代名o、同声o、农耕o 分别还原为 pronomo、unisono、agrikulturo。代和名组合而成的 anstataŭnomo 与 pronomo 的写法相同，请结合原文核对。固定旧版分别读作 anstataŭnomo、homofono、agrkulturo。两版都把农o耕o 还原为 agrokulturo。
