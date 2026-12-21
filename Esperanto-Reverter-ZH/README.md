@@ -1,3 +1,7 @@
+## 2026-12-21 · 秃鹰ᴷᴺ・秃鹰ᴷ・秃鹰
+
+新版把 秃鹰ᴷᴺo 还原为 kondoro，把 秃鹰ᴷo 还原为 katarto。没有上标的 秃鹰o 仍读作 vulturo。科名 秃鹰ᴷ科ᴱoj 还原为 katartedoj。新版和固定旧版都能识别原来的写法 鸟ᴷᴼo、鸟ᴷᴬo 和 鸟ᴷᴬ科ᴱoj。
+
 ## 2026-12-21 · 蚁盐ᴬ・蚁基ᴵ・南猿・新ᴺᴱ话ᴸ主义
 
 新版把蚁i盐ᴬo、蚁盐ᴬo 都还原为 formiato，把蚁i基ᴵo、蚁基ᴵo 都还原为 formiilo。普通写法保留化学词素 formi 的 i，也可以指定整个词根。蚁o 仍读作 formiko。电o力ᴰᴵ主义o、 电力ᴰᴵ主义o 都读作 elektrodinamismo。
