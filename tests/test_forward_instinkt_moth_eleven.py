@@ -49,7 +49,7 @@ class InstinktMothAssignmentsTests(unittest.TestCase):
                                 readings[root + 'o'] = expected[root] + 'o'
                             readings['sfinglipid'] = expected['sfing'] + '脂ᴸᴾ[lipid]'
                         else:
-                            label = '天蛾脂ᴸᴾ' if current else '天蛾脂'
+                            label = '蛾ˢ脂ᴸᴾ' if current else '天蛾脂'
                             readings['sfinglipid'] = label + '[sfinglipid]'
                         observed = {
                             key: RUBY.sub(r'\1[\2]', body.replace('<br>', ''))
