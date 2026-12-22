@@ -139,6 +139,12 @@ def check_language(language):
                 at.button(key="convert_text").click()
                 run()
                 expected = fixture_rows[(edition, mode)]["rendered"] if mode != "ruby" else None
+                if mode == "pure":
+                    # Preserve the historic Cloud fixture. Only current plain
+                    # output now agrees with sen + e and the explicit @sene@.
+                    assert expected.splitlines()[2].startswith("s内e 无e ")
+                    if edition == "current":
+                        expected = expected.replace("\ns内e 无e ", "\n无e 无e ", 1)
                 if mode == "kanji":
                     # The recorded Cloud fixture predates localized document languages.
                     expected = expected.replace('<html lang="ja">', f'<html lang="{language.lower()}">', 1)
