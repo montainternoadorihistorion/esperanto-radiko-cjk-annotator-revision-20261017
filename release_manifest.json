@@ -169,8 +169,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
-      "bytes": 31211,
-      "sha256": "30b208270d39439d23d1ab6b8ead5f07f248afb4e46b65adaa45f083fc07153d"
+      "bytes": 31253,
+      "sha256": "e336f446b11b8715ec4923894632f1e298a7fa58645916ac75f307fdc2067c52"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/pages/1_🔧_語根分解の手動補正.py",
@@ -349,8 +349,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
-      "bytes": 32393,
-      "sha256": "f42c8624784a53c580858bfe471832457f09c562a168d2b54965ade97c354131"
+      "bytes": 32435,
+      "sha256": "3ed6f8d48a79269f3e198b261c1b78a51f4828cecbeea119827360340f60ff61"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/pages/1_🔧_어근 분해 수동 보정.py",
@@ -519,8 +519,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
-      "bytes": 29629,
-      "sha256": "68423ed67b16d8c807f478e8b6dda199e95658cea5e6834cd1f4e4f4ac4932d0"
+      "bytes": 29671,
+      "sha256": "553d03b1efbdd07f80990299d32db71eafd6b4a4f0e6e18a9d4ea54adc9a833e"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/pages/1_🔧_词根分解的手动校正.py",
