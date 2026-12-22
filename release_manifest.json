@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "scope": "Preserve reviewed Esperanto nouns across inflections and explicit boundaries",
+  "scope": "Keep noun stems and contextual glosses intact in reviewed inflections",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -164,8 +164,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 155304,
-      "sha256": "2243180aa13f5588fb483554939ccb607027a9abe6380242d9ad7224ff26e607"
+      "bytes": 161291,
+      "sha256": "ffe6bfd0790ed6fd128798f722b4869e4a9c5539f5203fb44c17e8df3c3abc50"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 148765,
-      "sha256": "a5930c4f8b53c819543a2a85f60e50b4bb3b70bbce28ca55507093873fd10065"
+      "bytes": 154176,
+      "sha256": "14645648e1818d54b053801f2d1daf94dcaddf94898251699361b3f47e2aa53a"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -514,8 +514,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 147136,
-      "sha256": "e65b1a9a6ee51d83a4649a7006fcbbbfb87df8db2e026178ad23d2c073c74faa"
+      "bytes": 153026,
+      "sha256": "9c8c5d1def5d038d471b3633701a3f50a2dc138ea24450a0f2ec617ceb499301"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
@@ -1969,16 +1969,16 @@
     }
   ],
   "assignment_revision": "condor-20261221",
-  "previous_release_commit": "0bfb344201dfd45f00998bc1a7e9fb01e575966c",
+  "previous_release_commit": "a404ffebae074ff2730ba3475309f0d9117c2079",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
   "manual_dictionary_revision": "meter-20261216",
   "learning_revision": "tine-ja-marked-gloss-20261130",
   "reference_revision": "condor-20261221",
-  "pure_word_fix_revision": "kyoto-inflections-20261223",
+  "pure_word_fix_revision": "kyoto-nouns-62-20261223",
   "generation_fix_revision": "ven-boundary-data-20261114",
   "exact_localized_fix_revision": "antheli-ikon-20261216",
-  "ordinary_inflection_revision": "kyoto-inflections-20261223",
+  "ordinary_inflection_revision": "kyoto-nouns-62-20261223",
   "paired_i_revision": "paired-i-20261217"
 }
