@@ -1526,7 +1526,7 @@ _INFLECT_KANJI = {
 }
 # Reviewed unassigned forms. For example, manga is not mang + a.
 _KANJI_UNMAPPED = frozenset("""
-manĉura manĉuraj manĉurajn manĉure jutubo jutuba jutube\nblogon radarojn rokokon rokokojn mikadojn rubaŝka dojmis dojmos
+manĉura manĉuraj manĉurajn manĉure jutubo jutubon jutuboj jutubojn jutuba jutube\nblogon radarojn rokokon rokokojn mikadojn rubaŝka dojmis dojmos
 papalago papalagon papalagoj papalagojn kampuso kampuson kampusoj kampusojn
 mangao mangaon mangaoj mangaojn rojbos memeo memeon memeoj memeojn
 """.split())

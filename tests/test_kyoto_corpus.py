@@ -123,6 +123,7 @@ class KyotoWords(unittest.TestCase):
         checked = {
             "manĉura": "manĉura", "Masao": "Masao", "Chopin": "Chopin",
             "kampuso": "kampuso", "mangao": "mangao", "jutubo": "jutubo",
+            "jutubon": "jutubon", "jutuboj": "jutuboj", "jutubojn": "jutubojn",
             "milionfoje": "百万次e", "dekokjarulojn": "十八年者ojn",
             "DEGUĈI Onisaburo": "DEGUĈI Onisaburo", "Victor Petitjean": "Victor Petitjean",
             "polo": "马球", "poloj, germanoj": "poloj, germanoj",
