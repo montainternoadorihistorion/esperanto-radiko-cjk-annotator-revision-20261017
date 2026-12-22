@@ -388,15 +388,20 @@ def convert_submitted_text(
         pass
 
     # 将上标形式等应用到结果中
+    def letter_replacer(value, mapping):
+        if reviewed_local_decompositions and assignment_edition == "current":
+            return _engine._convert_outside_http(value, mapping)
+        return _engine.replace_esperanto_chars(value, mapping)
+
     if letter_type == 'ĉ ĝ ĥ ĵ ŝ ŭ (标准)':
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.x_to_circumflex)
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.hat_to_circumflex)
+        processed_text = letter_replacer(processed_text, _engine.x_to_circumflex)
+        processed_text = letter_replacer(processed_text, _engine.hat_to_circumflex)
     elif letter_type == 'cx gx hx jx sx ux (x形式)':
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.circumflex_to_x)
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.hat_to_x)
+        processed_text = letter_replacer(processed_text, _engine.circumflex_to_x)
+        processed_text = letter_replacer(processed_text, _engine.hat_to_x)
     elif letter_type == 'c^ g^ h^ j^ s^ u^ (^形式)':
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.x_to_hat)
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.circumflex_to_hat)
+        processed_text = letter_replacer(processed_text, _engine.x_to_hat)
+        processed_text = letter_replacer(processed_text, _engine.circumflex_to_hat)
 
     return _engine.apply_ruby_html_header_and_footer(processed_text, format_type)
 

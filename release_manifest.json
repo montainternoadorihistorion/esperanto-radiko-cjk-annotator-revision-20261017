@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "scope": "Protect reviewed word boundaries and align plain kanji with ruby in the current edition",
+  "scope": "Protect links and reviewed words in current Esperanto conversions",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -164,13 +164,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 131990,
-      "sha256": "c4c47b2e66274174f549985e745d2701ad335da85482419257ab4edc4f55b48c"
+      "bytes": 140684,
+      "sha256": "8a409611dd47193cd37c6dc9d3a951fddb8274404fed45dac83ffc116a91345e"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
-      "bytes": 31101,
-      "sha256": "9440804f1440ef7a9f9cf9856cfb67ceeff230ad7eeee4b43705ceff1e9d0fb8"
+      "bytes": 31253,
+      "sha256": "e336f446b11b8715ec4923894632f1e298a7fa58645916ac75f307fdc2067c52"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/pages/1_🔧_語根分解の手動補正.py",
@@ -344,13 +344,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 125148,
-      "sha256": "3cecb058f3d4aa24c536e1e14785a4a93d8bd097cebb42e29baaa74681bc1da1"
+      "bytes": 133799,
+      "sha256": "1730e9ddff492b37753d0eb533c2dfe45237a83fdbd99a421cf43a104ad64d49"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
-      "bytes": 32283,
-      "sha256": "0790350f54429f22c182aed9ff2f979c84127381491193bcd169e920ca893895"
+      "bytes": 32435,
+      "sha256": "3ed6f8d48a79269f3e198b261c1b78a51f4828cecbeea119827360340f60ff61"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/pages/1_🔧_어근 분해 수동 보정.py",
@@ -514,13 +514,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 123910,
-      "sha256": "febc15894cc1d9179d1c1340b522a29a8490849a6068dcba3584d3ecd4fa716b"
+      "bytes": 132529,
+      "sha256": "dcac42a2f4abd2348df24f7b71d6e3422fca46fdb2dd750ccc9d929ed953b8b0"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
-      "bytes": 29519,
-      "sha256": "2fc7e1d1c6104df4c4b4dd044a3149f3178a47cffb2184171199d8694360a94a"
+      "bytes": 29671,
+      "sha256": "553d03b1efbdd07f80990299d32db71eafd6b4a4f0e6e18a9d4ea54adc9a833e"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/pages/1_🔧_词根分解的手动校正.py",
@@ -1969,16 +1969,16 @@
     }
   ],
   "assignment_revision": "condor-20261221",
-  "previous_release_commit": "04e29fe959061a21d2e3fa6bbfcd005d2f4d072e",
+  "previous_release_commit": "026384ae917f7d5a3c0e9c7ef9bb87c49c2a739d",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
   "manual_dictionary_revision": "meter-20261216",
   "learning_revision": "tine-ja-marked-gloss-20261130",
   "reference_revision": "condor-20261221",
-  "pure_word_fix_revision": "kyoto-20261222",
+  "pure_word_fix_revision": "kyoto-followup-20261222",
   "generation_fix_revision": "ven-boundary-data-20261114",
   "exact_localized_fix_revision": "antheli-ikon-20261216",
-  "ordinary_inflection_revision": "kyoto-20261222",
+  "ordinary_inflection_revision": "kyoto-followup-20261222",
   "paired_i_revision": "paired-i-20261217"
 }
