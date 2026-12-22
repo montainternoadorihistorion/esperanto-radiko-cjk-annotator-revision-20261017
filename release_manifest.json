@@ -344,8 +344,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 148270,
-      "sha256": "fb06ba2c954faee8f4f14c3ca1717bf7f8c8f70aa8624df211c5430835f9639d"
+      "bytes": 148765,
+      "sha256": "a5930c4f8b53c819543a2a85f60e50b4bb3b70bbce28ca55507093873fd10065"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
