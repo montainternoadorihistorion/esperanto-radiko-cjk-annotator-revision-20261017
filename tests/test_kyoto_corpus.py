@@ -61,6 +61,13 @@ class KyotoWords(unittest.TestCase):
         app = load("esp_text_replacement_module")
         ed = load("esp_assignment_edition")
         ov = load("esp_overlay_module")
+        # A hyphenated fragment can also go through stranded-letter repair.
+        # The accusative must not turn into the fractional suffix there.
+        for word, decomposition in (("selekton", "selekt/o/n"), ("senhavon", "sen/hav/o/n")):
+            self.assertEqual(ov.autofix_decomp(word, str(DATA), "current"), decomposition)
+            candidate = ov.build_correction(decomposition, str(DATA), "current")
+            for mode in ("kanji", "ruby"):
+                self.assertTrue(dict(candidate[mode])[word].endswith("on"))
         skip = app.import_placeholders(str(DATA / "placeholders_skip.txt"))
         local = app.import_placeholders(str(DATA / "placeholders_localcapture.txt"))
         words = [s.replace("/", "") for s in EXPECTED]

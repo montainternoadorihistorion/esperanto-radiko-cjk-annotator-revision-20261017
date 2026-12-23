@@ -154,8 +154,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_overlay_module.py",
-      "bytes": 24913,
-      "sha256": "f4bcb27030bb731f89113280c488a1eb5167b06d74308056eacf43b364e250ee"
+      "bytes": 25207,
+      "sha256": "4bd2287df0c134a5aca675dc0925b40920c4c8722773acea00f7910e5785defa"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_replacement_json_make_module.py",
@@ -334,8 +334,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_overlay_module.py",
-      "bytes": 23741,
-      "sha256": "89042563693a2c509fadacad27624c873f055ca240556fa71286695667bf77b4"
+      "bytes": 24035,
+      "sha256": "eb427ceb66f3a4e214f012bb3d3e80a2612c75e929479b720e250db4a2c2d69e"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_replacement_json_make_module.py",
@@ -504,8 +504,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_overlay_module.py",
-      "bytes": 23741,
-      "sha256": "c2a69cd8242fbeb9e7c1f316180ad67c5d4aa6e7c3653d9c5699748402d4fe0a"
+      "bytes": 24035,
+      "sha256": "df929bdf77e084418630a29b2f62a79bb731b4049d65ee5588341027652ef8f1"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_replacement_json_make_module.py",
