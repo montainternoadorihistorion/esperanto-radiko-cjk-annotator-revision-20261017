@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "scope": "Respect marked accusatives and preserve noun boundaries next to separators",
+  "scope": "Preserve reviewed roots inside adjacent markers and marked phrases",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -164,8 +164,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 165259,
-      "sha256": "08ae392a4119e8f6fe44564712bee3c46ced9d82c179146a2bf1dbfb1b248508"
+      "bytes": 169115,
+      "sha256": "a82395fb84a2ea8a88433fd8b8a982bdafe7158bf4663d0235d41af96ea328a5"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 158136,
-      "sha256": "a38a3f1332e0977645b137d12cac2df48fd39659b624e1a5339ff2f62c63e5cb"
+      "bytes": 162140,
+      "sha256": "b59fe5c8189f91f658f2c6251671350ea87141bde5e2ba08df5023119953060e"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -514,8 +514,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 156986,
-      "sha256": "3797954683cfda9e5631eee968fbbc1a43b9cbc0af8a64a2f1fe34368a9d05c5"
+      "bytes": 160842,
+      "sha256": "f2e624197ef356ab369f98b187d33f3815b90098194e7583fba489337002b16d"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
@@ -1969,16 +1969,16 @@
     }
   ],
   "assignment_revision": "condor-20261221",
-  "previous_release_commit": "c1b51621cffae5b0b92fe764a130f9642c779651",
+  "previous_release_commit": "71f0a44e546788491e2160e53df6690456d4982d",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
   "manual_dictionary_revision": "meter-20261216",
   "learning_revision": "tine-ja-marked-gloss-20261130",
   "reference_revision": "condor-20261221",
-  "pure_word_fix_revision": "kyoto-local-noun-readings-20261223",
+  "pure_word_fix_revision": "kyoto-marked-context-20261223",
   "generation_fix_revision": "ven-boundary-data-20261114",
   "exact_localized_fix_revision": "antheli-ikon-20261216",
-  "ordinary_inflection_revision": "kyoto-local-noun-readings-20261223",
+  "ordinary_inflection_revision": "kyoto-marked-context-20261223",
   "paired_i_revision": "paired-i-20261217"
 }
