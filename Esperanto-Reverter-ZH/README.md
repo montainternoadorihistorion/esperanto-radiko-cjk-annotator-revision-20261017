@@ -1,3 +1,7 @@
+## 2026-12-24 · 蟹ᴮ・花ᴿ・果ᴷᴹ・猿ˢᶠ・猿ᴳ
+
+新版将 蟹ᴮo、花ᴿo、果ᴷᴹo、猿ˢᶠo、猿ᴳo 分别还原为 birgo、raflezio、kamemoro、simfalango、gibono。不带上标的 蟹o、花o、果o、猿o 仍分别读作 krabo、floro、frukto、simio。旧写法 虾ᴮo、草ᴿᶠo、草ᴷᴬᴹo、猴ˢᴹo、猴ᴳo 仍然有效。
+
 ## 2026-12-21 · 秃鹰ᴷᴺ・秃鹰ᴷ・秃鹰
 
 新版把 秃鹰ᴷᴺo 还原为 kondoro，把 秃鹰ᴷo 还原为 katarto。没有上标的 秃鹰o 仍读作 vulturo。科名 秃鹰ᴷ科ᴱoj 还原为 katartedoj。新版和固定旧版都能识别原来的写法 鸟ᴷᴼo、鸟ᴷᴬo 和 鸟ᴷᴬ科ᴱoj。
