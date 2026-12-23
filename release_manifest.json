@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "scope": "Preserve reviewed roots inside adjacent markers and marked phrases",
+  "scope": "Respect vid + is and vid + us in marked words and phrases",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -164,8 +164,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 169115,
-      "sha256": "a82395fb84a2ea8a88433fd8b8a982bdafe7158bf4663d0235d41af96ea328a5"
+      "bytes": 170151,
+      "sha256": "a7fcf6fe5fa30f3e3df1b7d4a9a4753b25d9dd83b8c6c376b902de086e6b5df7"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 162140,
-      "sha256": "b59fe5c8189f91f658f2c6251671350ea87141bde5e2ba08df5023119953060e"
+      "bytes": 163176,
+      "sha256": "3b53dc63995bba29ac255d1a4e2dbf65f7223a7443a55ab91dc309d25f349cfe"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -514,8 +514,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 160842,
-      "sha256": "f2e624197ef356ab369f98b187d33f3815b90098194e7583fba489337002b16d"
+      "bytes": 161878,
+      "sha256": "02961cc6922a1058c8f8cafef40d6ed746400c56f8f03d962ea4754467afe80e"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
@@ -1969,16 +1969,16 @@
     }
   ],
   "assignment_revision": "condor-20261221",
-  "previous_release_commit": "71f0a44e546788491e2160e53df6690456d4982d",
+  "previous_release_commit": "c85a81ebb3e82c82178b57e318e21e297dce1124",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
   "manual_dictionary_revision": "meter-20261216",
   "learning_revision": "tine-ja-marked-gloss-20261130",
   "reference_revision": "condor-20261221",
-  "pure_word_fix_revision": "kyoto-marked-context-20261223",
+  "pure_word_fix_revision": "kyoto-vid-boundary-20261223",
   "generation_fix_revision": "ven-boundary-data-20261114",
   "exact_localized_fix_revision": "antheli-ikon-20261216",
-  "ordinary_inflection_revision": "kyoto-marked-context-20261223",
+  "ordinary_inflection_revision": "kyoto-vid-boundary-20261223",
   "paired_i_revision": "paired-i-20261217"
 }
