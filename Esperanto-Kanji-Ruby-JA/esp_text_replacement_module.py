@@ -1217,6 +1217,8 @@ _MARKED_CHEMICAL = re.compile(
 
 # In the PIV collocation naft/at/a acid/o use the existing chemical
 # at, never the passive participle. Leave separately marked @at@ alone.
+_NAFT_FORMS = re.compile(
+    r"(?<![\w@%’'‐‑-])(naft(?:an|ajn?|en(?:aj?n?|en?)?|aliojn))(?![\w@%’'‐‑-])", re.I)
 _NAFT_ACID = re.compile(r"(?<![\w@%’'‐‑-])(naftataj?n?)(?=[ \t]+acidoj?n?(?![\w@%’'‐‑-]))", re.I)
 _MARKED_NAFT_ACID = re.compile(
     r"(?<![\w@%’'‐‑-])(?:@naftataj?n?[ \t]+acidoj?n?@(?![\w@%’'‐‑-])|"
@@ -2750,6 +2752,11 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
                             break
             chemicals = {m[1] for m in terms if len(m[1]) > 4}
             inflections.update(_render_local_inflections(chemicals, local_rules, format_type))
+            checked.extend(m for m in terms if m[1] in inflections)
+        if 'naft' in text.lower():
+            terms = [m for m in _NAFT_FORMS.finditer(text)
+                     if m[1].islower() or m[1].istitle() or m[1].isupper()]
+            inflections.update(_render_local_inflections({m[1] for m in terms}, local_rules, format_type))
             checked.extend(m for m in terms if m[1] in inflections)
         if 'naftat' in text.lower():
             for match in _NAFT_ACID.finditer(text):
