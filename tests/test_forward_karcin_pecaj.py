@@ -175,6 +175,8 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         formi_changes = json.loads((ROOT / "tests/fixtures/formi_ja_gloss_delta.json").read_bytes())
         for root, meaning in formi_changes["headwords"].items():
             csv_bytes = replace_checked(csv_bytes, f"{root},{meaning}\n", "", 1)
+        naft = "原油・ナフタレンの略"
+        csv_bytes = replace_checked(csv_bytes, f"naft,{naft}\n", "naft,[化]ナフサ\n", 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
@@ -206,6 +208,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             words = replace_checked(words, ", " + fragment(root, [[root, meaning]]), "", 1)
         for key, before, after in formi_changes["segments"]:
             words = replace_checked(words, fragment(key, after), fragment(key, before), 1)
+        words = replace_checked(words, pair("naft", naft), pair("naft", "ナフサ"), 4)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -282,6 +285,15 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             payload = replace_checked(payload, serialized(row) + ", ", "", 1)
         for before, after in formi_changes["ordinary"]:
             payload = replace_checked(payload, serialized(after), serialized(before), 1)
+        # Ordinary naft and the localized root used different notes in
+        # the fixed edition. Check the exact 8 + 1 occurrences per spelling.
+        for root in ("naft", "Naft", "NAFT"):
+            current = atom(root, "XXS_S", "原油・ナフ<br>タレンの略").encode("utf-8")
+            ordinary = atom(root, "XL_L" if root.isupper() else "M_M", "ナフサ")
+            localized = atom(root, "M_M" if root.isupper() else "XS_S", "[化]ナフサ")
+            self.assertEqual(payload.count(current), 9)
+            payload = payload.replace(current, ordinary.encode("utf-8"), 8)
+            payload = replace_checked(payload, current.decode("utf-8"), localized, 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
