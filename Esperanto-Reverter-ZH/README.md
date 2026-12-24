@@ -1,3 +1,7 @@
+## 2026-12-24 · naft・naftil
+
+新版把原油基ᴵo还原为 naftilo，旧写法原油基o仍然有效。原油o 和原油olo继续还原为 nafto 和 naftolo。
+
 ## 2026-12-24 · 蟹ᴮ・花ᴿ・果ᴷᴹ・猿ˢᶠ・猿ᴳ
 
 新版将 蟹ᴮo、花ᴿo、果ᴷᴹo、猿ˢᶠo、猿ᴳo 分别还原为 birgo、raflezio、kamemoro、simfalango、gibono。不带上标的 蟹o、花o、果o、猿o 仍分别读作 krabo、floro、frukto、simio。旧写法 虾ᴮo、草ᴿᶠo、草ᴷᴬᴹo、猴ˢᴹo、猴ᴳo 仍然有效。
