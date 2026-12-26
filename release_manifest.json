@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "scope": "Restore local root priority inside @...@ by removing the 2,094 form overrides and clause disambiguation. Preserve ordinary analysis, annotations, adjacent two-letter roots and the fixed edition.",
+  "scope": "Restore local root priority inside @...@ by removing the 2,094 form overrides and clause disambiguation. Exclude local choices from document-wide correction detection. Preserve ordinary analysis, annotations, adjacent two-letter roots and the fixed edition.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -164,13 +164,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 179702,
-      "sha256": "7d81ea8f1ef29ad4da0fe7f652a83f9bd31bd1edd47b974e138c09bc7a000fe8"
+      "bytes": 180360,
+      "sha256": "c6df857658129ee11d0741e3e316b1f5e67e0318139e563fd9dc4bc063b4038d"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
-      "bytes": 31736,
-      "sha256": "114e56bbb3ceb0ba87491b7e7e9e6dda31df2dcd399cc02284e4da3316c74866"
+      "bytes": 32185,
+      "sha256": "4ed6318915a4ec5d233757a252b6afee87a1d0d76b087e7407f07f692054c770"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/pages/1_🔧_語根分解の手動補正.py",
@@ -344,13 +344,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 172722,
-      "sha256": "921029840b57f79a64c6e18d7b0007a0fd372fc17ba98ed15259df765c9b95f8"
+      "bytes": 173314,
+      "sha256": "d29ef3aafe5001a75bb10131e47e3722696df8a7c226aea9235801fdbc059ef3"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
-      "bytes": 32918,
-      "sha256": "55cb0c4d687b4c857664a581c0b9681565f05f00d4acb5f99cef57bb64865da5"
+      "bytes": 33367,
+      "sha256": "577c21096539bf894accd2aab6cea696f5d71cc4a23a6b13360d28699aa40739"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/pages/1_🔧_어근 분해 수동 보정.py",
@@ -514,13 +514,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 171411,
-      "sha256": "b62fb71d62e1cade243e3773be8f4f9aee160335193ff75d575aea704f0a7fc3"
+      "bytes": 172003,
+      "sha256": "9adc69f51a32581ebd79a5c3191cb24604b939aadb6c47fd7ebea8b85962f4b7"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
-      "bytes": 30154,
-      "sha256": "eda412f35ff078dc670fc726b564e2c1ec38f9730f64039d9c91e104c6701e43"
+      "bytes": 30603,
+      "sha256": "51f71d5448c2a40136ac1dc76fde144cd239ca908ffac273d181d5e449c07bbc"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/pages/1_🔧_词根分解的手动校正.py",
