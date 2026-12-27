@@ -209,6 +209,13 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         for key, before, after in formi_changes["segments"]:
             words = replace_checked(words, fragment(key, after), fragment(key, before), 1)
         words = replace_checked(words, pair("naft", naft), pair("naft", "ナフサ"), 4)
+        # The frozen file predates the life/existence senses of biontologi.
+        words = replace_checked(
+            words,
+            fragment("bi/ont/o/logi", [["bi", "生命"], ["ont", "存在"], ["o", "o"], ["logi", "学"]]),
+            fragment("bi/ont/o/logi", [["bi", "二"], ["ont", "将然"], ["o", "o"], ["logi", "学"]]),
+            1,
+        )
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -294,6 +301,15 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             self.assertEqual(payload.count(current), 9)
             payload = payload.replace(current, ordinary.encode("utf-8"), 8)
             payload = replace_checked(payload, current.decode("utf-8"), localized, 1)
+        # Only the six new localized stems and the three case variants
+        # of ordinary biontologi differ in this release. Match exact rows.
+        logi_changes = json.loads((ROOT / "tests/fixtures/logi_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(logi_changes["explicit"]), 18)
+        self.assertEqual(len(logi_changes["ordinary"]), 3)
+        for row in logi_changes["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for before, after in logi_changes["ordinary"]:
+            payload = replace_checked(payload, serialized(after), serialized(before), 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
