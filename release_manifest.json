@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "scope": "Inherit existing component identifiers, omit spurious identifiers in lexical translations and correct localized glosses. Retain historical readings, word boundaries and the frozen edition.",
+  "date": "2026-12-28",
+  "scope": "Inherit numeric di and chemical il identifiers in 32 reviewed words. Preserve independent roots and the frozen edition.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -109,13 +109,13 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字.json",
-      "bytes": 57378416,
-      "sha256": "a9642aa5d3e9053ff0f8136cbd6278258f575f2b016de92320d45d834696f6b5"
+      "bytes": 57379115,
+      "sha256": "80226b43a32bf2c35dd13663c8e914c3b52eaa42b47ae383d6d88c59def30dcf"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字_純粋置換.json",
-      "bytes": 21522522,
-      "sha256": "b6b7ee72a8f965219b4662834810dc9d8171734c1c7cd2d06bc4b92debd03895"
+      "bytes": 21523221,
+      "sha256": "4ec6a2bde0a311ce59103c8f93ce458986a3e238a4e938d079d04e96b5c033e5"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
@@ -164,8 +164,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 180360,
-      "sha256": "c6df857658129ee11d0741e3e316b1f5e67e0318139e563fd9dc4bc063b4038d"
+      "bytes": 180314,
+      "sha256": "bed8e7c5a5affb95092b3a39d44c2b8ed412259aec39da111233bf434f5a1745"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -289,8 +289,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_漢字.json",
-      "bytes": 57386482,
-      "sha256": "31ed0b9a0ccce33935b0f28fccb8d5cfc0a05ca724ed8e4b75b20bd2c122498d"
+      "bytes": 57387181,
+      "sha256": "f8c728fbafcbd92750904ae8e315517a899f31777674a40074ec87065d8db543"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-일본어 번역 루비 대응 목록 (습득 레벨 포함).xlsx",
@@ -344,8 +344,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 173388,
-      "sha256": "aca840b29523fee6b9b99c18d86b91bd4672fb78a19936a5920e43d50e7aa297"
+      "bytes": 173342,
+      "sha256": "4659eec3e4d7a2b0b0f340e50dfcc25f4b528b47f46d77a2af2aa458f873c633"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -469,8 +469,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/置換リスト_漢字.json",
-      "bytes": 57386482,
-      "sha256": "316518f0d701c23e231418bb5496843fb64220a10c41155c70f9d8e6ae24fa27"
+      "bytes": 57387181,
+      "sha256": "caac332b81a164b86b753fa1bb9b72c1ef689a0c992322cdb0c0f632e9d85064"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_assignment_edition.py",
@@ -514,8 +514,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 172077,
-      "sha256": "ae058f7e58343b156f9af271aaf62864c89c3f1ed425c4d767c6bf3b66bd07d6"
+      "bytes": 172031,
+      "sha256": "6fbcd3ec9ab781a4e1738aeec838990ddf1bbf8a49c591659d87eb3e40ffc249"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
@@ -2019,23 +2019,23 @@
     },
     {
       "path": "references/kanji_reference_current.zip",
-      "bytes": 1677797,
-      "sha256": "f8d133a373cb8ab97fb7f5fad95af86f7e4bd6149180f840172c8b10dfbead74"
+      "bytes": 1677825,
+      "sha256": "da49a7eeb42f91d5a6f49e68e90a6207f09cffde7110d556ea3f2d65fc4b89bf"
     },
     {
       "path": "references/words.html",
-      "bytes": 4806972,
-      "sha256": "4173fb97441ebcb7d724a60b39d45af8a41c370e64cdb2dcd901c5e3b928e83b"
+      "bytes": 4807083,
+      "sha256": "6f305f090998c60b291fca6a07488f5ee0e3e12481447d82051dad2bce00eede"
     }
   ],
-  "assignment_revision": "heir-20261227",
-  "previous_release_commit": "295a58d7632f4a8566b5dcab03e3cc39a8aa211f",
+  "assignment_revision": "diil-20261228",
+  "previous_release_commit": "90b225193d3cc8218d6c2431b50b77b29dbe131d",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
   "manual_dictionary_revision": "meter-20261216",
   "learning_revision": "tine-ja-marked-gloss-20261130",
-  "reference_revision": "heir-20261227",
+  "reference_revision": "diil-20261228",
   "pure_word_fix_revision": "kyoto-naft-20261224",
   "generation_fix_revision": "ven-boundary-data-20261114",
   "exact_localized_fix_revision": "antheli-ikon-20261216",
