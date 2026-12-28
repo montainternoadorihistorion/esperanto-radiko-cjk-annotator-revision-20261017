@@ -25,7 +25,7 @@ class CentimetrMikorizDingTests(unittest.TestCase):
                     else:
                         path = ROOT / f'Esperanto-Kanji-Ruby-{lang}/app_data/置換リスト_漢字.json'
                         payload = json.loads(path.read_bytes())
-                        centimeter, mycorrhiza, dingo = '厘米', '菌根', '犬ᴰᴺ'
+                        centimeter, mycorrhiza, dingo = '厘米', '菌ᴹ根ᴿᶻ', '犬ᴰᴺ'
                         pneumonia = '肺ᴾᴺ炎ᵀ'
 
                     explicit = {

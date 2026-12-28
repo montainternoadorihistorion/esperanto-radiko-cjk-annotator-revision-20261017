@@ -222,6 +222,20 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         self.assertEqual(len(heir["segments"]), 3)
         for key, before, after in heir["segments"]:
             words = replace_checked(words, fragment(key, after), fragment(key, before), 1)
+        # Revert only the five word-specific glosses before comparison with
+        # the frozen Japanese download. No change to independent roots.
+        entries = json.loads(words)
+        for key, part, new_note, old_note in (
+            ("bibli/o/fil", "bibli", "書物", "聖書"),
+            ("bibli/o/fil/i", "bibli", "書物", "聖書"),
+            ("dodeka/fon/i", "fon", "音", "背景"),
+            ("dodeka/fon/ism", "fon", "音", "背景"),
+            ("deka/log", "log", "戒め", "言"),
+        ):
+            revised = fragment(key, entries[key])
+            before = revised.replace(pair(part, new_note), pair(part, old_note))
+            self.assertNotEqual(revised, before)
+            words = replace_checked(words, revised, before, 1)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -334,6 +348,16 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         self.assertEqual(len(inherit["explicit"]), 3)
         for row in inherit["global_rows"] + inherit["explicit"]:
             payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        # Restore just the new ordinary forms and marked
+        # short-i and medical spellings. The frozen payload remains intact.
+        inherit = json.loads((ROOT / "tests/fixtures/short16_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(inherit["global_rows"]), 30)
+        self.assertEqual(len(inherit["explicit"]), 21)
+        for row in inherit["global_rows"] + inherit["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        self.assertEqual(len(inherit["changed_rows"]), 18)
+        for before, after in inherit["changed_rows"]:
+            payload = replace_checked(payload, serialized(after), serialized(before), 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
