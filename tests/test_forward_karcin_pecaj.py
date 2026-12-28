@@ -358,6 +358,11 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         self.assertEqual(len(inherit["changed_rows"]), 18)
         for before, after in inherit["changed_rows"]:
             payload = replace_checked(payload, serialized(after), serialized(before), 1)
+        # Revert only the 27 explicit entries added for the lens review.
+        lens = json.loads((ROOT / "tests/fixtures/lens17_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(lens["explicit"]), 27)
+        for row in lens["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
