@@ -4,7 +4,7 @@ import csv,gc,hashlib,io,json,re,unittest
 ROOT=Path(__file__).resolve().parents[1]
 CSV='世界语词根-汉字对应列表_参照2新割当_7791.csv'
 CURRENT={'inund': '洪', 'diluv': '洪ᴰ'}
-KEEPS={'inteligent': '智ᴵᴳ', 'saĝ': '智', 'sprit': '智ˢᴾ', 'intelekt': '智ᴵ', 'teozof': '神智', 'admir': '赏', 'aprez': '赏ᴬᴾ', 'arorut': '葛', 'pivot': '轴ᴾ', 'piruet': '旋ᴾ'}
+KEEPS={'inteligent': '智ᴵᴳ', 'saĝ': '智', 'sprit': '智ˢᴾ', 'intelekt': '智ᴵ', 'teozof': '神ᵀ智', 'admir': '赏', 'aprez': '赏ᴬᴾ', 'arorut': '葛', 'pivot': '轴ᴾ', 'piruet': '旋ᴾ'}
 PRESERVED_HASHES = json.loads(Path(__file__).with_name('legacy_asset_sha256.json').read_bytes())
 RUBY=re.compile(r'<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>',re.S)
 BREAK=re.compile(r'<br\s*/?>',re.I)
