@@ -30,7 +30,7 @@ def run(root,lang,out):
    if edition=='legacy':assert not selected and base==got
    else:
     assert len(selected)==5
-    if mode!='ruby':assert got.count('软玉ᴺ')==5,(mode,got)
+    if mode!='ruby':assert got.count('软玉')==base.count('软玉')+5 and '软玉ᴺ' not in got,(mode,got)
     else: assert senses.load_sense(data)['annotations'][lang] in got
     assert 'nefrito @nefrito@' in got
     parallel=rt.parallel_process(source,num_processes=2,explicit_occurrences=selected,**kwargs)
@@ -51,7 +51,7 @@ def run(root,lang,out):
     result=rt.orchestrate_comprehensive_esperanto_text_replacement(forms_source,explicit_occurrences=payload,**kwargs)
     if edition=='current':
      assert len(payload)==len(words)
-     assert result.count('软玉ᴺ')==len(words) if mode!='ruby' else result.count('<ruby>')==len(words)
+     assert result.count('软玉')==len(words) and '软玉ᴺ' not in result if mode!='ruby' else result.count('<ruby>')==len(words)
     rows.append(dict(language=lang,edition=edition,mode=mode,source=forms_source,selected=choice if payload else [],output=rt.apply_ruby_html_header_and_footer(result,fmt)))
    # Normalization and literal HTML characters preserve their normal behavior.
    for boundary in ('ĉu  nefrito\r\n%<nefrito>&@%','cxu\tnefrito\rnefrito','@nefrito nefrito@','@nefrit@o'):
@@ -84,7 +84,7 @@ def run(root,lang,out):
    assert at.multiselect(key='_nefrit_sense_widget').value==[1]
    at.button(key='convert_text').click();rerun()
    result=at.session_state['result_html']
-   assert result.count('软玉ᴺ')==1 if mode!='ruby' else senses.load_sense(data)['annotations'][lang] in result
+   assert result.count('软玉')==1 and '软玉ᴺ' not in result if mode!='ruby' else senses.load_sense(data)['annotations'][lang] in result
    assert at.session_state['result_assignment_metadata']['render_options']['senses']==[1]
    at.button(key='confirm_download').click();rerun()
    assert len(captured)==1
@@ -99,7 +99,7 @@ def run(root,lang,out):
   at.selectbox(key='_assignment_edition_widget').set_value('legacy');rerun()
   assert not at.multiselect and at.text_area(key='text0_value').value=='nefrito @nefrito@ %nefrito%'
   at.button(key='convert_text').click();rerun()
-  assert '软玉ᴺ' not in at.session_state['result_html']
+  assert '软玉' not in at.session_state['result_html']
   at.selectbox(key='_assignment_edition_widget').set_value('current');rerun()
   assert at.multiselect(key='_nefrit_sense_widget').value==[1]
   at.text_area(key='text0_value').set_value('nefrito nefrito');rerun()

@@ -363,6 +363,14 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         self.assertEqual(len(lens["explicit"]), 27)
         for row in lens["explicit"]:
             payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        # Restore the previous bi gloss at the three explicit spellings.
+        free = json.loads((ROOT / "tests/fixtures/free114_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(free["changed_rows"]), 3)
+        self.assertEqual(len(free["explicit"]), 3)
+        for row in free["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for original, changed in free["changed_rows"]:
+            payload = replace_checked(payload, serialized(changed), serialized(original), 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
