@@ -216,6 +216,12 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             fragment("bi/ont/o/logi", [["bi", "二"], ["ont", "将然"], ["o", "o"], ["logi", "学"]]),
             1,
         )
+        # The magnetic unit and the two vulcanization entries share their
+        # original segment keys with the frozen download.
+        heir = json.loads((ROOT / "tests/fixtures/heir_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(heir["segments"]), 3)
+        for key, before, after in heir["segments"]:
+            words = replace_checked(words, fragment(key, after), fragment(key, before), 1)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -309,6 +315,17 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         for row in logi_changes["explicit"]:
             payload = replace_checked(payload, serialized(row) + ", ", "", 1)
         for before, after in logi_changes["ordinary"]:
+            payload = replace_checked(payload, serialized(after), serialized(before), 1)
+        # Restore just the six marked entries and the two corrected vulkan/iz
+        # stems in lowercase, uppercase and title case. No legacy data changes.
+        self.assertEqual(len(heir["explicit"]), 18)
+        self.assertEqual(len(heir["ordinary"]), 6)
+        self.assertEqual(len(heir["global_rows"]), 9)
+        for row in heir["global_rows"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for row in heir["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for before, after in heir["ordinary"]:
             payload = replace_checked(payload, serialized(after), serialized(before), 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
