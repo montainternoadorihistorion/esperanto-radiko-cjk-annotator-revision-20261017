@@ -327,6 +327,13 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             payload = replace_checked(payload, serialized(row) + ", ", "", 1)
         for before, after in heir["ordinary"]:
             payload = replace_checked(payload, serialized(after), serialized(before), 1)
+        # Restore just the newly protected inflections and the three
+        # marked spellings of dimetoksi. The frozen payload remains intact.
+        inherit = json.loads((ROOT / "tests/fixtures/inherit9_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(inherit["global_rows"]), 75)
+        self.assertEqual(len(inherit["explicit"]), 3)
+        for row in inherit["global_rows"] + inherit["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
