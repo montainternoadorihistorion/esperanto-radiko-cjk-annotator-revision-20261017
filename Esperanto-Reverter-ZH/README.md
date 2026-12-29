@@ -1,3 +1,7 @@
+## 2026-12-30 · 5个词根的修订和“木”的3个标识符
+
+新版把“木ᴴᵀ、木ᴱᴷ、木ᴾᴰ”分别还原为 hortensi、eŭkalipt、palisandr。要按旧文还原为 hematoksil、eritroksil、podokarp，请选固定旧版。新版写作血ᴴᵀ木ᴷ、红ᴱ木ᴷ、足ᴾᴼ果。latimeri 改为矛尾鱼ᴸ，artokarp 改为面包果。
+
 ## 2026-12-29 · 29项修订及“鱼ᴬᴷ”的两种读法
 
 “鱼ᴬᴷo”在新版中还原为 arkiteŭto，在固定旧版中还原为 akantiaso。新版的“鲨ᴬo”还原为 akantiaso。更新了词尾 i、表示吞食的 fag 和表示尿的 uri 等29项，并兼容上一版的写法。
