@@ -1,3 +1,7 @@
+## 2026-12-29 · 摄影、照明及新鸟类的写法和旧版读法
+
+在新版中，“拍记ᴳi”和“拍o记ᴳi”还原为 fotografi，“照i”和“照ᴵi”还原为 ilumini。若要把旧文中的“照i”还原为 fotografi，请选择固定旧版。新版将“新ᴺᴱ鸟ᴼoj”和“新鸟ᴼoj”还原为 neornitoj。
+
 ## 2026-12-29 · 三角的读法与标识符的沿用
 
 “三角o”仍按 tri 和 angul 还原为 triangulo。词根 trigon 的旧写法“三角ᵀᴿo”还原为 trigono，新写法“三角计ᴹᵀo”还原为 trigonometrio。四个源自“马”的词根以及 ditionat、tetrationat、aneroid 均支持新旧写法。
