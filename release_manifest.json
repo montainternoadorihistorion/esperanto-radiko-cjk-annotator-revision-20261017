@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "scope": "Use 菌ᴬ for the archaea sense and inherit component identifiers in seven roots. Preserve segmentation, glosses and the frozen edition.",
+  "scope": "Match the arkeoj archaea gloss to the existing sense, preserving the ark and frozen edition.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -104,8 +104,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_ルビ.json",
-      "bytes": 72587582,
-      "sha256": "f679a1909c553ebb69f71ba093017a714ae8c80aeaaf0deb05752caefaa110b2"
+      "bytes": 72587848,
+      "sha256": "46816102ce0c8176ce4273f56324db46f2220a5e6c52d0e6ee690bb517e3dc66"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/置換リスト_漢字.json",
@@ -284,8 +284,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_ルビ.json",
-      "bytes": 71926108,
-      "sha256": "6e3ad7b44c9822e5912e7e3993a51b235dbd6065347e4441efe04a0700f477b1"
+      "bytes": 71926374,
+      "sha256": "bcb65500b546cea94ac12d06a5a199bed6960470f1313dff9bf1686812b5d07e"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/app_data/置換リスト_漢字.json",
@@ -464,8 +464,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/置換リスト_ルビ.json",
-      "bytes": 70298978,
-      "sha256": "7d5db92da46ec8c98678a5fdedf59adbf58e5c1495248004e88bf12e098f1800"
+      "bytes": 70299239,
+      "sha256": "11598d13db42afe7a8b40c5cbde16d91f7790e9e7a14ab178b6b1dc10d5693a7"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/app_data/置換リスト_漢字.json",
@@ -2089,7 +2089,7 @@
     }
   ],
   "assignment_revision": "arke8-20261229",
-  "previous_release_commit": "98b39f98936a9be2569cea6e38e923e9e8e3840c",
+  "previous_release_commit": "45d5b249120a7314f46b148a115ab38f9f43b4b4",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
