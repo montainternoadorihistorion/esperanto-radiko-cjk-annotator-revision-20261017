@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "scope": "Align di, tetra, tionat, an and horse hipo. Remove the trigon exception in two roots. Preserve segmentation, glosses and the frozen edition.",
+  "scope": "Align di, tetra, tionat, an and horse hipo. Remove the trigon exception in two roots. Preserve segmentation, glosses and the frozen edition. Preserve complete Bhutan and butane readings beside unrelated automatic corrections.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -164,8 +164,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 182267,
-      "sha256": "2d9d5bbfe0f9e77af4209c0ec62cb1ce69dd5d26d61294cf2c2b9e5ade8013fc"
+      "bytes": 182359,
+      "sha256": "5be5bbd5ebe6696fa464dd2297c5a1700ff157b269fb5b8526b5cad1e81c9d85"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 175295,
-      "sha256": "70bad0387997fd76f3aec7108edbea1fb8c5e8d00fbf5c81c9cef41d51cec04a"
+      "bytes": 175387,
+      "sha256": "f03e8192da588944102f41eabae99733b16962df6aa02ad90d5f7dbfde7b2db8"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -514,8 +514,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 173984,
-      "sha256": "0a8378cc8cd7a4d899f8ad8e614e2605d6bb2c6eb6490a6ad5984cf43eed5bb9"
+      "bytes": 174076,
+      "sha256": "7ce4d801f24696e4a514fe42c9405c067f11d5df890477df0959c651c8333c8b"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
