@@ -371,6 +371,11 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             payload = replace_checked(payload, serialized(row) + ", ", "", 1)
         for original, changed in free["changed_rows"]:
             payload = replace_checked(payload, serialized(changed), serialized(original), 1)
+        # Restore only the three newly bounded arkeoj readings.
+        archaea = json.loads((ROOT / "tests/fixtures/arke8_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(archaea["global_rows"]), 3)
+        for row in archaea["global_rows"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
 
     def test_karcin_manual_and_custom_annotation_sources(self):
