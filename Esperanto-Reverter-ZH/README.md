@@ -1,3 +1,7 @@
+## 2026-12-29 · 三角的读法与标识符的沿用
+
+“三角o”仍按 tri 和 angul 还原为 triangulo。词根 trigon 的旧写法“三角ᵀᴿo”还原为 trigono，新写法“三角计ᴹᵀo”还原为 trigonometrio。四个源自“马”的词根以及 ditionat、tetrationat、aneroid 均支持新旧写法。
+
 ## 2026-12-29 · 古菌和七个词根的写法
 
 古菌的“菌ᴬoj”和原写法“菌ᴬᴷoj”都还原为 arkeoj。“方舟o”仍读作 arkeo。固定旧版将“菌ᴬoj”还原为 astreoj。其余七个词根的旧写法在新版中仍可使用。
