@@ -14,7 +14,7 @@ FROZEN = {
 }
 CURRENT = {
     "polen": "花粉", "polenolog": "花粉学家", "polenologi": "花粉学ᴸᴳ",
-    "polenoz": "花粉症ᴼ", "otari": "海狮", "pakiderm": "厚皮",
+    "polenoz": "花粉症ᴼ", "otari": "海狮", "pakiderm": "厚皮ᴰ",
 }
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>", re.S)
 BREAK = re.compile(r"<br\s*/?>", re.I)

@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSIGNMENTS = {'unci': ('兽ᵁᶜ', '豹ᵁ'), 'fenikopter': ('鸟ᶠᴾ', '火烈鸟ᶠᴱ')}
+ASSIGNMENTS = {'unci': ('兽ᵁᶜ', '豹ᵁ'), 'fenikopter': ('鸟ᶠᴾ', '火烈鸟ᶠᴺ')}
 OWNERS = {'panter': '豹', 'leopard': '豹ᴸ', 'flameng': '火烈鸟', 'fenikur': '鸟ᶠᴺ'}
 RUBY = re.compile(r'<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>', re.S)
 BREAK = re.compile(r'<br\s*/?>', re.I)
