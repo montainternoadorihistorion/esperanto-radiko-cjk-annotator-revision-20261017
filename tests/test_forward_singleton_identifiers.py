@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # The pairs are fixed legacy / current. Inner identifiers belong to components.
 DISPLAYS = {
     "deism": ("神主义ᴰ", "神主义"), "deist": ("神家ᴰ", "神家"),
-    "dodekaedr": ("十二面", "十二面ᴱ"), "hektar": ("公顷", "百亩"),
+    "dodekaedr": ("十二面", "十二面ᴱ"), "hektar": ("公顷", "百ᴴ亩"),
     "kseroftalmi": ("干目", "干ᴷ目ᴼᶠ"), "metapsiki": ("超心", "超ᴹ心ᴾ"),
     "otari": ("兽ᴼ", "海狮"), "pakiderm": ("兽ᴾᴷ", "厚皮ᴰ"),
     "pedofili": ("童爱", "童ᴾ爱ᶠ"), "polen": ("粉ᴾᴺ", "花粉"),
