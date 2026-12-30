@@ -1,3 +1,7 @@
+## 2026-12-30 · 木和草的读法
+
+新版把 木ᴹˢo、木ˢᵀo、草ᴷᴷo、草ᴷᶻo 依次还原为 mangostano、santalo、kalitriko、krokizo，把 四ᵀᴬ角ᴳo 和 黄木ᴷo 还原为 tetragonio 和 zantoksilo。固定旧版仍将前四项还原为 maluso、strobo、krokizo、kolokazio。
+
 ## 2026-12-30 · 区分迷信和迷
 
 新版将 迷信o 还原为 superstiĉo，将 迷o 还原为 zeloto。固定旧版将 迷o 还原为 superstiĉo。两个版本均将 迷ᶻo 还原为 zeloto。迷宫、乐迷、迷幻 的读法保持不变。
