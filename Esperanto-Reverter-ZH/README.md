@@ -1,3 +1,7 @@
+## 2026-12-30 · 区分透和穿并更新四个植物名称
+
+新版中，穿ᴾᴿo、草ᶜᴺo、草ᴹᴾo 分别还原为 perforo、centaŭrio、melampiro。固定旧版中则为 permeablo、cinaro、menispermo。新版除 透ᴾ、石ᴸᵀ种ˢᴿ、月种ˢᴿ 外，也识别未被重新分配的旧写法 穿ᴾᶠ、草ᶜᵁ̆、草ᴸᴿ、草ᴹᴹ。
+
 ## 2026-12-30 · 皂树、剑鱼和草的标记
 
 新版中，皂树o、剑鱼o 分别还原为 sapindo、ksifio，固定旧版中则为 saparbo、glavfiŝo。草ˢᴼo、草ˢᵀᴿo 在新版中分别还原为 stratioto、strelicio，在固定旧版中则为 saponario、stratioto。两版都能识别旧写法 木ˢᴰ、鱼ᴷˢ、草ˢᵀᴿᴱ。要保留原文拼写，请使用带注音的标准 HTML。
