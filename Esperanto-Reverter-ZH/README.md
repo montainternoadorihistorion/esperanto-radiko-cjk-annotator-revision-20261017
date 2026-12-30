@@ -1,3 +1,7 @@
+## 2026-12-30 · 区分迷信和迷
+
+新版将 迷信o 还原为 superstiĉo，将 迷o 还原为 zeloto。固定旧版将 迷o 还原为 superstiĉo。两个版本均将 迷ᶻo 还原为 zeloto。迷宫、乐迷、迷幻 的读法保持不变。
+
 ## 2026-12-30 · 红尾鸲属和复合词的还原
 
 新版将 红尾o 还原为 fenikuro，固定旧版还原为 ruĝvosto。两个版本均将 红尾者o 还原为 ruĝvostulo，将旧写法 鸟ᶠᴺo 还原为 fenikuro。
