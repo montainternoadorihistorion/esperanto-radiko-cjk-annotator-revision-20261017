@@ -1,3 +1,7 @@
+## 2026-12-30 · 皂树、剑鱼和草的标记
+
+新版中，皂树o、剑鱼o 分别还原为 sapindo、ksifio，固定旧版中则为 saparbo、glavfiŝo。草ˢᴼo、草ˢᵀᴿo 在新版中分别还原为 stratioto、strelicio，在固定旧版中则为 saponario、stratioto。两版都能识别旧写法 木ˢᴰ、鱼ᴷˢ、草ˢᵀᴿᴱ。要保留原文拼写，请使用带注音的标准 HTML。
+
 ## 2026-12-30 · 8 个词根及草的旧写法
 
 新版中，草ᴴᴾ、草ᴴᴰ、草ᴴᴵ、草ᴴᴼ 依次读作 hesperid、hidrastid、hidrokarit、hormin，固定旧版则依次为 hipurid、hesperid、hidrastid、hordelim。上一个版本将 hidrokarit 写为草ᴴᴼ，可通过带注音的标准 HTML 还原原文。肉瘤ᴼᴹ、黄瘤ᴼᴹ 沿用医学构词成分 om 的标记，菊ᶜᴵ 表示 cinar。皂草o 在新版中读作 saponario，在固定旧版中读作 sapherbo。
