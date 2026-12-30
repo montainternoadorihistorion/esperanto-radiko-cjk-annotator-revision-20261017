@@ -664,8 +664,8 @@
     },
     {
       "path": "Esperanto-Reverter-JA/data/current_inverse_aliases.json",
-      "bytes": 12791,
-      "sha256": "003a6526af7a53d1792ed3f8fda248b14095e8bf9de44945fa786fa34dca82e7"
+      "bytes": 13310,
+      "sha256": "4c2e3da5a22cfcb2f7931a17a6cd7b37305d91f30de1c9b484657518b236834f"
     },
     {
       "path": "Esperanto-Reverter-JA/data/dafn_20261227.json",
@@ -1419,8 +1419,8 @@
     },
     {
       "path": "Esperanto-Reverter-ZH/data/current_inverse_aliases.json",
-      "bytes": 12791,
-      "sha256": "003a6526af7a53d1792ed3f8fda248b14095e8bf9de44945fa786fa34dca82e7"
+      "bytes": 13310,
+      "sha256": "4c2e3da5a22cfcb2f7931a17a6cd7b37305d91f30de1c9b484657518b236834f"
     },
     {
       "path": "Esperanto-Reverter-ZH/data/dafn_20261227.json",
