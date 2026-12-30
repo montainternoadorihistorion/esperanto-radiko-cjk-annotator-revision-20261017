@@ -1,3 +1,7 @@
+## 2026-12-30 · 红尾鸲属和复合词的还原
+
+新版将 红尾o 还原为 fenikuro，固定旧版还原为 ruĝvosto。两个版本均将 红尾者o 还原为 ruĝvostulo，将旧写法 鸟ᶠᴺo 还原为 fenikuro。
+
 ## 2026-12-30 · 区分透和穿并更新四个植物名称
 
 新版中，穿ᴾᴿo、草ᶜᴺo、草ᴹᴾo 分别还原为 perforo、centaŭrio、melampiro。固定旧版中则为 permeablo、cinaro、menispermo。新版除 透ᴾ、石ᴸᵀ种ˢᴿ、月种ˢᴿ 外，也识别未被重新分配的旧写法 穿ᴾᶠ、草ᶜᵁ̆、草ᴸᴿ、草ᴹᴹ。
