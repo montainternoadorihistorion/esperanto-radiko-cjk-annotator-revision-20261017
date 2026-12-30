@@ -1,3 +1,7 @@
+## 2026-12-30 · 8 个词根及草的旧写法
+
+新版中，草ᴴᴾ、草ᴴᴰ、草ᴴᴵ、草ᴴᴼ 依次读作 hesperid、hidrastid、hidrokarit、hormin，固定旧版则依次为 hipurid、hesperid、hidrastid、hordelim。上一个版本将 hidrokarit 写为草ᴴᴼ，可通过带注音的标准 HTML 还原原文。肉瘤ᴼᴹ、黄瘤ᴼᴹ 沿用医学构词成分 om 的标记，菊ᶜᴵ 表示 cinar。皂草o 在新版中读作 saponario，在固定旧版中读作 sapherbo。
+
 ## 2026-12-30 · 19 个词根与医学构词成分 om
 
 新版将省ᴾ主义o还原为 provincialismo，将欧议会o还原为 eŭroparlamento。如需保留同形的其他拼写，如 provincismo 或 eŭroparlamentkongreso，请使用带注音的标准 HTML。瘤ᴼᴹ 表示医学构词成分 om，瘤和瘤ᴼ仍分别对应 veruk 和 onk。
