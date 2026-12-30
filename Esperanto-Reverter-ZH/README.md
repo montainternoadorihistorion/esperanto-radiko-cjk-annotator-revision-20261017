@@ -1,3 +1,7 @@
+## 2026-12-30 · 8个词根的修订和脂类读法
+
+新版将语学ᴵo 还原为 lingvistiko，将间语学ᴵo 还原为 interlingvistiko。lingviko 和 interlingviko 分别与其同形，单凭汉字无法区分。如需保留原文拼写，请使用带注音的标准 HTML。脂ᴸᴵ 表示与脂类相关的构词成分，唇仍表示 lip，脂仍表示 gras。
+
 ## 2026-12-30 · 5个词根的修订和“木”的3个标识符
 
 新版把“木ᴴᵀ、木ᴱᴷ、木ᴾᴰ”分别还原为 hortensi、eŭkalipt、palisandr。要按旧文还原为 hematoksil、eritroksil、podokarp，请选固定旧版。新版写作血ᴴᵀ木ᴷ、红ᴱ木ᴷ、足ᴾᴼ果。latimeri 改为矛尾鱼ᴸ，artokarp 改为面包果。
