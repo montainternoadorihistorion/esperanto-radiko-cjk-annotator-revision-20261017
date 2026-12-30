@@ -175,6 +175,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         formi_changes = json.loads((ROOT / "tests/fixtures/formi_ja_gloss_delta.json").read_bytes())
         for root, meaning in formi_changes["headwords"].items():
             csv_bytes = replace_checked(csv_bytes, f"{root},{meaning}\n", "", 1)
+        csv_bytes = replace_checked(csv_bytes, "diferenci,微分する\n", "diferenci,異なる\n", 1)
         naft = "原油・ナフタレンの略"
         csv_bytes = replace_checked(csv_bytes, f"naft,{naft}\n", "naft,[化]ナフサ\n", 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
@@ -182,6 +183,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         words = (data / "word_anno.json").read_bytes()
         def pair(root, meaning):
             return json.dumps([root, meaning], ensure_ascii=False)
+        words = replace_checked(words, pair("diferenci", "微分する"), pair("diferenci", "異なる"), 1)
         words = replace_checked(words, pair("karcin", new), pair("karcin", old), 1)
         for root, previous, rendered, *_ in headword_edits:
             words = replace_checked(words, pair(root, rendered.replace("<br>", "")), pair(root, previous), 1)
@@ -242,6 +244,10 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         def atom(root, size, meaning):
             html = f'<ruby>{root}<rt class="{size}">{meaning}</rt></ruby>'
             return json.dumps(html, ensure_ascii=False)[1:-1]
+        # The mathematical root and diferenc + i are different readings.
+        for spelling, count in (("diferenci", 2), ("Diferenci", 1), ("DIFERENCI", 1)):
+            payload = replace_checked(payload, atom(spelling, "XXL_L", "微分する"),
+                                     atom(spelling, "XXL_L", "異なる"), count)
         # Five ordinary forms and one marked root for each spelling.
         for root, new_size, old_size in (("karcin", "XS_S", "S_S"),
                                           ("Karcin", "XS_S", "M_M"),
