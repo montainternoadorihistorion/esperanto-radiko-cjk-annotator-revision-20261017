@@ -1,3 +1,7 @@
+## 2026-12-30 · 19 个词根与医学构词成分 om
+
+新版将省ᴾ主义o还原为 provincialismo，将欧议会o还原为 eŭroparlamento。如需保留同形的其他拼写，如 provincismo 或 eŭroparlamentkongreso，请使用带注音的标准 HTML。瘤ᴼᴹ 表示医学构词成分 om，瘤和瘤ᴼ仍分别对应 veruk 和 onk。
+
 ## 2026-12-30 · 8个词根的修订和脂类读法
 
 新版将语学ᴵo 还原为 lingvistiko，将间语学ᴵo 还原为 interlingvistiko。lingviko 和 interlingviko 分别与其同形，单凭汉字无法区分。如需保留原文拼写，请使用带注音的标准 HTML。脂ᴸᴵ 表示与脂类相关的构词成分，唇仍表示 lip，脂仍表示 gras。
