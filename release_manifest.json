@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "scope": "Correct the whole-root gloss for explicit @sporangi@ in Japanese, Chinese and Korean. Retain the current kanji, ordinary rules, and fixed edition.",
+  "scope": "Use the whole-root gloss for ordinary sporangio, sporangioj, sporangion and sporangiojn. Preserve kanji, marked input and the fixed edition.",
   "files": [
     {
       "path": "Esperanto-Kanji-Ruby-JA/app_data/E_stem.json",
@@ -164,8 +164,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/esp_text_replacement_module.py",
-      "bytes": 210093,
-      "sha256": "b31b938a46f46f85c32ed12763c8f0e4aa719ed7045e020b798dfd21a680aefb"
+      "bytes": 210242,
+      "sha256": "49bceb343609fdbf9ffd2a4195e870265d8b359e771d58a9798d94a4d8eff9db"
     },
     {
       "path": "Esperanto-Kanji-Ruby-JA/main.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/esp_text_replacement_module.py",
-      "bytes": 202989,
-      "sha256": "255ca1ad97e44e18ab0978b89e8fe4342cb26465b2a57356c578bff7284c6e71"
+      "bytes": 203138,
+      "sha256": "82d3e2513e42ec01dcba2f3b2b783a36ad9096d216c8d0c6e7354da3f5be424f"
     },
     {
       "path": "Esperanto-Kanji-Ruby-KO/main.py",
@@ -514,8 +514,8 @@
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/esp_text_replacement_module.py",
-      "bytes": 201555,
-      "sha256": "503cae0f00ca4e1e2afff87414b16b5d7ab66cc22e2df0447529036a49f8e1ce"
+      "bytes": 201704,
+      "sha256": "a0cac6e167ba3eef94f9940646ba678ac3f18f2b539357b39cdb853a05f2887b"
     },
     {
       "path": "Esperanto-Kanji-Ruby-ZH/main.py",
@@ -2219,7 +2219,7 @@
     }
   ],
   "assignment_revision": "flower8-20270101",
-  "previous_release_commit": "f4b21361aac99055d1d0a895e7981f300091bf7e",
+  "previous_release_commit": "ab6bf2049e49dcf8aeeadbcc0e89cbf57a59bf48",
   "runtime_cache_revision": "edition-aware-single-decoded-table-20261018",
   "feature_revision": "two-editions-20261018",
   "legacy_manifest_sha256": "64aea654ea7f0ff2e0c1e2808754637a583cb7b2e1b201d11fc42fc926dfc86b",
