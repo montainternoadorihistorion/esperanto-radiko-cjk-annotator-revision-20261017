@@ -1,3 +1,7 @@
+## 2027-01-02 · 插值与博爱的三个词根
+
+新版将 间插ᴾ、爱ᶠ人ᴬ、爱ᶠ人ᴬi 还原为 interpol、filantrop、filantropi。仍可识别旧写法 插ᴵᵀ、博爱者、博爱。固定旧版保持不变。
+
 ## 2027-01-01 · 萱草和六个词根的标识符
 
 新版把 花ᴴ 和 花ᴴᴰ 还原为 hemerokal 和 hemerokalid。果ᴳᴿ、菌ᴷᴸ、菌ᴾᴸ、虫ᴵᴷ、虫ᶠᴸ、木ᴱᴸ 依次还原为 graviol、kladoni、plasmopar、iksod、flebotom、eleagn。固定旧版仍依次还原为 grapfrukt、klitocib、plute、ikneŭmon、falen、ele。
