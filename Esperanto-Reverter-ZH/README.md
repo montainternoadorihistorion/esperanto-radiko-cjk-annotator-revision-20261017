@@ -1,3 +1,7 @@
+## 2027-01-01 · 萱草和六个词根的标识符
+
+新版把 花ᴴ 和 花ᴴᴰ 还原为 hemerokal 和 hemerokalid。果ᴳᴿ、菌ᴷᴸ、菌ᴾᴸ、虫ᴵᴷ、虫ᶠᴸ、木ᴱᴸ 依次还原为 graviol、kladoni、plasmopar、iksod、flebotom、eleagn。固定旧版仍依次还原为 grapfrukt、klitocib、plute、ikneŭmon、falen、ele。
+
 ## 2026-12-30 · 木和草的读法
 
 新版把 木ᴹˢo、木ˢᵀo、草ᴷᴷo、草ᴷᶻo 依次还原为 mangostano、santalo、kalitriko、krokizo，把 四ᵀᴬ角ᴳo 和 黄木ᴷo 还原为 tetragonio 和 zantoksilo。固定旧版仍将前四项还原为 maluso、strobo、krokizo、kolokazio。
